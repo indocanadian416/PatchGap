@@ -64,6 +64,11 @@ test.describe("content", () => {
     const rows = page.locator("#new-table tbody tr");
     await expect(rows.last()).toContainText("Not scored");
     await expect(page.locator("#new-table caption")).toContainText("1 without a CVSS score is listed last");
+    // The caption must use the table's width, never one letter per line (iPhone Safari with stacked tables).
+    const cap = await page.locator("#new-table caption").boundingBox();
+    const tbl = await page.locator("#new-table").boundingBox();
+    expect(cap.width).toBeGreaterThan(tbl.width * 0.6);
+    expect(cap.height).toBeLessThan(120);
   });
 
   test("no search, filter or refresh controls anywhere", async ({ page }) => {
