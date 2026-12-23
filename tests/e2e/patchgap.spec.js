@@ -88,7 +88,7 @@ test.describe("content", () => {
     await expect(foot.getByRole("link", { name: "See their open pipelines on GitHub" })).toHaveAttribute("href", "https://github.com/eppser/zerodayclock-pipelines");
     await expect(foot).toContainText("PatchGap is independent and not affiliated with Zero Day Clock, CISA or any listed source.");
     for (const name of ["Repository", "Report a mistake", "Contribute"]) await expect(foot.getByRole("link", { name })).toBeVisible();
-    await expect(page.locator("header")).toContainText("Created by Pratik");
+    await expect(page.locator("header")).not.toContainText("Created by");  // credit lives in the footer only
   });
 
   test("every link is https or relative", async ({ page }) => {
