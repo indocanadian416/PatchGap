@@ -1,0 +1,21 @@
+name: Feature idea
+description: Suggest an improvement.
+title: "Idea: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: |
+        PatchGap deliberately has no search box, filters or refresh button, does not estimate patch dates, and never links to exploit code. Ideas that keep those rules are easiest to accept.

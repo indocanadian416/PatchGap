@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use PatchGap or its data in research, please cite it as below. Cite the original data sources too (see docs/SOURCES.md)."
+title: "PatchGap: how long did defenders really have?"
+type: software
+authors:
+  - name: "Pratik"
+    alias: "indocanadian416"
+repository-code: "https://github.com/indocanadian416/PatchGap"
+url: "https://indocanadian416.github.io/PatchGap/"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-23"
+keywords:
+  - vulnerability management
+  - known exploited vulnerabilities
+  - CISA KEV
+  - exploitation timeline
+  - patch management
+abstract: >-
+  PatchGap measures the days between a CVE's public disclosure and its listing as exploited
+  in the CISA, ENISA and CIRCL catalogues, shows newly exploited vulnerabilities in a daily window,
+  and tracks new CVEs with public exploit code.

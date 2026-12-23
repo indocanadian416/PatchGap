@@ -1,0 +1,38 @@
+name: Missing CVE
+description: A CVE you expected on the page is not there.
+title: "Missing CVE: "
+labels: [data]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before reporting, check the [window rules](https://github.com/indocanadian416/PatchGap/blob/main/docs/METHODOLOGY.md#the-window): an item shows for at least 24 hours from when PatchGap first saw it, and only CISA, ENISA and CIRCL listings count as confirmed.
+  - type: input
+    id: cve
+    attributes:
+      label: CVE ID
+      placeholder: CVE-2026-12345
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Where did you expect it?
+      options:
+        - Exploited in this window
+        - Reported by other sources, not yet confirmed
+        - New CVEs with public exploit code
+        - Background history
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: Link to the catalogue entry or record
+    validations:
+      required: true
+  - type: input
+    id: when
+    attributes:
+      label: When you looked, with time zone
+      placeholder: Dec 22, 9:10 p.m. Toronto

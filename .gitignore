@@ -1,0 +1,11 @@
+# Build output and local test runs
+_site/
+databranch/
+tests/e2e/.site/
+test-results/
+playwright-report/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+.env

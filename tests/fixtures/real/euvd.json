@@ -1,0 +1,2345 @@
+{
+"items": [
+{
+"id": "EUVD-2026-163445",
+"enisaUuid": "3e5770be-bc0d-3906-9f8a-8329f7c64edb",
+"description": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.",
+"datePublished": "Dec 21, 2026, 8:46:03 PM",
+"dateUpdated": "Dec 22, 2026, 9:36:43 PM",
+"baseScore": 7.0,
+"baseScoreVersion": "3.1",
+"baseScoreVector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+"references": "https://support.apple.com/en-us/150281\n",
+"aliases": "CVE-2026-145459\nGHSA-c7wr-6357-x3m7\n",
+"assigner": "apple",
+"epss": 0.0,
+"exploitedSince": "Dec 22, 2026, 12:00:00 AM",
+"enisaIdProduct": [
+{
+"id": "dd770858-a28a-3f0f-98f1-28a40528a0d4",
+"product": {
+"name": "iOS and iPadOS",
+"vendor": {
+"name": "Apple"
+}
+},
+"product_version": "0 <27.3.1"
+}
+],
+"enisaIdVendor": [
+{
+"id": "25de9e65-398b-385d-a434-213a297a0fd3",
+"vendor": {
+"name": "Apple"
+}
+}
+]
+},
+{
+"id": "EUVD-2026-160281",
+"enisaUuid": "3a5e0c21-3c8f-35e5-b1c9-028d6026fbbf",
+"description": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance.\u00a0\n \nServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so.",
+"datePublished": "Dec 17, 2026, 7:46:43 PM",
+"dateUpdated": "Dec 22, 2026, 9:36:27 PM",
+"baseScore": 9.3,
+"baseScoreVersion": "4.0",
+"baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+"references": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765\n",
+"aliases": "GHSA-26g2-vxj6-5fh6\nCVE-2026-138442\n",
+"assigner": "SN",
+"epss": 1.58,
+"exploitedSince": "Dec 22, 2026, 12:00:00 AM",
+"enisaIdProduct": [
+{
+"id": "04eff0c2-1ecc-3d5f-a7ee-98101c86cd80",
+"product": {
+"name": "ServiceNow AI Platform",
+"vendor": {
+"name": "Servicenow"
+}
+},
+"product_version": "0 <Australia Patch 6"
+},
+{
+"id": "081ab985-e56f-3aff-bb0c-7c5fd30a41df",
+"product": {
+"name": "ServiceNow AI Platform",
+"vendor": {
+"name": "Servicenow"
+}
+},
+"product_version": "0 <Zurich Patch 10 Hot Fix 4b"
+},
+{
+"id": "0e505450-6619-3905-a966-7d956c8392a7",
+"product": {
+"name": "ServiceNow AI Platform",
+"vendor": {
+"name": "Servicenow"
+}
+},
+"product_version": "0 <Yokohama Patch 13 Hot Fix 5a"
+},
+{
+"id": "2eaf02d4-089c-3299-808d-d6ece0466641",
+"product": {
+"name": "ServiceNow AI Platform",
+"vendor": {
+"name": "Servicenow"
+}
+},
+"product_version": "0 <Australia Patch 8"
+},
+{
+"id": "368ffb1e-b959-3721-8325-e9956e537908",
+"product": {
+"name": "ServiceNow AI Platform",
+"vendor": {
+"name": "Servicenow"
+}
+},
+"product_version": "0 <Australia Patch 5"
+},
+{
+"id": "7825bd77-7f7f-3b7c-bb25-fc38224787ae",
+"product": {
+"name": "ServiceNow AI Platform",
+"vendor": {
+"name": "Servicenow"
+}
+},
+"product_version": "0 <Zurich Patch 12a"
+},
+{
+"id": "851e7928-afce-349f-9a79-f41fe6f1cd47",
+"product": {
+"name": "ServiceNow AI Platform",
+"vendor": {
+"name": "Servicenow"
+}
+},
+"product_version": "0 <Brazil Patch 2"
+},
+{
+"id": "a7992673-7a9e-3b17-9478-3edf55a9fe13",
+"product": {
+"name": "ServiceNow AI Platform",
+"vendor": {
+"name": "Servicenow"
+}
+},
+"product_version": "0 <Australia Patch 7"
+},
+{
+"id": "cc127a5a-1d30-38e1-adc8-5a8306f2962e",
+"product": {
+"name": "ServiceNow AI Platform",
+"vendor": {
+"name": "Servicenow"
+}
+},
+"product_version": "0 <Australia Patch 5a"
+},
+{
+"id": "dc013f41-07be-3157-8e66-17a354d10786",
+"product": {
+"name": "ServiceNow AI Platform",
+"vendor": {
+"name": "Servicenow"
+}
+},
+"product_version": "0 <Zurich Patch 13"
+},
+{
+"id": "f633466d-2052-39f8-85b1-17ea19ec477b",
+"product": {
+"name": "ServiceNow AI Platform",
+"vendor": {
+"name": "Servicenow"
+}
+},
+"product_version": "0 <Brazil Patch 1"
+},
+{
+"id": "fb348c73-95fd-31c2-9101-3b7adca3bcc4",
+"product": {
+"name": "ServiceNow AI Platform",
+"vendor": {
+"name": "Servicenow"
+}
+},
+"product_version": "0 <Zurich Patch 12"
+}
+],
+"enisaIdVendor": [
+{
+"id": "126bf955-422b-33b3-8291-0afe593fa6d2",
+"vendor": {
+"name": "Servicenow"
+}
+}
+]
+},
+{
+"id": "EUVD-2026-149816",
+"enisaUuid": "6dd470ad-db5d-3427-b105-2eed8487fabc",
+"description": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
+"datePublished": "Dec 8, 2026, 5:59:34 PM",
+"dateUpdated": "Dec 22, 2026, 3:55:09 PM",
+"baseScore": 9.8,
+"baseScoreVersion": "3.1",
+"baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+"references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748\n",
+"aliases": "GHSA-w9qr-77fg-vpph\nCVE-2026-142748\n",
+"assigner": "microsoft",
+"epss": 99.84,
+"exploitedSince": "Dec 9, 2026, 12:00:00 AM",
+"enisaIdProduct": [
+{
+"id": "032790d6-6632-3c77-a9d6-c15beade5c19",
+"product": {
+"name": "Microsoft .NET Framework 3.5 AND 4.6.2/4.7/4.7.1/4.7.2",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "3.0.0.0 <2.0.50727.8990 AND 4.7.4152.0"
+},
+{
+"id": "20f51d14-1ba2-3aec-84af-a6b272eb2e88",
+"product": {
+"name": "Microsoft .NET Framework 3.5 AND 4.8.1",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "4.8.1 <2.0.50727.9192 AND 4.8.9366.0"
+},
+{
+"id": "3f5fe8a1-f2ca-3675-b590-80f9e857df2d",
+"product": {
+"name": "Microsoft .NET Framework 3.5 AND 4.7.2",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "4.7.0 <2.0.50727.9077 AND 4.7.4152.0"
+},
+{
+"id": "60296343-0322-35d6-80de-aaa8f2813e58",
+"product": {
+"name": "Microsoft .NET Framework 3.5 AND 4.8",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "4.8.0 <2.0.50727.9077 AND 4.8.4813.0"
+},
+{
+"id": "a4a590d8-0400-3c7c-ad4f-cc4271563cf6",
+"product": {
+"name": "Microsoft .NET Framework 3.5",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "3.5.0 <2.0.50727.9192"
+},
+{
+"id": "aab6e25a-e1f4-379f-8e8b-e53a229d0e23",
+"product": {
+"name": "Microsoft .NET Framework 4.8",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "4.8.0 <4.8.4813.0"
+},
+{
+"id": "e5401f44-5a74-36d9-bfe0-4aaeffb859a8",
+"product": {
+"name": "Microsoft .NET Framework 4.8.1",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "4.8.0.0 <4.8.9366.0"
+}
+],
+"enisaIdVendor": [
+{
+"id": "18e40885-ef3d-3f87-a368-8622f4d6861d",
+"vendor": {
+"name": "Microsoft"
+}
+}
+]
+},
+{
+"id": "EUVD-2026-146968",
+"enisaUuid": "05ca2932-20b8-3658-97ef-b70ec8cfac7e",
+"description": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
+"datePublished": "Dec 7, 2026, 6:51:33 PM",
+"dateUpdated": "Dec 22, 2026, 3:48:40 PM",
+"baseScore": 9.3,
+"baseScoreVersion": "3.1",
+"baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N/E:F/RL:O/RC:C",
+"references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693\n",
+"aliases": "CVE-2026-145693\nGHSA-xfhp-2854-w5g9\n",
+"assigner": "microsoft",
+"epss": 30.28,
+"exploitedSince": "Dec 7, 2026, 12:00:00 AM",
+"enisaIdProduct": [
+{
+"id": "b4d05f05-de90-32e9-b3e1-50cb6a2ea397",
+"product": {
+"name": "Microsoft Exchange Server Subscription Edition RTM",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "-"
+}
+],
+"enisaIdVendor": [
+{
+"id": "6d9ea9fd-65d6-3984-baec-6dfd61b1f834",
+"vendor": {
+"name": "Microsoft"
+}
+}
+]
+},
+{
+"id": "EUVD-2026-143799",
+"enisaUuid": "c8a7df06-b30a-3fac-b985-cb3a7478422a",
+"description": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
+"datePublished": "Dec 3, 2026, 11:20:54 PM",
+"dateUpdated": "Dec 22, 2026, 3:48:27 PM",
+"baseScore": 9.8,
+"baseScoreVersion": "3.1",
+"baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+"references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934\n",
+"aliases": "GHSA-qmg2-29m3-vhvm\nCVE-2026-139934\n",
+"assigner": "microsoft",
+"epss": 11.68,
+"exploitedSince": "Dec 4, 2026, 12:00:00 AM",
+"enisaIdProduct": [
+{
+"id": "4b8e2f69-09f8-3de6-a08d-1a2440c1aa56",
+"product": {
+"name": "Azure API Management (APIM)",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "-"
+}
+],
+"enisaIdVendor": [
+{
+"id": "05355efb-9636-3a85-90c4-f09c8e8a428c",
+"vendor": {
+"name": "Microsoft"
+}
+}
+]
+},
+{
+"id": "EUVD-2026-153468",
+"enisaUuid": "2d4b57a7-2955-36f2-a538-4f7f2081e33a",
+"description": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
+"datePublished": "Dec 10, 2026, 7:17:29 PM",
+"dateUpdated": "Dec 22, 2026, 3:48:14 PM",
+"baseScore": 8.1,
+"baseScoreVersion": "3.1",
+"baseScoreVector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+"references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519\n",
+"aliases": "GHSA-h493-m329-h2qp\nCVE-2026-105519\n",
+"assigner": "microsoft",
+"epss": 99.18,
+"exploitedSince": "Dec 10, 2026, 12:00:00 AM",
+"enisaIdProduct": [
+{
+"id": "38a4cde8-347a-35b3-987b-00f326264b34",
+"product": {
+"name": "Windows Server 2025 (Server Core installation)",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "10.0.26100.0 <10.0.26100.34034"
+},
+{
+"id": "3d40ed02-e45b-3923-b696-e14090ef8396",
+"product": {
+"name": "Windows Server 2016",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "10.0.14393.0 <10.0.14393.9784"
+},
+{
+"id": "40ae0a3b-2055-38ec-83e5-091b19705cbe",
+"product": {
+"name": "Microsoft Visual Studio 2019 version 16.11",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "16.11.0 <16.11.65"
+},
+{
+"id": "65ccc415-b782-3831-aabf-0c33e0ddaff2",
+"product": {
+"name": "Microsoft Visual Studio 2026 version 18.11",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "18.11.0 <18.11.6"
+},
+{
+"id": "6d66ae04-5df8-3af7-9801-73bf0011341f",
+"product": {
+"name": "Microsoft Visual Studio 2026 version 18.13",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "18.0 <18.13.1"
+},
+{
+"id": "6eb126cf-9d87-339f-9cd2-6ff268bd95a3",
+"product": {
+"name": "Windows Server 2019 (Server Core installation)",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "10.0.17763.0 <10.0.17763.9625"
+},
+{
+"id": "763ce7e0-df7f-30d1-8367-326cd6fc964f",
+"product": {
+"name": "Windows 11 Version 24H2",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "10.0.26100.0 <10.0.26100.10251"
+},
+{
+"id": "7bd1d38f-59a2-3a2a-850f-c59e202034d2",
+"product": {
+"name": "Windows Server 2025",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "10.0.26100.0 <10.0.26100.34034"
+},
+{
+"id": "92ea9c2b-84f9-36bd-a7c0-4ad8c383ef15",
+"product": {
+"name": "Windows 11 Version 26H2",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "10.0.26300.0 <10.0.26300.10251"
+},
+{
+"id": "93e0e3e9-3ccb-314c-865f-31d6bee99426",
+"product": {
+"name": "Windows 10 Version 1809",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "10.0.17763.0 <10.0.17763.9625"
+},
+{
+"id": "a5327861-eb91-3f71-a82b-2c478883df91",
+"product": {
+"name": "Windows Server 2019",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "10.0.17763.0 <10.0.17763.9625"
+},
+{
+"id": "a778bb52-7190-3faf-ab37-fc34ecb924d0",
+"product": {
+"name": "Windows 10 Version 22H2",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "10.0.19045.0 <10.0.19045.7943"
+},
+{
+"id": "b960dc83-60fc-3a21-bdf0-b3458d4acf2e",
+"product": {
+"name": "Windows 11 Version 25H2",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "10.0.26200.0 <10.0.26200.10251"
+},
+{
+"id": "d1bd7249-63bc-32da-a382-10f544b6ad1f",
+"product": {
+"name": "Windows Server 2022",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "10.0.20348.0 <10.0.20348.6019"
+},
+{
+"id": "d45d2a14-5798-379a-bfe1-383d8fac7138",
+"product": {
+"name": "Windows 11 version 26H1",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "10.0.28000.0 <10.0.28000.3782"
+},
+{
+"id": "d522a202-c4af-3c6d-8566-4eb20e46eb72",
+"product": {
+"name": "Microsoft Visual Studio 2017 version 15.9",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "15.9.0 <15.9.87"
+},
+{
+"id": "d9995bd0-3c9d-3d5f-84d7-eb3eedbdc27b",
+"product": {
+"name": "Windows 10 Version 21H2",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "10.0.19044.0 <10.0.19044.7943"
+},
+{
+"id": "ebe16d2b-3db5-3ae9-a58b-29e0be539b71",
+"product": {
+"name": "Windows 10 Version 1607",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "10.0.14393.0 <10.0.14393.9784"
+},
+{
+"id": "f24bbd3a-9cff-32a3-ba23-f874cca7721b",
+"product": {
+"name": "Microsoft Visual Studio 2022 version 17.14",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "17.14.0 <17.14.47"
+},
+{
+"id": "ff3b2ad9-6a5b-37bf-9b17-85ac19ae1cd3",
+"product": {
+"name": "Windows Server 2016 (Server Core installation)",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "10.0.14393.0 <10.0.14393.9784"
+}
+],
+"enisaIdVendor": [
+{
+"id": "0e8b70d6-aa94-3143-bc08-3af446d1e3fa",
+"vendor": {
+"name": "Microsoft"
+}
+}
+]
+},
+{
+"id": "EUVD-2026-148868",
+"enisaUuid": "683b2e8c-89b4-3278-80a7-00e8270b0b69",
+"description": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
+"datePublished": "Dec 8, 2026, 5:52:34 PM",
+"dateUpdated": "Dec 22, 2026, 3:48:12 PM",
+"baseScore": 7.5,
+"baseScoreVersion": "3.1",
+"baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C",
+"references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705\n",
+"aliases": "GHSA-grhg-ph4p-9cr6\nCVE-2026-145705\n",
+"assigner": "microsoft",
+"epss": 80.79,
+"exploitedSince": "Dec 16, 2026, 12:00:00 AM",
+"enisaIdProduct": [
+{
+"id": "083f6e80-55a9-338d-9940-52252c7c5c5c",
+"product": {
+"name": "Windows Server 2025",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "10.0.26100.0 <10.0.26100.34029"
+},
+{
+"id": "12146c9a-7ce3-3268-b1a6-b121d2ccf086",
+"product": {
+"name": "Windows 10 Version 22H2",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "10.0.19045.0 <10.0.19045.7940"
+},
+{
+"id": "1d922ef7-5ad0-305c-ad0c-50f816cb4665",
+"product": {
+"name": "Windows Server 2025 (Server Core installation)",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "10.0.26100.0 <10.0.26100.34029"
+},
+{
+"id": "28694d81-8653-396a-9655-a2494f9fd980",
+"product": {
+"name": "Windows Server 2022",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "10.0.20348.0 <10.0.20348.6016"
+},
+{
+"id": "5ea42d69-3934-37aa-b2cb-d5e5f72e463e",
+"product": {
+"name": "Windows 11 Version 25H2",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "10.0.26200.0 <10.0.26200.10248"
+},
+{
+"id": "603a6515-e9df-3d51-9d30-9d9d997d8f86",
+"product": {
+"name": "Windows Server 2019 (Server Core installation)",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "10.0.17763.0 <10.0.17763.9623"
+},
+{
+"id": "87bc1c10-5045-35c8-9bac-207f735a84ee",
+"product": {
+"name": "Windows Server 2019",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "10.0.17763.0 <10.0.17763.9623"
+},
+{
+"id": "cc66e9f1-82fc-3d7c-8932-87ea63688488",
+"product": {
+"name": "Windows 11 Version 24H2",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "10.0.26100.0 <10.0.26100.10248"
+},
+{
+"id": "d0c5f301-ccba-3faa-a02d-5c79274a04c3",
+"product": {
+"name": "Windows 11 Version 26H2",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "10.0.26300.0 <10.0.26300.10248"
+},
+{
+"id": "d2f258d3-4884-3c54-8700-bc1a73c52c07",
+"product": {
+"name": "Windows 10 Version 21H2",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "10.0.19044.0 <10.0.19044.7940"
+},
+{
+"id": "fa6cb530-658e-3263-a6ec-394df3347d37",
+"product": {
+"name": "Windows 10 Version 1809",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "10.0.17763.0 <10.0.17763.9623"
+},
+{
+"id": "fc8c8e0e-e52d-3773-a910-771c2728403e",
+"product": {
+"name": "Windows 11 version 26H1",
+"vendor": {
+"name": "Microsoft"
+}
+},
+"product_version": "10.0.28000.0 <10.0.28000.3779"
+}
+],
+"enisaIdVendor": [
+{
+"id": "3f0c1505-d0ea-3b8a-b1f0-b74aa10d9099",
+"vendor": {
+"name": "Microsoft"
+}
+}
+]
+},
+{
+"id": "EUVD-2024-36321",
+"enisaUuid": "bc8136a2-af55-39dc-9f79-04378086902c",
+"description": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: fix __dst_negative_advice() race\n\n__dst_negative_advice() does not enforce proper RCU rules when\nsk->dst_cache must be cleared, leading to possible UAF.\n\nRCU rules are that we must first clear sk->sk_dst_cache,\nthen call dst_release(old_dst).\n\nNote that sk_dst_reset(sk) is implementing this protocol correctly,\nwhile __dst_negative_advice() uses the wrong order.\n\nGiven that ip6_negative_advice() has special logic\nagainst RTF_CACHE, this means each of the three ->negative_advice()\nexisting methods must perform the sk_dst_reset() themselves.\n\nNote the check against NULL dst is centralized in\n__dst_negative_advice(), there is no need to duplicate\nit in various callbacks.\n\nMany thanks to Clement Lecigne for tracking this issue.\n\nThis old bug became visible after the blamed commit, using UDP sockets.",
+"datePublished": "Jun 10, 2024, 9:03:23 AM",
+"dateUpdated": "Dec 21, 2026, 11:01:15 PM",
+"baseScore": 7.8,
+"baseScoreVersion": "3.1",
+"baseScoreVector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+"references": "https://git.kernel.org/stable/c/051c0bde9f0450a2ec3d62a86d2a0d2fad117f13\nhttps://git.kernel.org/stable/c/db0082825037794c5dba9959c9de13ca34cc5e72\nhttps://git.kernel.org/stable/c/2295a7ef5c8c49241bff769e7826ef2582e532a6\nhttps://git.kernel.org/stable/c/eacb8b195579c174a6d3e12a9690b206eb7f28cf\nhttps://git.kernel.org/stable/c/81dd3c82a456b0015461754be7cb2693991421b4\nhttps://git.kernel.org/stable/c/5af198c387128a9d2ddd620b0f0803564a4d4508\nhttps://git.kernel.org/stable/c/b8af8e6118a6605f0e495a58d591ca94a85a50fc\nhttps://git.kernel.org/stable/c/92f1655aa2b2294d0b49925f3b875a634bd3b59e\n",
+"aliases": "CVE-2024-36971\nGHSA-3rf3-8wmx-cm8q\n",
+"assigner": "Linux",
+"epss": 2.7,
+"exploitedSince": "Aug 7, 2024, 12:00:00 AM",
+"enisaIdProduct": [
+{
+"id": "0c091834-7256-36d3-9e64-94c975c778f6",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "patch: 6.6.34"
+},
+{
+"id": "203b5698-ca84-37ab-860e-13b77d324d57",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "a87cb3e48ee86d29868d3f59cfb9ce1a8fa63314 <eacb8b195579c174a6d3e12a9690b206eb7f28cf"
+},
+{
+"id": "3779da69-cee7-3008-9b35-3151331b9177",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "patch: 5.10.219"
+},
+{
+"id": "44afa69e-fd41-37fd-a887-1aff2120aa1c",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "patch: 4.19.316"
+},
+{
+"id": "47210e0c-6d4b-3201-b760-db794a542f4f",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "patch: 6.1.94"
+},
+{
+"id": "4f6977cb-bea4-3aaa-9f0f-520d0b4d0dc1",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "a87cb3e48ee86d29868d3f59cfb9ce1a8fa63314 <b8af8e6118a6605f0e495a58d591ca94a85a50fc"
+},
+{
+"id": "6d1b7cff-f5b6-3150-b37c-54581e914b16",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "a87cb3e48ee86d29868d3f59cfb9ce1a8fa63314 <92f1655aa2b2294d0b49925f3b875a634bd3b59e"
+},
+{
+"id": "7f8ca0fd-a868-3671-8270-ccac1e9d5d35",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "a87cb3e48ee86d29868d3f59cfb9ce1a8fa63314 <db0082825037794c5dba9959c9de13ca34cc5e72"
+},
+{
+"id": "81b07d17-54c9-3d5e-ac27-ef2d1e33711a",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "patch: 5.4.278"
+},
+{
+"id": "81effc0e-bce7-3573-92ee-be8dd2e5c9f6",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "patch: 5.15.161"
+},
+{
+"id": "890131bf-fe97-343b-a7f5-6638f0c12982",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "a87cb3e48ee86d29868d3f59cfb9ce1a8fa63314 <2295a7ef5c8c49241bff769e7826ef2582e532a6"
+},
+{
+"id": "9151481b-2dc6-31c0-afc8-1c310841a431",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "4.6"
+},
+{
+"id": "a7bdeb89-ce09-3c39-bab6-614edb0fbd27",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "patch: 6.10"
+},
+{
+"id": "d08791d9-3f44-3edc-9fc9-94e79d5159d1",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "patch: 0"
+},
+{
+"id": "db86b7db-66a8-3a2a-a8cb-19fd67bb5997",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "a87cb3e48ee86d29868d3f59cfb9ce1a8fa63314 <5af198c387128a9d2ddd620b0f0803564a4d4508"
+},
+{
+"id": "de53c8bc-6585-32c7-b276-987c91c27b32",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "a87cb3e48ee86d29868d3f59cfb9ce1a8fa63314 <81dd3c82a456b0015461754be7cb2693991421b4"
+},
+{
+"id": "e224f119-e058-3f26-ae87-8b0ac0a2cbab",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "patch: 6.9.4"
+},
+{
+"id": "e52c6927-d96a-3c0e-82ba-5c95dfc9d89d",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "a87cb3e48ee86d29868d3f59cfb9ce1a8fa63314 <051c0bde9f0450a2ec3d62a86d2a0d2fad117f13"
+}
+],
+"enisaIdVendor": [
+{
+"id": "4161d2ab-2c90-3430-b522-e958b6752370",
+"vendor": {
+"name": "Linux"
+}
+}
+]
+},
+{
+"id": "EUVD-2026-98816",
+"enisaUuid": "eed6b991-36d7-33f5-8fa4-42dacce5227e",
+"description": "Authentication bypass by spoofing in ICS before version 25.1.3.0 allows a remote unauthenticated attacker to execute arbitrary commands. This does not impact ICS version 22.7R2.14 or prior.",
+"datePublished": "Oct 13, 2026, 3:31:07 PM",
+"dateUpdated": "Dec 21, 2026, 8:32:59 PM",
+"baseScore": 8.6,
+"baseScoreVersion": "3.1",
+"baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:L",
+"references": "https://hub.ivanti.com/s/article/Security-Advisory-Ivanti-Connect-Secure-CVE-2026-104935\n",
+"aliases": "GHSA-vm2g-whwh-xhq8\nCVE-2026-104935\n",
+"assigner": "ivanti",
+"epss": 93.1,
+"exploitedSince": "Oct 13, 2026, 12:00:00 AM",
+"enisaIdProduct": [
+{
+"id": "62767a45-ac73-3ddb-97f5-ea547a949e57",
+"product": {
+"name": "Connect Secure",
+"vendor": {
+"name": "Ivanti"
+}
+},
+"product_version": "patch: 22.8R2.5"
+},
+{
+"id": "b619b163-fb1a-3166-82ef-e39f48c15068",
+"product": {
+"name": "Connect Secure",
+"vendor": {
+"name": "Ivanti"
+}
+},
+"product_version": "patch: 22.7R2.14"
+},
+{
+"id": "bb6e9ff3-d7a0-356b-94a1-dbadc19b2cf0",
+"product": {
+"name": "Connect Secure",
+"vendor": {
+"name": "Ivanti"
+}
+},
+"product_version": "patch: 25.1.3.0"
+},
+{
+"id": "ece8b20c-a4ef-3401-9f5b-8bea057f98ff",
+"product": {
+"name": "Connect Secure",
+"vendor": {
+"name": "Ivanti"
+}
+},
+"product_version": "patch: 25.1.3.1"
+}
+],
+"enisaIdVendor": [
+{
+"id": "07fa9ee2-5179-3348-876a-ee4bf739c6bf",
+"vendor": {
+"name": "Ivanti"
+}
+}
+]
+},
+{
+"id": "EUVD-2026-38034",
+"enisaUuid": "f68b3dfa-2466-3253-a402-22137918c844",
+"description": "In the Linux kernel, the following vulnerability has been resolved:\n\nbpf: Free reuseport cBPF prog after RCU grace period.\n\nEulgyu Kim reported the splat below with a repro. [0]\n\nThe repro sets up a UDP reuseport group with a cBPF prog and\nreplaces it with a new one while another thread is sending\na UDP packet to the group.\n\nThe reuseport prog is freed by sk_reuseport_prog_free().\nbpf_prog_put() is called for \"e\"BPF prog to destruct through\nmultiple stages while cBPF prog is freed immediately by\nbpf_release_orig_filter() and bpf_prog_free().\n\nIf a reuseport prog is detached from the setsockopt() path\n(reuseport_attach_prog() or reuseport_detach_prog()),\nsk_reuseport_prog_free() is called without waiting for RCU\nreaders to complete, resulting in various bugs.\n\nLet's defer freeing the reuseport cBPF prog after one RCU\ngrace period.\n\nNote \"e\"BPF prog is safe as is unless the fast path starts\nto touch fields destroyed in bpf_prog_put_deferred() and\n__bpf_prog_put_noref().\n\n[0]:\nBUG: KASAN: vmalloc-out-of-bounds in reuseport_select_sock+0xedc/0x1220 net/core/sock_reuseport.c:596\nRead of size 4 at addr ffffc9000051e004 by task slowme/10208\nCPU: 6 UID: 1000 PID: 10208 Comm: slowme Not tainted 7.0.0-geb7ac95ff75e #32 PREEMPT(full)\nHardware name: QEMU Ubuntu 24.04 PC v2 (i440FX + PIIX, arch_caps fix, 1996), BIOS 1.16.3-debian-1.16.3-2 04/01/2014\nCall Trace:\n <IRQ>\n dump_stack_lvl+0xe8/0x150 lib/dump_stack.c:120\n print_address_description mm/kasan/report.c:378 [inline]\n print_report+0xca/0x240 mm/kasan/report.c:482\n kasan_report+0x118/0x150 mm/kasan/report.c:595\n reuseport_select_sock+0xedc/0x1220 net/core/sock_reuseport.c:596\n udp4_lib_lookup2+0x3bc/0x950 net/ipv4/udp.c:495\n __udp4_lib_lookup+0x768/0xe20 net/ipv4/udp.c:723\n __udp4_lib_lookup_skb+0x297/0x390 net/ipv4/udp.c:752\n __udp4_lib_rcv+0x1312/0x2620 net/ipv4/udp.c:2752\n ip_protocol_deliver_rcu+0x282/0x440 net/ipv4/ip_input.c:207\n ip_local_deliver_finish+0x3bb/0x6f0 net/ipv4/ip_input.c:241\n NF_HOOK+0x30c/0x3a0 include/linux/netfilter.h:318\n NF_HOOK+0x30c/0x3a0 include/linux/netfilter.h:318\n __netif_receive_skb_one_core net/core/dev.c:6181 [inline]\n __netif_receive_skb net/core/dev.c:6294 [inline]\n process_backlog+0xaa4/0x1960 net/core/dev.c:6645\n __napi_poll+0xae/0x340 net/core/dev.c:7709\n napi_poll net/core/dev.c:7772 [inline]\n net_rx_action+0x5d7/0xf50 net/core/dev.c:7929\n handle_softirqs+0x22b/0x870 kernel/softirq.c:622\n do_softirq+0x76/0xd0 kernel/softirq.c:523\n </IRQ>\n <TASK>\n __local_bh_enable_ip+0xf8/0x130 kernel/softirq.c:450\n local_bh_enable include/linux/bottom_half.h:33 [inline]\n rcu_read_unlock_bh include/linux/rcupdate.h:924 [inline]\n __dev_queue_xmit+0x1dd7/0x3710 net/core/dev.c:4890\n neigh_output include/net/neighbour.h:556 [inline]\n ip_finish_output2+0xca9/0x1070 net/ipv4/ip_output.c:237\n NF_HOOK_COND include/linux/netfilter.h:307 [inline]\n ip_output+0x29f/0x450 net/ipv4/ip_output.c:438\n ip_send_skb+0x45/0xc0 net/ipv4/ip_output.c:1508\n udp_send_skb+0xb04/0x1510 net/ipv4/udp.c:1195\n udp_sendmsg+0x1a71/0x2350 net/ipv4/udp.c:1485\n sock_sendmsg_nosec net/socket.c:727 [inline]\n __sock_sendmsg net/socket.c:742 [inline]\n __sys_sendto+0x554/0x680 net/socket.c:2206\n __do_sys_sendto net/socket.c:2213 [inline]\n __se_sys_sendto net/socket.c:2209 [inline]\n __x64_sys_sendto+0xde/0x100 net/socket.c:2209\n do_syscall_x64 arch/x86/entry/syscall_64.c:63 [inline]\n do_syscall_64+0x160/0xf80 arch/x86/entry/syscall_64.c:94\n entry_SYSCALL_64_after_hwframe+0x77/0x7f\nRIP: 0033:0x415a2d\nCode: b3 66 2e 0f 1f 84 00 00 00 00 00 66 90 f3 0f 1e fa 48 89 f8 48 89 f7 48 89 d6 48 89 ca 4d 89 c2 4d 89 c8 4c 8b 4c 24 08 0f 05 <48> 3d 01 f0 ff ff 73 01 c3 48 c7 c1 b8 ff ff ff f7 d8 64 89 01 48\nRSP: 002b:00007f6bc31e41e8 EFLAGS: 00000212 ORIG_RAX: 000000000000002c\nRAX: ffffffffffffffda RBX: 00007f6bc31e4cdc RCX: 0000000000415a2d\nRDX: 0000000000000001 RSI: 00007f6bc31e421f RDI: 0000000000000003\nRBP: 00007f6bc31e4240 R08: 00007f6bc31e4220 R09: 0000000000000010\nR10: 0000000000000000 R11: \n---truncated---",
+"datePublished": "Jun 19, 2026, 2:43:33 PM",
+"dateUpdated": "Dec 21, 2026, 8:31:03 PM",
+"baseScore": 7.8,
+"baseScoreVersion": "3.1",
+"baseScoreVector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+"references": "https://git.kernel.org/stable/c/08264d5bba0bdd3a79bc2984fee09286aba0c4eb\nhttps://git.kernel.org/stable/c/fec41484e7c2aa7ded44c541bba98872be937754\nhttps://git.kernel.org/stable/c/c3e3fddda6b5d9ba505d218b4055e7d8a282ac57\nhttps://git.kernel.org/stable/c/f8b8f1d4bb76098e87b8269a0631019648330e6d\nhttps://git.kernel.org/stable/c/298db6167f81e9c470a57cf652e4e47757b4293e\nhttps://git.kernel.org/stable/c/87dfb977bdb6eaa47e9993a34e18f44970f88b1f\nhttps://git.kernel.org/stable/c/90e47dc5c572d1c73971ac51c7428803f42b78eb\nhttps://git.kernel.org/stable/c/18fc650ccd7fe3376eca89203668cfb8268f60df\n",
+"aliases": "CVE-2026-52910\nGHSA-gj4p-2qjv-wchv\n",
+"assigner": "Linux",
+"epss": 0.67,
+"exploitedSince": "Dec 9, 2026, 12:00:00 AM",
+"enisaIdProduct": [
+{
+"id": "139ea6cb-8dc4-3d56-9486-af4fd544e7f6",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "patch: 7.0.13"
+},
+{
+"id": "509fa87c-a4e1-3540-a711-f6b2e640b348",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "patch: 5.10.259"
+},
+{
+"id": "524cd688-15df-3d0a-a787-99fb11c2f79e",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "538950a1b7527a0a52ccd9337e3fcd304f027f13 <f8b8f1d4bb76098e87b8269a0631019648330e6d"
+},
+{
+"id": "7c3d8fe2-b08e-3bcb-9c73-120030fff9d1",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "patch: 6.1.176"
+},
+{
+"id": "8129a33c-8959-3e9c-a64e-74b13ed3a5cf",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "4.5"
+},
+{
+"id": "8451d50c-c07c-3718-ad4c-c3193f1dac72",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "538950a1b7527a0a52ccd9337e3fcd304f027f13 <fec41484e7c2aa7ded44c541bba98872be937754"
+},
+{
+"id": "89c92daa-6643-375c-b92a-857fcd17889d",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "patch: 6.18.36"
+},
+{
+"id": "a2b24490-eb86-3229-a865-2e40b80bb920",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "patch: 0"
+},
+{
+"id": "a3b99e9d-f0ac-3e64-b4e2-26549892983d",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "patch: 6.12.94"
+},
+{
+"id": "abd7a7ca-b409-308a-a0ef-ef32f9adb690",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "538950a1b7527a0a52ccd9337e3fcd304f027f13 <18fc650ccd7fe3376eca89203668cfb8268f60df"
+},
+{
+"id": "b5d22b43-5fe2-3c6f-9982-dea2ac72dd1d",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "538950a1b7527a0a52ccd9337e3fcd304f027f13 <298db6167f81e9c470a57cf652e4e47757b4293e"
+},
+{
+"id": "bf35ce5f-ea1f-351b-b1f7-3b2f9edee64c",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "538950a1b7527a0a52ccd9337e3fcd304f027f13 <c3e3fddda6b5d9ba505d218b4055e7d8a282ac57"
+},
+{
+"id": "c08724ff-2edf-31f6-8bae-bc7b1985cd33",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "patch: 7.1"
+},
+{
+"id": "c34380d2-d0ff-3765-8cd5-172f9fc07edf",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "538950a1b7527a0a52ccd9337e3fcd304f027f13 <90e47dc5c572d1c73971ac51c7428803f42b78eb"
+},
+{
+"id": "c6c785f6-7673-3976-8bfb-a22c83512ba7",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "patch: 5.15.210"
+},
+{
+"id": "c78cc3a9-56dd-36ab-80b8-e62ef1134257",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "patch: 6.6.143"
+},
+{
+"id": "e67d636e-db96-3996-b766-ac96220dc3d8",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "538950a1b7527a0a52ccd9337e3fcd304f027f13 <87dfb977bdb6eaa47e9993a34e18f44970f88b1f"
+},
+{
+"id": "eb44621b-8495-373d-b2da-fdd558872377",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "538950a1b7527a0a52ccd9337e3fcd304f027f13 <08264d5bba0bdd3a79bc2984fee09286aba0c4eb"
+}
+],
+"enisaIdVendor": [
+{
+"id": "754a494d-045a-3d85-8b3c-5ac6ad30a74d",
+"vendor": {
+"name": "Linux"
+}
+}
+]
+},
+{
+"id": "EUVD-2026-107382",
+"enisaUuid": "03ad684d-b4de-38e8-87de-ea23a55f1f4d",
+"description": "A vulnerability in the database service feature of Cisco Expressway Series could allow an unauthenticated, remote attacker with network access to a Cisco Expressway device to execute arbitrary operating system commands as&nbsp;root.\r\n\r\nThis vulnerability is due to the use of persistent cookies. Additionally, there is insufficient validation of client certificates when the TLS Verify Mode is set to Enabled for clustering, which means that client certificates are not validated. An attacker with possession of the cookies could exploit this vulnerability by connecting to the database service and invoking specific remote procedure call (RPC) commands. A successful exploit could allow the attacker to execute arbitrary commands as root on the underlying operating system of an affected device.\r\nNote: Cisco Expressway Series refers to Cisco Expressway Core (Expressway-C) devices and Cisco Expressway Edge (Expressway-E) devices.",
+"datePublished": "Oct 21, 2026, 4:14:19 PM",
+"dateUpdated": "Dec 21, 2026, 8:30:50 PM",
+"baseScore": 9.8,
+"baseScoreVersion": "3.1",
+"baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+"references": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vcs-static-cred-hr7EWZ8t\n",
+"aliases": "CVE-2026-76466\nGHSA-p2jr-qv63-hjch\n",
+"assigner": "cisco",
+"epss": 2.7,
+"exploitedSince": "Nov 20, 2026, 12:00:00 AM",
+"enisaIdProduct": [
+{
+"id": "04300d6f-5f4b-3202-ad84-071e5cf21521",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X14.0.7"
+},
+{
+"id": "091b6b94-a932-35ae-91f7-4f113f3fef91",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X14.0.3"
+},
+{
+"id": "1a8bc78b-82bd-3b47-8fcf-d58412eaf94a",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X8.11.4"
+},
+{
+"id": "1b0b4b2c-1b0a-3e81-83db-8c1ab3522acd",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X8.11.3"
+},
+{
+"id": "2306400b-269a-35d6-8eab-429804608403",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X8.10.0"
+},
+{
+"id": "23d4bf1e-a693-3879-9b32-e78e68fbd345",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X15.0.1"
+},
+{
+"id": "248ac485-554e-3e10-917c-0db56ac109dc",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X14.3.7"
+},
+{
+"id": "282bcdb9-58d2-3a56-b421-66ef0933a52f",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X8.9.2"
+},
+{
+"id": "292105da-3151-3eda-b482-bc7012198244",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X14.2.6"
+},
+{
+"id": "2d8a2bc1-ae62-3ae9-8fd1-5aaa495f7d83",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X12.6.4"
+},
+{
+"id": "305b5f51-5629-3d93-bb09-0aacfc35d46d",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X14.0.5"
+},
+{
+"id": "39b4ee86-ca57-3f5d-9d6f-b4df466812cc",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X12.5.4"
+},
+{
+"id": "3a166385-b868-32e0-8226-0ec222425c00",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X8.1.1"
+},
+{
+"id": "42301e01-aa6d-362e-b0a9-ef222af3e3b8",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X8.2"
+},
+{
+"id": "4835cc18-9849-3125-875d-833101e10548",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X14.0.8"
+},
+{
+"id": "498e8939-adb6-3908-8379-5f3fc22bf348",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X14.0.11"
+},
+{
+"id": "4c640cb1-f2d8-3faa-810c-cc03824a23d1",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X14.3.0"
+},
+{
+"id": "5b95f266-0bc8-3b02-9b0d-c4ea7bc4ee73",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X14.3.1"
+},
+{
+"id": "5c889515-a665-3c05-803d-7dee21953c08",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X15.3.1"
+},
+{
+"id": "5e11e09a-ead5-3b18-8440-80466956457b",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X8.8.1"
+},
+{
+"id": "6257cb16-85c4-3a41-9450-2a91e5b5b715",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X12.7.1"
+},
+{
+"id": "62a6fc3d-f0de-35d2-a7d1-164a69635619",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X8.10.4"
+},
+{
+"id": "641f4dec-f12b-34f7-8868-a9b5462b6d2e",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X8.8"
+},
+{
+"id": "64f45d2f-cf16-3b1b-a6e6-5d4af46d774b",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X8.10.2"
+},
+{
+"id": "667ae583-d30a-3e97-b00e-aee2bb426f77",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X15.3.2"
+},
+{
+"id": "693fd071-a744-3f10-82ac-3a4be8bd0c30",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X15.4.0"
+},
+{
+"id": "697c6c42-47ec-340d-81b7-ae87a606c540",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X12.5.8"
+},
+{
+"id": "6b43412d-325f-3b77-8d70-95a1b51ae1e2",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X15.2.3"
+},
+{
+"id": "70d03241-7383-3b31-8dc2-9919c8b0b024",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X14.0.9"
+},
+{
+"id": "72b0c7ec-ce47-3a7a-adc6-10ce43d44207",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X14.3.4"
+},
+{
+"id": "747592cc-cc8b-329c-adc0-d36ded27c557",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X14.2.1"
+},
+{
+"id": "765b78ac-a393-357d-95fd-44ea4f003c0d",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X14.2.5"
+},
+{
+"id": "793a1695-a166-397a-92e0-1dda218aa903",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X12.5.9"
+},
+{
+"id": "799f2629-994a-3d1d-937b-0d6b21e9d711",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X8.7"
+},
+{
+"id": "7bd007ca-7b78-3891-8ba7-3285b6e05e05",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X14.3.5"
+},
+{
+"id": "889b17e1-7487-3457-98f2-5b54d88da892",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X15.2.1"
+},
+{
+"id": "8e7bc954-3554-3313-bb5a-d4493d4fa551",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X8.2.1"
+},
+{
+"id": "8ec615ef-749d-39fb-bc64-4fb49db6e42d",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X15.2.4."
+},
+{
+"id": "8f4f1f0e-e2a0-3af1-8039-70de624e5288",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X14.0.10"
+},
+{
+"id": "906e816e-a819-3c24-b436-f137972c97f2",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X8.5.2"
+},
+{
+"id": "9215b7b7-cd42-3d57-9844-15f90160036b",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X8.5"
+},
+{
+"id": "95bac809-13df-3b18-baa5-c553878dcd90",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X8.11.0"
+},
+{
+"id": "9674bf31-323e-3e48-82a9-fcbf6955a99f",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X14.2.7"
+},
+{
+"id": "97df9e70-4460-3878-8dff-6399887b594e",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X8.9.1"
+},
+{
+"id": "97e8f95d-985f-362b-93bd-1cc31679646d",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X8.7.2"
+},
+{
+"id": "9f765805-b254-3161-ba42-3347f50f3e30",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X8.6.1"
+},
+{
+"id": "9f9c38ed-0225-3d2f-a3ad-11f0be438d96",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X8.10.1"
+},
+{
+"id": "acfd5cab-6c83-30a5-9c70-d93b9e451fd3",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X8.7.3"
+},
+{
+"id": "ae739cda-d1c0-37de-b204-49e38677afdc",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X14.2.2"
+},
+{
+"id": "ae962a76-b4bf-31c9-8be7-ba417a1339e0",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X8.5.3"
+},
+{
+"id": "b1865acd-d3b3-3d80-a9f5-769c4f1deb98",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X15.5.3"
+},
+{
+"id": "b1a56b5c-1a77-3739-9cdc-4432bdce9dab",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X15.0.3"
+},
+{
+"id": "b28ed231-a28f-3f94-8f57-2378830fa19c",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X8.10.3"
+},
+{
+"id": "b3770215-0629-3152-9585-3796955448c3",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X14.2.0"
+},
+{
+"id": "b6ba6db8-ec14-394f-b51f-92d768b63cb9",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X8.11.2"
+},
+{
+"id": "beef4b3a-95bd-3cd3-8036-600dbf64ed7a",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X12.5.2"
+},
+{
+"id": "c25fe2d1-b536-3412-94ad-4eb04383ebc2",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X8.8.2"
+},
+{
+"id": "c2b28dbe-4659-384c-ac56-02170ac48627",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X12.7.0"
+},
+{
+"id": "c481b017-fedb-3f1d-8fa3-f6f60df90d8f",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X15.5.1"
+},
+{
+"id": "c600d174-1235-326c-932a-5857c28a69e8",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X14.0.4"
+},
+{
+"id": "c7581787-975b-3f03-b0fb-59bb69114a39",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X8.1"
+},
+{
+"id": "c8b06e9d-b9f9-3609-b3d7-81065e8c966d",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X12.6.0"
+},
+{
+"id": "ca81a7a2-a904-316d-a12a-2d185495c81c",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X8.11.1"
+},
+{
+"id": "cafba280-0918-36ba-a2c3-a34ab113ae58",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X15.0.0"
+},
+{
+"id": "d31a43b5-1bd4-35b0-8f4d-bf202a782944",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X12.6.1"
+},
+{
+"id": "d843d858-bbf6-3fab-b025-02632eb6b913",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X8.6"
+},
+{
+"id": "dabe826d-d98e-3887-ba07-9a61fa34942b",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X15.3.0"
+},
+{
+"id": "dc469dda-f06a-3660-a760-b42c61bc34c9",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X14.3.6"
+},
+{
+"id": "dcf76cde-23d0-3a96-9da6-5e339d6f7b50",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X14.3.3"
+},
+{
+"id": "dd07fe51-9872-31d1-ad45-22d9f18a8a69",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X8.1.2"
+},
+{
+"id": "df5d571f-3624-3fbe-9d59-570182325ba8",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X12.5.3"
+},
+{
+"id": "df756df7-7393-3e04-a5eb-bd668261e9d0",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X12.6.3"
+},
+{
+"id": "e145ffee-2750-35bb-b077-912c6563f52f",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X14.0.2"
+},
+{
+"id": "e31db33a-fbb8-34ba-8ca3-08b20fd0961f",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X8.8.3"
+},
+{
+"id": "e356571c-7c59-3841-b339-b6f88c0dbaab",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X14.0.6"
+},
+{
+"id": "e6a77323-0dbb-36f7-95e8-777b02d4b99d",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X12.5.0"
+},
+{
+"id": "e86da18a-dc6b-33bf-8ef6-1ec98b4b6661",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X14.3.2"
+},
+{
+"id": "e8a75d86-1731-39f5-94ba-7cfe659396fe",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X14.0.1"
+},
+{
+"id": "e943abf2-1e89-39ca-8f69-3718919ace44",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X8.7.1"
+},
+{
+"id": "eb5b42b9-596d-3a74-8286-33724b2fd03a",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X15.5.0"
+},
+{
+"id": "ecffa345-dd84-32d3-ab88-f1b5fac235e0",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X15.0.2"
+},
+{
+"id": "ee60abde-6042-3396-8200-7d8f4345041f",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X12.5.7"
+},
+{
+"id": "f3bb9db2-8126-3d9a-b112-096f7e82f3cd",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X12.5.1"
+},
+{
+"id": "f508b846-496b-3dd7-a017-19bf597477bf",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X15.2.2"
+},
+{
+"id": "f52bdcd7-4211-3123-9731-16ac91a8b8b9",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X14.0.0"
+},
+{
+"id": "f5d2eaaf-1431-3e9c-ad87-1ff9b16a9cfb",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X8.5.1"
+},
+{
+"id": "f66fd555-4594-3b5f-ae30-eeb6f540a601",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X8.9"
+},
+{
+"id": "f6ba70f5-1be8-3989-a98c-5001b3ac4875",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X8.2.2"
+},
+{
+"id": "f92889dd-8e69-3e5c-baa5-ac5bb359b870",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X12.5.6"
+},
+{
+"id": "faa79011-041e-3316-a962-7c0b2ba420d5",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X15.2.4"
+},
+{
+"id": "fac5457c-6b98-3d7d-b749-9326b6a82641",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X12.6.2"
+},
+{
+"id": "fcbf0a88-09cf-39e4-a455-ba5a82b01dae",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X15.2.0"
+},
+{
+"id": "fe538d72-305b-3355-8a51-a95d7454197f",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X15.5.2"
+},
+{
+"id": "ff3a8b19-2bec-3d2d-b2bb-0d777024caca",
+"product": {
+"name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+"vendor": {
+"name": "Cisco"
+}
+},
+"product_version": "X12.5.5"
+}
+],
+"enisaIdVendor": [
+{
+"id": "79393f89-692d-3120-a2d7-bfea1fe2360d",
+"vendor": {
+"name": "Cisco"
+}
+}
+]
+},
+{
+"id": "EUVD-2025-34068",
+"enisaUuid": "fdb71817-516e-3a78-afff-f62a26eb2151",
+"description": "In the Linux kernel, the following vulnerability has been resolved:\n\ncrypto: af_alg - Disallow concurrent writes in af_alg_sendmsg\n\nIssuing two writes to the same af_alg socket is bogus as the\ndata will be interleaved in an unpredictable fashion.  Furthermore,\nconcurrent writes may create inconsistencies in the internal\nsocket state.\n\nDisallow this by adding a new ctx->write field that indiciates\nexclusive ownership for writing.",
+"datePublished": "Oct 13, 2025, 1:48:30 PM",
+"dateUpdated": "Dec 21, 2026, 8:30:37 PM",
+"baseScore": 7.8,
+"baseScoreVersion": "3.1",
+"baseScoreVector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+"references": "https://git.kernel.org/stable/c/0f28c4adbc4a97437874c9b669fd7958a8c6d6ce\nhttps://git.kernel.org/stable/c/e4c1ec11132ec466f7362a95f36a506ce4dc08c9\nhttps://git.kernel.org/stable/c/1f323a48e9b5ebfe6dc7d130fdf5c3c0e92a07c8\nhttps://git.kernel.org/stable/c/7c4491b5644e3a3708f3dbd7591be0a570135b84\nhttps://git.kernel.org/stable/c/9aee87da5572b3a14075f501752e209801160d3d\nhttps://git.kernel.org/stable/c/45bcf60fe49b37daab1acee57b27211ad1574042\nhttps://git.kernel.org/stable/c/1b34cbbf4f011a121ef7b2d7d6e6920a036d5285\n",
+"aliases": "GHSA-wr5g-mfhw-rpfj\nCVE-2025-39964\n",
+"assigner": "Linux",
+"epss": 1.6,
+"exploitedSince": "Sep 18, 2026, 12:00:00 AM",
+"enisaIdProduct": [
+{
+"id": "06f3e798-0c42-3feb-af3a-438399cbee58",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "patch: 6.6.108"
+},
+{
+"id": "217aab3c-0dfa-3e80-b236-6956f0c4e8c2",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "patch: 6.17"
+},
+{
+"id": "2ffead09-579f-3794-88bd-fecadbde72ba",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "patch: 0"
+},
+{
+"id": "502a2dd6-d230-341f-a674-2fabad1e1bd6",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "8ff590903d5fc7f5a0a988c38267a3d08e6393a2 <9aee87da5572b3a14075f501752e209801160d3d"
+},
+{
+"id": "508b6935-03a4-32c6-979b-c6fe0deb29eb",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "patch: 5.15.194"
+},
+{
+"id": "5ffe616a-2f62-3286-9472-35e89ac9afe4",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "8ff590903d5fc7f5a0a988c38267a3d08e6393a2 <e4c1ec11132ec466f7362a95f36a506ce4dc08c9"
+},
+{
+"id": "7490a7e2-20a5-3c0a-a02f-b83725f3a0b9",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "patch: 6.16.9"
+},
+{
+"id": "8495b8a2-e71c-32fd-85d4-4335acd58bcb",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "patch: 6.1.154"
+},
+{
+"id": "9982ae44-51de-3f25-b348-da9f07a25986",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "8ff590903d5fc7f5a0a988c38267a3d08e6393a2 <7c4491b5644e3a3708f3dbd7591be0a570135b84"
+},
+{
+"id": "b53f91a8-a544-3ba6-926f-68746ea2d0f1",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "8ff590903d5fc7f5a0a988c38267a3d08e6393a2 <45bcf60fe49b37daab1acee57b27211ad1574042"
+},
+{
+"id": "b7a6bdc4-5079-3244-86c4-d0959feeb299",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "8ff590903d5fc7f5a0a988c38267a3d08e6393a2 <1b34cbbf4f011a121ef7b2d7d6e6920a036d5285"
+},
+{
+"id": "c7ca704b-482e-3e63-af82-6fcb716839b1",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "patch: 5.10.245"
+},
+{
+"id": "d424ed39-d57d-364f-80f7-0f9c8d20b8ae",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "patch: 6.12.49"
+},
+{
+"id": "df5682d2-8c3a-3310-911e-783b4f131f81",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "2.6.38"
+},
+{
+"id": "e86015fe-df65-3b3a-b39d-69a6880d085d",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "8ff590903d5fc7f5a0a988c38267a3d08e6393a2 <0f28c4adbc4a97437874c9b669fd7958a8c6d6ce"
+},
+{
+"id": "ec72c26e-2d8c-316e-a9ea-66df3129ba1d",
+"product": {
+"name": "Linux",
+"vendor": {
+"name": "Linux"
+}
+},
+"product_version": "8ff590903d5fc7f5a0a988c38267a3d08e6393a2 <1f323a48e9b5ebfe6dc7d130fdf5c3c0e92a07c8"
+}
+],
+"enisaIdVendor": [
+{
+"id": "f6b27b63-5946-3d38-8bad-dce4e2955fde",
+"vendor": {
+"name": "Linux"
+}
+}
+]
+}
+],
+"total": 12
+}

@@ -1,0 +1,45 @@
+name: Data mistake
+description: A date, source, score or label on the page looks wrong.
+title: "Data mistake: "
+labels: [data]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for checking the numbers. Every fact on PatchGap comes from a public feed, so please point to the record that disagrees.
+  - type: input
+    id: cve
+    attributes:
+      label: CVE ID
+      placeholder: CVE-2026-12345
+    validations:
+      required: true
+  - type: dropdown
+    id: what
+    attributes:
+      label: What looks wrong?
+      options:
+        - Disclosure date
+        - Exploited listing date or source
+        - Days of head start
+        - Public exploit code
+        - CVSS or EPSS score
+        - Confirmed versus reported elsewhere
+        - Shown in the wrong window
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What the page shows, and what it should show
+      description: Include the time you looked (with time zone) if it is about the window.
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: Link to the source record
+      description: For example the CISA KEV, EUVD, CVE.org or NVD page that shows the correct value.
+    validations:
+      required: true

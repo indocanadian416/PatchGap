@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://raw.githubusercontent.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>PatchGap: how long did defenders really have?</title>
+<meta name="description" content="Vulnerabilities confirmed exploited in the last 24 hours, new CVEs with public exploit code, and the days between disclosure and the exploited listing. Updated every 30 minutes from CISA, ENISA, CIRCL, NVD and the CVE List.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121314" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PatchGap: how long did defenders really have?">
+<meta property="og:description" content="Exploited vulnerabilities in the last 24 hours and the days defenders had between disclosure and the exploited listing.">
+<meta property="og:url" content="https://indocanadian416.github.io/PatchGap/">
+<meta property="og:image" content="https://indocanadian416.github.io/PatchGap/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/archivo-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/styles.css">
+<script src="assets/window.js" defer></script>
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#exploited">Skip to the exploited list</a>
+<header class="top">
+  <div class="wrap top-row">
+    <div class="brand">
+      <a class="wordmark" href="./" aria-label="PatchGap home"><span class="mark" aria-hidden="true"></span>PatchGap</a>
+      <span class="byline">Created by <a href="https://github.com/indocanadian416">Pratik</a></span>
+    </div>
+    <p class="status" id="status" aria-live="polite"><span class="dot" aria-hidden="true"></span><span id="status-text">Built {{BUILT_AT}}</span></p>
+  </div>
+</header>
+
+<main id="main">
+  <section class="wrap hero" id="exploited" aria-labelledby="headline">
+    <p class="kicker">How long did defenders really have?</p>
+    <h1 id="headline">{{STATIC_HEADLINE}}</h1>
+    <p class="window" id="window-text">{{WINDOW_TEXT}}</p>
+    <p class="note js-only" id="window-note" hidden></p>
+    <div id="bulk" class="bulk" hidden></div>
+    <noscript><div class="static"><p>This copy was built {{BUILT_AT}}. Turn on JavaScript for timelines and live updates.</p><ul class="static-list">{{STATIC_LIST}}</ul></div></noscript>
+    <ol class="cards" id="exploited-list" aria-label="Vulnerabilities confirmed exploited in this window"></ol>
+    <div class="more" id="exploited-more" hidden></div>
+
+    <section class="sub" id="reported" aria-labelledby="reported-h" hidden>
+      <h2 id="reported-h">Reported by other sources, not yet confirmed</h2>
+      <p class="lede">Listed only by catalogues other than CISA, ENISA and CIRCL. Not counted in the headline.</p>
+      <ul class="plain" id="reported-list"></ul>
+      <div class="more" id="reported-more" hidden></div>
+    </section>
+  </section>
+
+  <section class="wrap band" id="new-exploits" aria-labelledby="new-h">
+    <h2 id="new-h">New CVEs with public exploit code</h2>
+    <p class="lede" id="new-lede">Newly published CVEs that already have public exploit code, and CVEs from the last 30 days that gained it, in this window.</p>
+    <div class="table-wrap" id="new-table"><p class="empty">Loading…</p></div>
+    <div class="more" id="new-more" hidden></div>
+  </section>
+
+  <div class="wrap history-note" role="note">
+    <strong>Background history.</strong> The four sections below are recalculated every day from the CISA KEV catalogue only, using CVEs listed within 365 days of disclosure, so other catalogues do not distort the trend. <span id="history-asof"></span>
+  </div>
+
+  <section class="wrap band" id="cycle" aria-labelledby="cycle-h">
+    <h2 id="cycle-h">Would you have made it?</h2>
+    <p class="lede">Pick your patch cycle. We count how many exploited CVEs from the last 12 months were already listed as exploited within that many days of disclosure.</p>
+    <div class="slider-row">
+      <label for="cycle-days" class="slider-label">Patch cycle: <output id="cycle-out" for="cycle-days">30</output> days</label>
+      <input type="range" id="cycle-days" min="0" max="90" step="1" value="30" aria-describedby="cycle-result">
+    </div>
+    <p class="big-result" id="cycle-result" aria-live="polite"></p>
+    <figure class="chart" id="cycle-chart" aria-labelledby="cycle-cap"><figcaption id="cycle-cap" class="sr-only">Share of exploited CVEs listed within each number of days after disclosure</figcaption></figure>
+  </section>
+
+  <section class="wrap band" id="years" aria-labelledby="years-h">
+    <h2 id="years-h">The head start is only days</h2>
+    <p class="lede">Median days between disclosure and the exploited listing, by year of listing.</p>
+    <figure class="chart" id="years-chart" aria-labelledby="years-cap"><figcaption id="years-cap" class="sr-only">Median days from disclosure to exploited listing by year</figcaption></figure>
+  </section>
+
+  <section class="wrap band" id="zero" aria-labelledby="zero-h">
+    <h2 id="zero-h">No head start at all</h2>
+    <p class="lede" id="zero-lede">CVEs listed as exploited on or before the day they were disclosed, in the last 12 months.</p>
+    <div class="table-wrap" id="zero-table"></div>
+    <div class="more" id="zero-more" hidden></div>
+  </section>
+
+  <section class="wrap band" id="vendors" aria-labelledby="vendors-h">
+    <h2 id="vendors-h">Vendors attackers hit most</h2>
+    <p class="lede">Rolling 12 months of CISA KEV listings, by vendor.</p>
+    <div class="table-wrap" id="vendors-table"></div>
+  </section>
+
+  <section class="wrap band prose" id="meaning" aria-labelledby="meaning-h">
+    <h2 id="meaning-h">What these dates mean</h2>
+    <dl class="defs">
+      <dt>Disclosure</dt>
+      <dd>When the CVE record was first published (CVE List, or NVD if the record is missing). Day gaps use the UTC calendar date of disclosure.</dd>
+      <dt>Exploited listing</dt>
+      <dd>The date a catalogue added the CVE to its list of exploited vulnerabilities. It is <em>not</em> the date attacks began: attacks usually start earlier and are confirmed later. When confirmed catalogues give different dates, we show the earliest and name its source.</dd>
+      <dt>Confirmed</dt>
+      <dd>Listed by CISA KEV, ENISA EUVD (exploited), or CIRCL as the original issuer, or marked "active" in CISA's enrichment of the CVE record. Only these count in the headline. Copies of CISA or ENISA inside other catalogues are never counted twice, and honeypot or sinkhole sightings are not counted at all.</dd>
+      <dt>Days of head start</dt>
+      <dd>The listing date minus the disclosure date, in calendar days. Zero or less means defenders had no head start. "Listed 2 days before disclosure" means the catalogue listed it before the CVE record was published.</dd>
+      <dt>Public exploit code</dt>
+      <dd>CISA's enrichment says a proof of concept is public or exploitation is active, or the CVE appears in ProjectDiscovery's nuclei templates, Metasploit, or PoC-in-GitHub. Where a source gives no reliable date, we show when PatchGap first saw it. PoC-in-GitHub repositories are unverified and those created before disclosure are ignored. PatchGap never links to exploit code.</dd>
+      <dt>Federal deadline</dt>
+      <dd>The due date CISA sets for US federal agencies. It is a useful benchmark, not a rule for everyone. PatchGap does not show or estimate patch release dates, because reliable dates are not available for every vendor.</dd>
+      <dt>The window</dt>
+      <dd>Tuesday to Friday: the last 24 hours. Saturday, Sunday and Monday share one edition that starts at whichever is earlier, 24 hours ago or Friday at 5:00 p.m. Toronto time. Every item stays visible for at least 24 hours, counted from when PatchGap first saw it.</dd>
+      <dt>Late report</dt>
+      <dd>An item PatchGap first saw more than 6 hours after its own date. It shows its real date and stays in the window from when we first saw it.</dd>
+      <dt>Bulk import</dt>
+      <dd>When one catalogue adds more than 50 older CVEs at once, they are grouped into one line so they do not bury new listings.</dd>
+    </dl>
+  </section>
+
+  <section class="wrap band" id="sources" aria-labelledby="sources-h">
+    <h2 id="sources-h">Sources</h2>
+    <p class="lede">A collector runs every 30 minutes and publishes ready-made files with this site, so your browser never contacts these feeds directly.</p>
+    <div class="table-wrap" id="sources-table"></div>
+    <p class="fine">This product uses the NVD API but is not endorsed or certified by the NVD. CVE® records © The MITRE Corporation, used under the CVE Terms of Use. KEV data from CISA (CC0). EUVD data © ENISA, reproduced with acknowledgement. EPSS scores by FIRST.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="credit">Created by <a href="https://github.com/indocanadian416">Pratik</a>. Inspired by <a href="https://zerodayclock.com/">Zero Day Clock</a>. <a href="https://github.com/eppser/zerodayclock-pipelines">See their open pipelines on GitHub</a>.</p>
+    <p>PatchGap is independent and not affiliated with Zero Day Clock, CISA or any listed source.</p>
+    <p class="links"><a href="https://github.com/indocanadian416/PatchGap">Repository</a> <a href="https://github.com/indocanadian416/PatchGap/issues/new?template=data-mistake.yml">Report a mistake</a> <a href="https://github.com/indocanadian416/PatchGap/blob/main/CONTRIBUTING.md">Contribute</a> <a href="https://github.com/indocanadian416/PatchGap/blob/main/docs/DATA.md">Reuse the data</a></p>
+    <p class="fine">Page built <time datetime="{{BUILT_ISO}}">{{BUILT_AT}}</time>.</p>
+  </div>
+</footer>
+<script type="application/json" id="snapshot" data-version="{{VERSION}}">{{SNAPSHOT}}</script>
+</body>
+</html>

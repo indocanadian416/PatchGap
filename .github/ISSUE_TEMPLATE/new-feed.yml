@@ -1,0 +1,43 @@
+name: New feed suggestion
+description: Suggest a catalogue or data source PatchGap should read.
+title: "Feed: "
+labels: [feed]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Feed name and owner
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official address of the machine-readable data
+    validations:
+      required: true
+  - type: input
+    id: terms
+    attributes:
+      label: Licence or terms of use
+      description: PatchGap only adds feeds whose terms allow public display. Link the terms page.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What does it provide?
+      options:
+        - Exploited vulnerabilities (original listings)
+        - Exploited vulnerabilities (copy of another catalogue)
+        - New or updated CVE records
+        - Public exploit code
+        - Scores
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What would it add?
+      description: For example, how often it lists CVEs before CISA does, and how it confirms exploitation.
+    validations:
+      required: true
