@@ -339,7 +339,7 @@
           h("td", { "data-label": "Exploit code" }, (v.exploit.signals || []).map(function (s) { return s.name; }).join(", ") || "—")));
       });
       var cap = rows.length + " " + plural(rows.length, "CVE", "CVEs") + " in this window, sorted by CVSS, then EPSS." +
-        (unscored ? " " + unscored + " not yet scored " + plural(unscored, "is", "are") + " listed last." : "");
+        (unscored ? " " + unscored + " without a CVSS score " + plural(unscored, "is", "are") + " listed last." : "");
       host.appendChild(h("table", { class: "stack" }, h("caption", null, cap),
         h("thead", null, h("tr", null, ["CVE", "Product", "Description", "CVSS", "EPSS", "Since published", "Exploit code"].map(function (x, i) {
           return h("th", { scope: "col", class: i >= 3 && i <= 5 ? "num" : null }, x);

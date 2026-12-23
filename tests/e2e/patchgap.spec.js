@@ -63,7 +63,7 @@ test.describe("content", () => {
     await open(page);
     const rows = page.locator("#new-table tbody tr");
     await expect(rows.last()).toContainText("Not scored");
-    await expect(page.locator("#new-table caption")).toContainText("1 not yet scored is listed last");
+    await expect(page.locator("#new-table caption")).toContainText("1 without a CVSS score is listed last");
   });
 
   test("no search, filter or refresh controls anywhere", async ({ page }) => {

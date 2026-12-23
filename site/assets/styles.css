@@ -217,9 +217,17 @@ input[type="range"] { width: 100%; height: 44px; margin: 0; accent-color: var(--
 th { white-space: nowrap; }
 @media (min-width: 721px) {
   .card .days { align-self: start; }
-  #new-table td:nth-child(1) { width: 11rem; }
-  #new-table td:nth-child(2) { width: 12rem; }
-  #new-table td:nth-child(7) { width: 12rem; }
+  #new-table table { table-layout: fixed; }
+  #new-table th { white-space: normal; }
+  #new-table th:nth-child(1) { width: 10.5rem; }
+  #new-table th:nth-child(2) { width: 10rem; }
+  #new-table th:nth-child(3) { width: auto; }
+  #new-table th:nth-child(4), #new-table th:nth-child(5) { width: 6.5rem; }
+  #new-table th:nth-child(6) { width: 8rem; }
+  #new-table th:nth-child(7) { width: 10rem; }
+  #new-table th, #new-table td { overflow-wrap: normal; word-break: normal; }
+  #new-table td:nth-child(3) { overflow-wrap: anywhere; }
+  #new-table td.num { white-space: normal; }
 }
 
 /* the seven-column table stacks earlier, on tablets too */
