@@ -184,14 +184,15 @@ class Engine:
             pub = parse_time(rec.get("pub"))
             if not pub or rec.get("st") == "REJECTED" or self.now - pub > KEEP:
                 continue
-            times = [t for t in (parse_time(v if isinstance(v, str) else (v or [None])[0]) for v in sig.values()) if t]
+            times = [t for k, v in sig.items() if k not in ("pocCreated", "baseline")
+                     for t in [parse_time(v if isinstance(v, str) else (v or [None])[0])] if t]
             if not times:
                 continue
             first = min(times)
             if first - pub > KEEP:
                 continue
             at = max(pub, first)
-            fs = iso(at) if self.bootstrap else self.run_id
+            fs = iso(at) if self.bootstrap or sig.get("baseline") else self.run_id
             label = "Published with public exploit code" if first <= pub + timedelta(hours=24) else "Gained public exploit code"
             ev = {"id": f"exploit:{cve}", "kind": "exploit", "cve": cve, "source": "exploit", "at": iso(at), "date": iso(at)[:10],
                   "firstSeen": fs, "late": is_late(fs, iso(at), None), "label": label, "bulk": None, "run": self.run_id}

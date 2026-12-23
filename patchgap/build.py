@@ -191,17 +191,27 @@ def collect(run):
               if r.get("st") != "REJECTED" and (p := parse_time(r.get("pub"))) and now - p <= timedelta(days=30)}
     try:
         tree = feeds.poc_tree({c.split("-")[1] for c in recent})
-        checked = 0
+        # Until one full pass has finished (300 checks per run), repositories found count as starting data:
+        # they keep their own date and are not shown as news, the same rule as a first run.
+        baseline = run.bootstrap or not st.get("pocBaselined")
+        checked, backlog = 0, False
         for cve in sorted(recent):
             sha = tree.get(cve)
-            if not sha or st["pocSha"].get(cve) == sha or checked >= 300:
+            if not sha or st["pocSha"].get(cve) == sha:
+                continue
+            if checked >= POC_CHECKS:
+                backlog = True
                 continue
             created = feeds.poc_entries(cve, (recent[cve].get("pub") or "")[:10])
             checked += 1
             st["pocSha"][cve] = sha
             if created:
-                eng.note_exploit(cve, "poc", created[0] if run.bootstrap else iso(now))
+                eng.note_exploit(cve, "poc", created[0] if baseline else iso(now))
                 st["exploits"][cve]["pocCreated"] = created[0]
+                if baseline:
+                    st["exploits"][cve]["baseline"] = True
+        if not backlog:
+            st["pocBaselined"] = True
         st["pocSha"] = {c: s for c, s in st["pocSha"].items() if c in recent}
         run.ok("poc", len(tree))
     except Exception as e:
@@ -270,6 +280,8 @@ SOURCE_URL = {
     "other": "https://vulnerability.circl.lu/vuln/{cve}",
     "vulncheck": "https://vulncheck.com/kev",
 }
+POC_CHECKS = 300
+
 SIGNAL_NAMES = {"nuclei": "Nuclei template", "metasploit": "Metasploit module", "poc": "GitHub repository (unverified)",
                 "cisa-poc": "CISA: proof of concept public", "cisa-active": "CISA: active exploitation"}
 
@@ -299,7 +311,7 @@ def cve_view(cve, st, ctx):
     ex = st["exploits"].get(cve) or {}
     signals = []
     for k, v in ex.items():
-        if k == "pocCreated" or k not in SIGNAL_NAMES:
+        if k in ("pocCreated", "baseline") or k not in SIGNAL_NAMES:
             continue
         note = "seen by PatchGap"
         when = v

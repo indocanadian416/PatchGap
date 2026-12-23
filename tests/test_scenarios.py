@@ -179,6 +179,34 @@ class NewExploitCode(Base):
         v = self.box.today()["cves"]["CVE-2026-6003"]
         self.assertEqual(v["exploit"]["signals"][0]["note"], "repository created (unverified)")
 
+    def test_poc_backlog_after_first_run_is_not_news(self):
+        """More repositories than one run checks: the rest of the first pass keeps its own dates, not shown as new."""
+        from patchgap import build
+        old = build.POC_CHECKS
+        build.POC_CHECKS = 3
+        try:
+            boot = Sandbox()
+            w = World(T0)
+            for i in range(8):
+                cid = f"CVE-2026-62{i:02d}"
+                w.add_record(cid, iso(T0 - timedelta(days=20)))
+                w.poc[cid] = [iso(T0 - timedelta(days=19))]
+            boot.run(w)                                  # first run: checks 3
+            for _ in range(3):                           # later runs finish the pass
+                w.now += timedelta(minutes=30)
+                boot.run(w)
+            self.assertEqual(len(boot.today()["cves"].keys() & {f"CVE-2026-62{i:02d}" for i in range(8)}), 0)
+            self.assertEqual(boot.window_events("exploit"), [])
+            # After the pass, a new repository for a recent CVE is news again.
+            w.poc["CVE-2026-6201"].append(iso(w.now))
+            w.add_record("CVE-2026-6299", iso(w.now - timedelta(days=2)))
+            w.poc["CVE-2026-6299"] = [iso(w.now)]
+            w.now += timedelta(minutes=30)
+            boot.run(w)
+            self.assertEqual([e["cve"] for e in boot.window_events("exploit")], ["CVE-2026-6299"])
+        finally:
+            build.POC_CHECKS = old
+
 
 class FeedMistakes(Base):
     def test_nvd_ignoring_its_filter_fails_only_nvd(self):
