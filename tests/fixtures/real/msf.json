@@ -1,2309 +1,2155 @@
 {
-"auxiliary_admin/2wire/xslt_password_reset": {
-"name": "2Wire Cross-Site Request Forgery Password Reset Vulnerability",
-"fullname": "auxiliary/admin/2wire/xslt_password_reset",
-"aliases": [],
-"rank": 300,
-"disclosure_date": "2007-08-15",
-"type": "auxiliary",
-"author": [
-"hkm <hkm@hakim.ws>",
-"Travis Phillips"
-],
-"description": "This module will reset the admin password on a 2Wire wireless router.  This is\n          done by using the /xslt page where authentication is not required, thus allowing\n          configuration changes (such as resetting the password) as administrators.",
-"references": [
-"CVE-2007-4387",
-"OSVDB-37667",
-"BID-36075",
-"URL-https://seclists.org/bugtraq/2007/Aug/225"
-],
-"platform": "",
-"arch": "",
-"rport": 80,
-"autofilter_ports": [
-80,
-8080,
-443,
-8000,
-8888,
-8880,
-8008,
-3000,
-8443
-],
-"autofilter_services": [
-"http",
-"https"
-],
-"targets": null,
-"mod_time": "2025-05-21 08:32:40 +0000",
-"path": "/modules/auxiliary/admin/2wire/xslt_password_reset.rb",
-"is_install_path": true,
-"ref_name": "admin/2wire/xslt_password_reset",
-"check": false,
-"post_auth": false,
-"default_credential": false,
-"notes": {
-"Stability": [
-"crash-safe"
-],
-"SideEffects": [
-"ioc-in-logs",
-"config-changes"
-],
-"Reliability": []
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": []
-},
-"auxiliary_admin/android/google_play_store_uxss_xframe_rce": {
-"name": "Android Browser RCE Through Google Play Store XFO",
-"fullname": "auxiliary/admin/android/google_play_store_uxss_xframe_rce",
-"aliases": [],
-"rank": 300,
-"disclosure_date": "2014-09-01",
-"type": "auxiliary",
-"author": [
-"Rafay Baloch",
-"joev <joev@metasploit.com>"
-],
-"description": "This module combines two vulnerabilities to achieve remote code\n          execution on affected Android devices. First, the module exploits\n          CVE-2014-6041, a Universal Cross-Site Scripting (UXSS) vulnerability present in\n          versions of Android's open source stock browser (the AOSP Browser) prior to\n          4.4. Second, the Google Play store's web interface fails to enforce a\n          X-Frame-Options: DENY header (XFO) on some error pages, and therefore, can be\n          targeted for script injection. As a result, this leads to remote code execution\n          through Google Play's remote installation feature, as any application available\n          on the Google Play store can be installed and launched on the user's device.\n\n          This module requires that the user is logged into Google with a vulnerable browser.\n\n          To list the activities in an APK, you can use `aapt dump badging /path/to/app.apk`.",
-"references": [
-"URL-http://web.archive.org/web/20230321034739/https://www.rapid7.com/blog/post/2014/09/15/major-android-bug-is-a-privacy-disaster-cve-2014-6041/",
-"URL-https://web.archive.org/web/20150316151817/http://1337day.com/exploit/description/22581",
-"OSVDB-110664",
-"CVE-2014-6041"
-],
-"platform": "",
-"arch": "",
-"rport": null,
-"autofilter_ports": [],
-"autofilter_services": [],
-"targets": null,
-"mod_time": "2026-12-17 00:10:25 +0000",
-"path": "/modules/auxiliary/admin/android/google_play_store_uxss_xframe_rce.rb",
-"is_install_path": true,
-"ref_name": "admin/android/google_play_store_uxss_xframe_rce",
-"check": false,
-"post_auth": false,
-"default_credential": false,
-"notes": {
-"Stability": [
-"crash-safe"
-],
-"SideEffects": [
-"ioc-in-logs",
-"artifacts-on-disk"
-],
-"Reliability": []
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": [
-{
-"name": "WebServer",
-"description": "Serve exploit via web server"
-}
-]
-},
-"auxiliary_admin/appletv/appletv_display_image": {
-"name": "Apple TV Image Remote Control",
-"fullname": "auxiliary/admin/appletv/appletv_display_image",
-"aliases": [],
-"rank": 300,
-"disclosure_date": null,
-"type": "auxiliary",
-"author": [
-"0a29406d9794e4f9b30b3c5d6702c708",
-"sinn3r <sinn3r@metasploit.com>"
-],
-"description": "This module will show an image on an AppleTV device for a period of time.\n          Some AppleTV devices are actually password-protected, in that case please\n          set the PASSWORD datastore option. For password brute forcing, please see\n          the module auxiliary/scanner/http/appletv_login.",
-"references": [
-"URL-http://nto.github.io/AirPlay.html"
-],
-"platform": "",
-"arch": "",
-"rport": 7000,
-"autofilter_ports": [
-80,
-8080,
-443,
-8000,
-8888,
-8880,
-8008,
-3000,
-8443
-],
-"autofilter_services": [
-"http",
-"https"
-],
-"targets": null,
-"mod_time": "2026-03-26 20:17:21 +0000",
-"path": "/modules/auxiliary/admin/appletv/appletv_display_image.rb",
-"is_install_path": true,
-"ref_name": "admin/appletv/appletv_display_image",
-"check": false,
-"post_auth": false,
-"default_credential": false,
-"notes": {
-"Stability": [
-"crash-safe"
-],
-"SideEffects": [
-"ioc-in-logs",
-"screen-effects"
-],
-"Reliability": []
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": []
-},
-"auxiliary_admin/appletv/appletv_display_video": {
-"name": "Apple TV Video Remote Control",
-"fullname": "auxiliary/admin/appletv/appletv_display_video",
-"aliases": [],
-"rank": 300,
-"disclosure_date": null,
-"type": "auxiliary",
-"author": [
-"0a29406d9794e4f9b30b3c5d6702c708",
-"sinn3r <sinn3r@metasploit.com>"
-],
-"description": "This module plays a video on an AppleTV device. Note that\n          AppleTV can be somewhat picky about the server that hosts the video.\n          Tested servers include default IIS, default Apache, and Ruby's WEBrick.\n          For WEBrick, the default MIME list may need to be updated, depending on\n          what media file is to be played. Python SimpleHTTPServer is not\n          recommended. Also, if you're playing a video, the URL must be an IP\n          address. Some AppleTV devices are actually password-protected; in that\n          case please set the PASSWORD datastore option. For password\n          brute forcing, please see the module auxiliary/scanner/http/appletv_login.",
-"references": [
-"URL-http://nto.github.io/AirPlay.html"
-],
-"platform": "",
-"arch": "",
-"rport": 7000,
-"autofilter_ports": [
-80,
-8080,
-443,
-8000,
-8888,
-8880,
-8008,
-3000,
-8443
-],
-"autofilter_services": [
-"http",
-"https"
-],
-"targets": null,
-"mod_time": "2026-03-26 20:30:40 +0000",
-"path": "/modules/auxiliary/admin/appletv/appletv_display_video.rb",
-"is_install_path": true,
-"ref_name": "admin/appletv/appletv_display_video",
-"check": false,
-"post_auth": false,
-"default_credential": false,
-"notes": {
-"Stability": [
-"crash-safe"
-],
-"SideEffects": [
-"ioc-in-logs",
-"screen-effects"
-],
-"Reliability": []
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": []
-},
-"auxiliary_admin/atg/atg_client": {
-"name": "Veeder-Root Automatic Tank Gauge (ATG) Administrative Client",
-"fullname": "auxiliary/admin/atg/atg_client",
-"aliases": [],
-"rank": 300,
-"disclosure_date": null,
-"type": "auxiliary",
-"author": [
-"Jon Hart <jon_hart@rapid7.com>"
-],
-"description": "This module acts as a simplistic administrative client for interfacing\n        with Veeder-Root Automatic Tank Gauges (ATGs) or other devices speaking\n        the TLS-250 and TLS-350 protocols.  This has been tested against\n        GasPot and Conpot, both honeypots meant to simulate ATGs; it has not\n        been tested against anything else, so use at your own risk.",
-"references": [
-"URL-https://www.rapid7.com/blog/post/2015/01/22/the-internet-of-gas-station-tank-gauges/",
-"URL-https://www.trendmicro.com/vinfo/us/security/news/cybercrime-and-digital-threats/the-gaspot-experiment",
-"URL-https://github.com/sjhilt/GasPot",
-"URL-https://github.com/mushorg/conpot",
-"URL-https://www.veeder.com/us/automatic-tank-gauge-atg-consoles",
-"URL-https://cdn.chipkin.com/files/liz/576013-635.pdf",
-"URL-https://docs.veeder.com/gold/download.cfm?doc_id=6227"
-],
-"platform": "",
-"arch": "",
-"rport": 10001,
-"autofilter_ports": [],
-"autofilter_services": [],
-"targets": null,
-"mod_time": "2025-05-21 08:32:40 +0000",
-"path": "/modules/auxiliary/admin/atg/atg_client.rb",
-"is_install_path": true,
-"ref_name": "admin/atg/atg_client",
-"check": false,
-"post_auth": false,
-"default_credential": false,
-"notes": {
-"Stability": [],
-"SideEffects": [
-"ioc-in-logs"
-],
-"Reliability": []
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": [
-{
-"name": "ALARM",
-"description": "I30200 Sensor alarm history (untested)"
-},
-{
-"name": "ALARM_RESET",
-"description": "IS00300 Remote alarm reset (untested)"
-},
-{
-"name": "CLEAR_RESET",
-"description": "IS00200 Clear Reset Flag (untested)"
-},
-{
-"name": "DELIVERY",
-"description": "I20200 Delivery report"
-},
-{
-"name": "INVENTORY",
-"description": "200/I20100 In-tank inventory report"
-},
-{
-"name": "LEAK",
-"description": "I20300 Leak report"
-},
-{
-"name": "RELAY",
-"description": "I40600 Relay status (untested)"
-},
-{
-"name": "RESET",
-"description": "IS00100 Reset (untested)"
-},
-{
-"name": "SENSOR",
-"description": "I30100 Sensor status (untested)"
-},
-{
-"name": "SENSOR_DIAG",
-"description": "IB0100 Sensor diagnostics (untested)"
-},
-{
-"name": "SET_TANK_NAME",
-"description": "S602 set tank name (use TANK_NUMBER and TANK_NAME options)"
-},
-{
-"name": "SHIFT",
-"description": "I20400 Shift report"
-},
-{
-"name": "STATUS",
-"description": "I20500 In-tank status report"
-},
-{
-"name": "SYSTEM_STATUS",
-"description": "I10100 System status report (untested)"
-},
-{
-"name": "TANK_ALARM",
-"description": "I20600 Tank alarm history (untested)"
-},
-{
-"name": "TANK_DIAG",
-"description": "IA0100 Tank diagnostics (untested)"
-},
-{
-"name": "VERSION",
-"description": "Version information"
-}
-]
-},
-"auxiliary_admin/aws/aws_launch_instances": {
-"name": "Launches Hosts in AWS",
-"fullname": "auxiliary/admin/aws/aws_launch_instances",
-"aliases": [],
-"rank": 300,
-"disclosure_date": null,
-"type": "auxiliary",
-"author": [
-"Javier Godinez <godinezj@gmail.com>"
-],
-"description": "This module will attempt to launch an AWS instances (hosts) in EC2.",
-"references": [
-"URL-https://drive.google.com/open?id=0B2Ka7F_6TetSNFdfbkI1cnJHUTQ",
-"URL-https://published-prd.lanyonevents.com/published/rsaus17/sessionsFiles/4721/IDY-W10-DevSecOps-on-the-Offense-Automating-Amazon-Web-Services-Account-Takeover.pdf"
-],
-"platform": "",
-"arch": "",
-"rport": 443,
-"autofilter_ports": [],
-"autofilter_services": [],
-"targets": null,
-"mod_time": "2025-05-21 08:32:40 +0000",
-"path": "/modules/auxiliary/admin/aws/aws_launch_instances.rb",
-"is_install_path": true,
-"ref_name": "admin/aws/aws_launch_instances",
-"check": false,
-"post_auth": false,
-"default_credential": false,
-"notes": {
-"Stability": [
-"crash-safe"
-],
-"SideEffects": [
-"ioc-in-logs"
-],
-"Reliability": []
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": []
-},
-"auxiliary_admin/backupexec/dump": {
-"name": "Veritas Backup Exec Windows Remote File Access",
-"fullname": "auxiliary/admin/backupexec/dump",
-"aliases": [],
-"rank": 300,
-"disclosure_date": "2005-08-12",
-"type": "auxiliary",
-"author": [
-"hdm <x@hdm.io>",
-"Unknown"
-],
-"description": "This module abuses a logic flaw in the Backup Exec Windows Agent to download\n          arbitrary files from the system. This flaw was found by someone who wishes to\n          remain anonymous and affects all known versions of the Backup Exec Windows Agent. The\n          output file is in 'MTF' format, which can be extracted by the 'NTKBUp' program\n          listed in the references section. To transfer an entire directory, specify a\n          path that includes a trailing backslash.",
-"references": [
-"CVE-2005-2611",
-"OSVDB-18695",
-"BID-14551",
-"URL-https://web.archive.org/web/20120227144337/http://www.fpns.net/willy/msbksrc.lzh"
-],
-"platform": "",
-"arch": "",
-"rport": 10000,
-"autofilter_ports": [],
-"autofilter_services": [],
-"targets": null,
-"mod_time": "2026-12-17 00:10:25 +0000",
-"path": "/modules/auxiliary/admin/backupexec/dump.rb",
-"is_install_path": true,
-"ref_name": "admin/backupexec/dump",
-"check": false,
-"post_auth": false,
-"default_credential": false,
-"notes": {
-"Stability": [
-"crash-safe"
-],
-"SideEffects": [
-"ioc-in-logs"
-],
-"Reliability": []
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": [
-{
-"name": "Download",
-"description": "Download arbitrary file"
-}
-]
-},
-"auxiliary_admin/backupexec/registry": {
-"name": "Veritas Backup Exec Server Registry Access",
-"fullname": "auxiliary/admin/backupexec/registry",
-"aliases": [],
-"rank": 300,
-"disclosure_date": "2005-06-23",
-"type": "auxiliary",
-"author": [
-"hdm <x@hdm.io>"
-],
-"description": "This modules exploits a remote registry access flaw in the BackupExec Windows\n          Server RPC service. This vulnerability was discovered by Pedram Amini and is based\n          on the NDR stub information posted to openrce.org.\n          Please see the action list for the different attack modes.",
-"references": [
-"OSVDB-17627",
-"CVE-2005-0771",
-"URL-https://web.archive.org/web/20110801042138/http://labs.idefense.com/intelligence/vulnerabilities/display.php?id=269"
-],
-"platform": "",
-"arch": "",
-"rport": 6106,
-"autofilter_ports": [],
-"autofilter_services": [],
-"targets": null,
-"mod_time": "2026-12-17 00:10:25 +0000",
-"path": "/modules/auxiliary/admin/backupexec/registry.rb",
-"is_install_path": true,
-"ref_name": "admin/backupexec/registry",
-"check": false,
-"post_auth": false,
-"default_credential": false,
-"notes": {
-"Stability": [
-"crash-safe"
-],
-"SideEffects": [
-"ioc-in-logs"
-],
-"Reliability": []
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": [
-{
-"name": "Create Logon Notice",
-"description": "Add a logon notice"
-},
-{
-"name": "System Information",
-"description": "Dump system info (user, owner, OS, CPU...)"
-}
-]
-},
-"auxiliary_admin/chromecast/chromecast_reset": {
-"name": "Chromecast Factory Reset DoS",
-"fullname": "auxiliary/admin/chromecast/chromecast_reset",
-"aliases": [],
-"rank": 300,
-"disclosure_date": null,
-"type": "auxiliary",
-"author": [
-"wvu <wvu@metasploit.com>"
-],
-"description": "This module performs a factory reset on a Chromecast, causing a denial of service (DoS).\n          No user authentication is required.",
-"references": [
-"URL-http://www.google.com/intl/en/chrome/devices/chromecast/index.html"
-],
-"platform": "",
-"arch": "",
-"rport": 8008,
-"autofilter_ports": [
-80,
-8080,
-443,
-8000,
-8888,
-8880,
-8008,
-3000,
-8443
-],
-"autofilter_services": [
-"http",
-"https"
-],
-"targets": null,
-"mod_time": "2025-05-21 08:32:40 +0000",
-"path": "/modules/auxiliary/admin/chromecast/chromecast_reset.rb",
-"is_install_path": true,
-"ref_name": "admin/chromecast/chromecast_reset",
-"check": false,
-"post_auth": false,
-"default_credential": false,
-"notes": {
-"Stability": [
-"crash-os-down"
-],
-"SideEffects": [
-"ioc-in-logs"
-],
-"Reliability": []
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": [
-{
-"name": "Reboot",
-"description": "Reboot only"
-},
-{
-"name": "Reset",
-"description": "Factory reset"
-}
-]
-},
-"auxiliary_admin/chromecast/chromecast_youtube": {
-"name": "Chromecast YouTube Remote Control",
-"fullname": "auxiliary/admin/chromecast/chromecast_youtube",
-"aliases": [],
-"rank": 300,
-"disclosure_date": null,
-"type": "auxiliary",
-"author": [
-"wvu <wvu@metasploit.com>"
-],
-"description": "This module acts as a simple remote control for Chromecast YouTube.\n\n          Only the deprecated DIAL protocol is supported by this module.\n          Casting via the newer CASTV2 protocol is unsupported at this time.",
-"references": [
-"URL-http://www.google.com/intl/en/chrome/devices/chromecast/index.html"
-],
-"platform": "",
-"arch": "",
-"rport": 8008,
-"autofilter_ports": [
-80,
-8080,
-443,
-8000,
-8888,
-8880,
-8008,
-3000,
-8443
-],
-"autofilter_services": [
-"http",
-"https"
-],
-"targets": null,
-"mod_time": "2025-05-21 08:32:40 +0000",
-"path": "/modules/auxiliary/admin/chromecast/chromecast_youtube.rb",
-"is_install_path": true,
-"ref_name": "admin/chromecast/chromecast_youtube",
-"check": false,
-"post_auth": false,
-"default_credential": false,
-"notes": {
-"Stability": [
-"crash-safe"
-],
-"SideEffects": [
-"ioc-in-logs",
-"screen-effects"
-],
-"Reliability": []
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": [
-{
-"name": "Play",
-"description": "Play video"
-},
-{
-"name": "Stop",
-"description": "Stop video"
-}
-]
-},
-"auxiliary_admin/citrix/citrix_netscaler_config_decrypt": {
-"name": "Decrypt Citrix NetScaler Config Secrets",
-"fullname": "auxiliary/admin/citrix/citrix_netscaler_config_decrypt",
-"aliases": [],
-"rank": 300,
-"disclosure_date": "2022-05-19",
-"type": "auxiliary",
-"author": [
-"npm <npm@cesium137.io>"
-],
-"description": "This module takes a Citrix NetScaler ns.conf configuration file as\n          input and extracts secrets that have been stored with reversible\n          encryption. The module supports legacy NetScaler encryption (RC4)\n          as well as the newer AES-256-ECB and AES-256-CBC encryption types.\n          It is also possible to decrypt secrets protected by the Key\n          Encryption Key (KEK) method, provided the key fragment files F1.key\n          and F2.key are provided.",
-"references": [
-"URL-https://dozer.nz/posts/citrix-decrypt/",
-"URL-https://www.ferroquesystems.com/resource/citrix-adc-security-kek-files/"
-],
-"platform": "BSD",
-"arch": "",
-"rport": null,
-"autofilter_ports": [],
-"autofilter_services": [],
-"targets": null,
-"mod_time": "2024-01-07 15:02:53 +0000",
-"path": "/modules/auxiliary/admin/citrix/citrix_netscaler_config_decrypt.rb",
-"is_install_path": true,
-"ref_name": "admin/citrix/citrix_netscaler_config_decrypt",
-"check": false,
-"post_auth": false,
-"default_credential": false,
-"notes": {
-"Stability": [
-"crash-safe"
-],
-"Reliability": [
-"repeatable-session"
-],
-"SideEffects": [
-"artifacts-on-disk"
-]
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": [
-{
-"name": "Dump",
-"description": "Dump secrets from NetScaler configuration"
-}
-]
-},
-"auxiliary_admin/db2/db2rcmd": {
-"name": "IBM DB2 db2rcmd.exe Command Execution Vulnerability",
-"fullname": "auxiliary/admin/db2/db2rcmd",
-"aliases": [],
-"rank": 300,
-"disclosure_date": "2004-03-04",
-"type": "auxiliary",
-"author": [
-"MC <mc@metasploit.com>"
-],
-"description": "This module exploits a vulnerability in the Remote Command Server\n          component in IBM's DB2 Universal Database 8.1. An authenticated\n          attacker can send arbitrary commands to the DB2REMOTECMD named pipe\n          which could lead to administrator privileges.",
-"references": [
-"CVE-2004-0795",
-"OSVDB-4180",
-"BID-9821"
-],
-"platform": "",
-"arch": "",
-"rport": 445,
-"autofilter_ports": [
-139,
-445
-],
-"autofilter_services": [
-"netbios-ssn",
-"microsoft-ds"
-],
-"targets": null,
-"mod_time": "2025-05-21 08:32:40 +0000",
-"path": "/modules/auxiliary/admin/db2/db2rcmd.rb",
-"is_install_path": true,
-"ref_name": "admin/db2/db2rcmd",
-"check": false,
-"post_auth": true,
-"default_credential": false,
-"notes": {
-"Stability": [
-"crash-safe"
-],
-"SideEffects": [
-"ioc-in-logs"
-],
-"Reliability": []
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": []
-},
-"auxiliary_admin/dcerpc/cve_2020_1472_zerologon": {
-"name": "Netlogon Weak Cryptographic Authentication",
-"fullname": "auxiliary/admin/dcerpc/cve_2020_1472_zerologon",
-"aliases": [],
-"rank": 300,
-"disclosure_date": "2020-08-11",
-"type": "auxiliary",
-"author": [
-"Tom Tervoort",
-"Spencer McIntyre",
-"Dirk-jan Mollema"
-],
-"description": "A vulnerability exists within the Netlogon authentication process where the security properties granted by AES\n          are lost due to an implementation flaw related to the use of a static initialization vector (IV). An attacker\n          can leverage this flaw to target an Active Directory Domain Controller and make repeated authentication attempts\n          using NULL data fields which will succeed every 1 in 256 tries (~0.4%). This module leverages the vulnerability\n          to reset the machine account password to an empty string, which will then allow the attacker to authenticate as\n          the machine account. After exploitation, it's important to restore this password to it's original value. Failure\n          to do so can result in service instability.",
-"references": [
-"CVE-2020-1472",
-"URL-https://www.secura.com/blog/zero-logon",
-"URL-https://github.com/SecuraBV/CVE-2020-1472/blob/master/zerologon_tester.py",
-"URL-https://github.com/dirkjanm/CVE-2020-1472/blob/master/restorepassword.py",
-"ATT&CK-T1068",
-"ATT&CK-T1078"
-],
-"platform": "",
-"arch": "",
-"rport": null,
-"autofilter_ports": [
-139,
-445
-],
-"autofilter_services": [
-"netbios-ssn",
-"microsoft-ds"
-],
-"targets": null,
-"mod_time": "2026-12-17 01:35:40 +0000",
-"path": "/modules/auxiliary/admin/dcerpc/cve_2020_1472_zerologon.rb",
-"is_install_path": true,
-"ref_name": "admin/dcerpc/cve_2020_1472_zerologon",
-"check": true,
-"post_auth": false,
-"default_credential": false,
-"notes": {
-"AKA": [
-"Zerologon"
-],
-"Stability": [
-"crash-safe"
-],
-"Reliability": [],
-"SideEffects": [
-"config-changes",
-"ioc-in-logs"
-]
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": [
-{
-"name": "REMOVE",
-"description": "Remove the machine account password"
-},
-{
-"name": "RESTORE",
-"description": "Restore the machine account password"
-}
-]
-},
-"auxiliary_admin/dcerpc/cve_2022_26923_certifried": {
-"name": "Active Directory Certificate Services (ADCS) privilege escalation (Certifried)",
-"fullname": "auxiliary/admin/dcerpc/cve_2022_26923_certifried",
-"aliases": [],
-"rank": 300,
-"disclosure_date": "2022-05-10",
-"type": "auxiliary",
-"author": [
-"Oliver Lyak",
-"CravateRouge",
-"Erik Wynter",
-"Christophe De La Fuente"
-],
-"description": "This module exploits a privilege escalation vulnerability in Active\n          Directory Certificate Services (ADCS) to generate a valid certificate\n          impersonating the Domain Controller (DC) computer account. This\n          certificate is then used to authenticate to the target as the DC\n          account using PKINIT preauthentication mechanism. The module will get\n          and cache the Ticket-Granting-Ticket (TGT) for this account along\n          with its NTLM hash. Finally, it requests a TGS impersonating a\n          privileged user (Administrator by default). This TGS can then be used\n          by other modules or external tools.",
-"references": [
-"URL-https://research.ifcr.dk/certifried-active-directory-domain-privilege-escalation-cve-2022-26923-9e098fe298f4",
-"URL-https://cravaterouge.github.io/ad/privesc/2022/05/11/bloodyad-and-CVE-2022-26923.html",
-"CVE-2022-26923"
-],
-"platform": "",
-"arch": "",
-"rport": 445,
-"autofilter_ports": [
-139,
-445
-],
-"autofilter_services": [
-"netbios-ssn",
-"microsoft-ds"
-],
-"targets": null,
-"mod_time": "2026-12-17 00:10:25 +0000",
-"path": "/modules/auxiliary/admin/dcerpc/cve_2022_26923_certifried.rb",
-"is_install_path": true,
-"ref_name": "admin/dcerpc/cve_2022_26923_certifried",
-"check": false,
-"post_auth": true,
-"default_credential": false,
-"notes": {
-"AKA": [
-"Certifried"
-],
-"Reliability": [],
-"Stability": [
-"crash-safe"
-],
-"SideEffects": [
-"ioc-in-logs"
-]
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": [
-{
-"name": "AUTHENTICATE",
-"description": "Same as REQUEST_CERT but also authenticate"
-},
-{
-"name": "PRIVESC",
-"description": "Full privilege escalation attack"
-},
-{
-"name": "REQUEST_CERT",
-"description": "Request a certificate with DNS host name matching the DC"
-}
-]
-},
-"auxiliary_admin/dcerpc/esc_update_ldap_object": {
-"name": "Exploits AD CS Template misconfigurations which involve updating an LDAP object: ESC9, ESC10, and ESC16",
-"fullname": "auxiliary/admin/dcerpc/esc_update_ldap_object",
-"aliases": [],
-"rank": 300,
-"disclosure_date": null,
-"type": "auxiliary",
-"author": [
-"Will Schroeder",
-"Lee Christensen",
-"Oliver Lyak",
-"Spencer McIntyre",
-"jheysel-r7"
-],
-"description": "This module exploits Active Directory Certificate Services (AD CS) template misconfigurations, specifically\n          ESC9, ESC10, and ESC16, by updating an LDAP object and requesting a certificate on behalf of a target user.\n          The module leverages the auxiliary/admin/ldap/ldap_object_attribute module to update the LDAP object and the\n          admin/ldap/shadow_credentials module to add shadow credentials for the target user if the target password is\n          not provided. It then uses the admin/kerberos/get_ticket module to retrieve the NTLM hash of the target user\n          and requests a certificate via MS-ICPR. The resulting certificate can be used for various operations, such as\n          authentication.\n\n          The module ensures that any changes made by the ldap_object_attribute or shadow_credentials module are\n          reverted after execution to maintain system integrity.",
-"references": [
-"URL-https://github.com/GhostPack/Certify",
-"URL-https://github.com/ly4k/Certipy",
-"URL-https://medium.com/@offsecdeer/adcs-exploitation-series-part-2-certificate-mapping-esc15-6e19a6037760",
-"URL-https://www.thehacker.recipes/ad/movement/adcs/certificate-templates#esc16-a-compatibility-mode",
-"ATT&CK-T1098",
-"ATT&CK-T1649"
-],
-"platform": "",
-"arch": "",
-"rport": 445,
-"autofilter_ports": [
-139,
-445
-],
-"autofilter_services": [
-"netbios-ssn",
-"microsoft-ds"
-],
-"targets": null,
-"mod_time": "2026-04-07 13:27:23 +0000",
-"path": "/modules/auxiliary/admin/dcerpc/esc_update_ldap_object.rb",
-"is_install_path": true,
-"ref_name": "admin/dcerpc/esc_update_ldap_object",
-"check": false,
-"post_auth": true,
-"default_credential": false,
-"notes": {
-"Reliability": [],
-"Stability": [],
-"SideEffects": [
-"ioc-in-logs"
-],
-"AKA": [
-"ESC9",
-"ESC10",
-"ESC16"
-]
-},
-"session_types": [
-"smb"
-],
-"needs_cleanup": false,
-"actions": [
-{
-"name": "REQUEST_CERT",
-"description": "Request a certificate"
-}
-]
-},
-"auxiliary_admin/dcerpc/icpr_cert": {
-"name": "ICPR Certificate Management",
-"fullname": "auxiliary/admin/dcerpc/icpr_cert",
-"aliases": [],
-"rank": 300,
-"disclosure_date": null,
-"type": "auxiliary",
-"author": [
-"Will Schroeder",
-"Lee Christensen",
-"Oliver Lyak",
-"Spencer McIntyre"
-],
-"description": "Request certificates via MS-ICPR (Active Directory Certificate Services). Depending on the certificate\n          template's configuration the resulting certificate can be used for various operations such as authentication.\n          PFX certificate files that are saved are encrypted with a blank password.\n\n          This module is capable of exploiting ESC1, ESC2, ESC3, ESC13 and ESC15.",
-"references": [
-"URL-https://posts.specterops.io/certified-pre-owned-d95910965cd2",
-"URL-https://github.com/GhostPack/Certify",
-"URL-https://github.com/ly4k/Certipy",
-"ATT&CK-T1649"
-],
-"platform": "",
-"arch": "",
-"rport": 445,
-"autofilter_ports": [
-139,
-445
-],
-"autofilter_services": [
-"netbios-ssn",
-"microsoft-ds"
-],
-"targets": null,
-"mod_time": "2026-04-07 13:27:23 +0000",
-"path": "/modules/auxiliary/admin/dcerpc/icpr_cert.rb",
-"is_install_path": true,
-"ref_name": "admin/dcerpc/icpr_cert",
-"check": false,
-"post_auth": false,
-"default_credential": false,
-"notes": {
-"Reliability": [],
-"Stability": [],
-"SideEffects": [
-"ioc-in-logs"
-],
-"AKA": [
-"Certifry",
-"Certipy"
-]
-},
-"session_types": [
-"smb"
-],
-"needs_cleanup": false,
-"actions": [
-{
-"name": "REQUEST_CERT",
-"description": "Request a certificate"
-}
-]
-},
-"auxiliary_admin/dcerpc/samr_account": {
-"name": "SAMR Account Management",
-"fullname": "auxiliary/admin/dcerpc/samr_account",
-"aliases": [
-"auxiliary/admin/dcerpc/samr_computer"
-],
-"rank": 300,
-"disclosure_date": null,
-"type": "auxiliary",
-"author": [
-"JaGoTu",
-"Spencer McIntyre",
-"smashery"
-],
-"description": "Add, lookup and delete user / machine accounts via MS-SAMR. By default\n          standard active directory users can add up to 10 new computers to the\n          domain (MachineAccountQuota). Administrative privileges however are required\n          to delete the created accounts, or to create/delete user accounts.",
-"references": [
-"URL-https://github.com/SecureAuthCorp/impacket/blob/master/examples/addcomputer.py",
-"ATT&CK-T1136.002"
-],
-"platform": "",
-"arch": "",
-"rport": 445,
-"autofilter_ports": [
-139,
-445
-],
-"autofilter_services": [
-"netbios-ssn",
-"microsoft-ds"
-],
-"targets": null,
-"mod_time": "2026-02-09 22:48:42 +0000",
-"path": "/modules/auxiliary/admin/dcerpc/samr_account.rb",
-"is_install_path": true,
-"ref_name": "admin/dcerpc/samr_account",
-"check": false,
-"post_auth": false,
-"default_credential": false,
-"notes": {
-"Reliability": [],
-"Stability": [],
-"SideEffects": [
-"ioc-in-logs"
-],
-"AKA": [
-"samr_computer",
-"samr_user"
-]
-},
-"session_types": [
-"smb"
-],
-"needs_cleanup": false,
-"actions": [
-{
-"name": "ADD_COMPUTER",
-"description": "Add a computer account"
-},
-{
-"name": "ADD_USER",
-"description": "Add a user account"
-},
-{
-"name": "DELETE_ACCOUNT",
-"description": "Delete a computer or user account"
-},
-{
-"name": "LOOKUP_ACCOUNT",
-"description": "Lookup a computer or user account"
-}
-]
-},
-"auxiliary_admin/dns/dyn_dns_update": {
-"name": "DNS Server Dynamic Update Record Injection",
-"fullname": "auxiliary/admin/dns/dyn_dns_update",
-"aliases": [],
-"rank": 300,
-"disclosure_date": null,
-"type": "auxiliary",
-"author": [
-"King Sabri <king.sabri@gmail.com>",
-"Brent Cook <brent_cook@rapid7.com>"
-],
-"description": "This module allows adding and/or deleting a record to\n        any remote DNS server that allows unrestricted dynamic updates.",
-"references": [
-"URL-https://www.tenable.com/plugins/nessus/35372",
-"URL-https://github.com/KINGSABRI/CVE-in-Ruby/tree/master/NONE-CVE/DNSInject",
-"URL-https://www.christophertruncer.com/dns-modification-dnsinject-nessus-plugin-35372/",
-"URL-https://github.com/ChrisTruncer/PenTestScripts/blob/master/HostScripts/DNSInject.py"
-],
-"platform": "",
-"arch": "",
-"rport": null,
-"autofilter_ports": [],
-"autofilter_services": [],
-"targets": null,
-"mod_time": "2025-05-21 08:32:40 +0000",
-"path": "/modules/auxiliary/admin/dns/dyn_dns_update.rb",
-"is_install_path": true,
-"ref_name": "admin/dns/dyn_dns_update",
-"check": false,
-"post_auth": false,
-"default_credential": false,
-"notes": {
-"Stability": [
-"crash-safe"
-],
-"SideEffects": [
-"ioc-in-logs",
-"config-changes"
-],
-"Reliability": []
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": [
-{
-"name": "ADD",
-"description": "Add a new record. Fail if it already exists."
-},
-{
-"name": "DELETE",
-"description": "Delete an existing record."
-},
-{
-"name": "UPDATE",
-"description": "Add or update a record. (default)"
-}
-]
-},
-"auxiliary_admin/edirectory/edirectory_dhost_cookie": {
-"name": "Novell eDirectory DHOST Predictable Session Cookie",
-"fullname": "auxiliary/admin/edirectory/edirectory_dhost_cookie",
-"aliases": [],
-"rank": 300,
-"disclosure_date": "2009-11-13",
-"type": "auxiliary",
-"author": [
-"hdm <x@hdm.io>"
-],
-"description": "This module is able to predict the next session cookie value issued\n          by the DHOST web service of Novell eDirectory 8.8.5. An attacker can run\n          this module, wait until the real administrator logs in, then specify the\n          predicted cookie value to hijack their session.",
-"references": [
-"CVE-2009-4655",
-"OSVDB-60035"
-],
-"platform": "",
-"arch": "",
-"rport": 8030,
-"autofilter_ports": [],
-"autofilter_services": [],
-"targets": null,
-"mod_time": "2026-12-17 00:10:25 +0000",
-"path": "/modules/auxiliary/admin/edirectory/edirectory_dhost_cookie.rb",
-"is_install_path": true,
-"ref_name": "admin/edirectory/edirectory_dhost_cookie",
-"check": false,
-"post_auth": false,
-"default_credential": false,
-"notes": {
-"Stability": [
-"crash-safe"
-],
-"SideEffects": [],
-"Reliability": []
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": []
-},
-"auxiliary_admin/edirectory/edirectory_edirutil": {
-"name": "Novell eDirectory eMBox Unauthenticated File Access",
-"fullname": "auxiliary/admin/edirectory/edirectory_edirutil",
-"aliases": [],
-"rank": 300,
-"disclosure_date": "2008-03-25",
-"type": "auxiliary",
-"author": [
-"Nicob",
-"MC <mc@metasploit.com>",
-"sinn3r <sinn3r@metasploit.com>"
-],
-"description": "This module will access Novell eDirectory's eMBox service and can run the\n          following actions via the SOAP interface: GET_DN, READ_LOGS, LIST_SERVICES,\n          STOP_SERVICE, START_SERVICE, SET_LOGFILE.",
-"references": [
-"CVE-2008-0926",
-"BID-28441",
-"OSVDB-43690"
-],
-"platform": "",
-"arch": "",
-"rport": 8028,
-"autofilter_ports": [
-80,
-8080,
-443,
-8000,
-8888,
-8880,
-8008,
-3000,
-8443
-],
-"autofilter_services": [
-"http",
-"https"
-],
-"targets": null,
-"mod_time": "2026-12-17 00:10:25 +0000",
-"path": "/modules/auxiliary/admin/edirectory/edirectory_edirutil.rb",
-"is_install_path": true,
-"ref_name": "admin/edirectory/edirectory_edirutil",
-"check": false,
-"post_auth": false,
-"default_credential": false,
-"notes": {
-"Stability": [
-"crash-safe"
-],
-"SideEffects": [
-"ioc-in-logs"
-],
-"Reliability": []
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": [
-{
-"name": "GET_DN",
-"description": "Get DN"
-},
-{
-"name": "LIST_SERVICES",
-"description": "List services"
-},
-{
-"name": "READ_LOGS",
-"description": "Read all the log files"
-},
-{
-"name": "SET_LOGFILE",
-"description": "Read Log File"
-},
-{
-"name": "START_SERVICE",
-"description": "Start a service"
-},
-{
-"name": "STOP_SERVICE",
-"description": "Stop a service"
-}
-]
-},
-"auxiliary_admin/emc/alphastor_devicemanager_exec": {
-"name": "EMC AlphaStor Device Manager Arbitrary Command Execution",
-"fullname": "auxiliary/admin/emc/alphastor_devicemanager_exec",
-"aliases": [],
-"rank": 300,
-"disclosure_date": "2008-05-27",
-"type": "auxiliary",
-"author": [
-"MC <mc@metasploit.com>"
-],
-"description": "EMC AlphaStor Device Manager is prone to a remote command-injection vulnerability\n          because the application fails to properly sanitize user-supplied input.",
-"references": [
-"URL-http://labs.idefense.com/intelligence/vulnerabilities/display.php?id=703",
-"OSVDB-45715",
-"CVE-2008-2157",
-"BID-29398"
-],
-"platform": "",
-"arch": "",
-"rport": 3000,
-"autofilter_ports": [],
-"autofilter_services": [],
-"targets": null,
-"mod_time": "2025-05-21 08:32:40 +0000",
-"path": "/modules/auxiliary/admin/emc/alphastor_devicemanager_exec.rb",
-"is_install_path": true,
-"ref_name": "admin/emc/alphastor_devicemanager_exec",
-"check": false,
-"post_auth": false,
-"default_credential": false,
-"notes": {
-"Stability": [
-"crash-safe"
-],
-"SideEffects": [
-"ioc-in-logs"
-],
-"Reliability": []
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": []
-},
-"auxiliary_admin/emc/alphastor_librarymanager_exec": {
-"name": "EMC AlphaStor Library Manager Arbitrary Command Execution",
-"fullname": "auxiliary/admin/emc/alphastor_librarymanager_exec",
-"aliases": [],
-"rank": 300,
-"disclosure_date": "2008-05-27",
-"type": "auxiliary",
-"author": [
-"MC <mc@metasploit.com>"
-],
-"description": "EMC AlphaStor Library Manager is prone to a remote command-injection vulnerability\n          because the application fails to properly sanitize user-supplied input.",
-"references": [
-"URL-http://labs.idefense.com/intelligence/vulnerabilities/display.php?id=703",
-"CVE-2008-2157",
-"OSVDB-45715",
-"BID-29398"
-],
-"platform": "",
-"arch": "",
-"rport": 3500,
-"autofilter_ports": [],
-"autofilter_services": [],
-"targets": null,
-"mod_time": "2025-05-21 08:32:40 +0000",
-"path": "/modules/auxiliary/admin/emc/alphastor_librarymanager_exec.rb",
-"is_install_path": true,
-"ref_name": "admin/emc/alphastor_librarymanager_exec",
-"check": false,
-"post_auth": false,
-"default_credential": false,
-"notes": {
-"Stability": [
-"crash-safe"
-],
-"SideEffects": [
-"ioc-in-logs"
-],
-"Reliability": []
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": []
-},
-"auxiliary_admin/firetv/firetv_youtube": {
-"name": "Amazon Fire TV YouTube Remote Control",
-"fullname": "auxiliary/admin/firetv/firetv_youtube",
-"aliases": [],
-"rank": 300,
-"disclosure_date": null,
-"type": "auxiliary",
-"author": [
-"wvu <wvu@metasploit.com>"
-],
-"description": "This module acts as a simple remote control for the Amazon Fire TV's\n          YouTube app.\n\n          Tested on the Amazon Fire TV Stick.",
-"references": [
-"URL-http://http://web.archive.org/web/20210301101536/http://www.amazon.com/dp/B00CX5P8FC/?_encoding=UTF8",
-"URL-https://www.amazon.com/dp/B00GDQ0RMG/ref=fs_ftvs"
-],
-"platform": "",
-"arch": "",
-"rport": 8008,
-"autofilter_ports": [
-80,
-8080,
-443,
-8000,
-8888,
-8880,
-8008,
-3000,
-8443
-],
-"autofilter_services": [
-"http",
-"https"
-],
-"targets": null,
-"mod_time": "2025-05-21 08:32:40 +0000",
-"path": "/modules/auxiliary/admin/firetv/firetv_youtube.rb",
-"is_install_path": true,
-"ref_name": "admin/firetv/firetv_youtube",
-"check": false,
-"post_auth": false,
-"default_credential": false,
-"notes": {
-"Stability": [
-"crash-safe"
-],
-"SideEffects": [
-"ioc-in-logs",
-"screen-effects"
-],
-"Reliability": []
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": [
-{
-"name": "Play",
-"description": "Play video"
-},
-{
-"name": "Stop",
-"description": "Stop video"
-}
-]
-},
-"auxiliary_admin/hp/hp_data_protector_cmd": {
-"name": "HP Data Protector 6.1 EXEC_CMD Command Execution",
-"fullname": "auxiliary/admin/hp/hp_data_protector_cmd",
-"aliases": [],
-"rank": 300,
-"disclosure_date": "2011-02-07",
-"type": "auxiliary",
-"author": [
-"ch0ks",
-"c4an",
-"wireghoul",
-"sinn3r <sinn3r@metasploit.com>"
-],
-"description": "This module exploits HP Data Protector's omniinet process, specifically\n          against a Windows setup.\n\n          When an EXEC_CMD packet is sent, omniinet.exe will attempt to look\n          for that user-supplied filename with kernel32!FindFirstFileW().  If the file\n          is found, the process will then go ahead execute it with CreateProcess()\n          under a new thread.  If the filename isn't found, FindFirstFileW() will throw\n          an error (0x03), and then bails early without triggering CreateProcess().\n\n          Because of these behaviors, if you try to supply an argument, FindFirstFileW()\n          will look at that as part of the filename, and then bail.\n\n          Please note that when you specify the 'CMD' option, the base path begins\n          under C:\\.",
-"references": [
-"CVE-2011-0923",
-"OSVDB-72526",
-"ZDI-11-055",
-"URL-https://hackarandas.com/blog/2011/08/04/hp-data-protector-remote-shell-for-hpux/"
-],
-"platform": "",
-"arch": "",
-"rport": 5555,
-"autofilter_ports": [],
-"autofilter_services": [],
-"targets": null,
-"mod_time": "2026-04-02 17:30:43 +0000",
-"path": "/modules/auxiliary/admin/hp/hp_data_protector_cmd.rb",
-"is_install_path": true,
-"ref_name": "admin/hp/hp_data_protector_cmd",
-"check": false,
-"post_auth": false,
-"default_credential": false,
-"notes": {
-"Stability": [
-"crash-safe"
-],
-"SideEffects": [
-"ioc-in-logs"
-],
-"Reliability": []
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": []
-},
-"auxiliary_admin/hp/hp_ilo_create_admin_account": {
-"name": "HP iLO 4 1.00-2.50 Authentication Bypass Administrator Account Creation",
-"fullname": "auxiliary/admin/hp/hp_ilo_create_admin_account",
-"aliases": [],
-"rank": 300,
-"disclosure_date": "2017-08-24",
-"type": "auxiliary",
-"author": [
-"Fabien Perigaud <fabien.perigaud@synacktiv[dot]com>"
-],
-"description": "This module exploits an authentication bypass in HP iLO 4 1.00 to 2.50, triggered by a buffer\n          overflow in the Connection HTTP header handling by the web server.\n          Exploiting this vulnerability gives full access to the REST API, allowing arbitrary\n          accounts creation.",
-"references": [
-"CVE-2017-12542",
-"BID-100467",
-"URL-https://support.hpe.com/hpesc/public/docDisplay?docId=emr_na-hpesbhf03769en_us",
-"URL-https://www.synacktiv.com/en/publications/hp-ilo-talk-at-recon-brx-2018.html"
-],
-"platform": "",
-"arch": "",
-"rport": 443,
-"autofilter_ports": [
-80,
-8080,
-443,
-8000,
-8888,
-8880,
-8008,
-3000,
-8443
-],
-"autofilter_services": [
-"http",
-"https"
-],
-"targets": null,
-"mod_time": "2026-04-15 11:57:01 +0000",
-"path": "/modules/auxiliary/admin/hp/hp_ilo_create_admin_account.rb",
-"is_install_path": true,
-"ref_name": "admin/hp/hp_ilo_create_admin_account",
-"check": true,
-"post_auth": true,
-"default_credential": false,
-"notes": {
-"Stability": [
-"crash-safe"
-],
-"SideEffects": [
-"ioc-in-logs",
-"config-changes"
-],
-"Reliability": []
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": []
-},
-"auxiliary_admin/hp/hp_imc_som_create_account": {
-"name": "HP Intelligent Management SOM Account Creation",
-"fullname": "auxiliary/admin/hp/hp_imc_som_create_account",
-"aliases": [],
-"rank": 300,
-"disclosure_date": "2013-10-08",
-"type": "auxiliary",
-"author": [
-"rgod <rgod@autistici.org>",
-"juan vazquez <juan.vazquez@metasploit.com>"
-],
-"description": "This module exploits a lack of authentication and access control in HP Intelligent\n          Management, specifically in the AccountService RpcServiceServlet from the SOM component,\n          in order to create a SOM account with Account Management permissions. This module has\n          been tested successfully on HP Intelligent Management Center 5.2 E0401 and 5.1 E202 with\n          SOM 5.2 E0401 and SOM 5.1 E0201 over Windows 2003 SP2.",
-"references": [
-"CVE-2013-4824",
-"OSVDB-98249",
-"BID-62902",
-"ZDI-13-240",
-"URL-https://support.hpe.com/hpesc/public/docDisplay?docId=emr_na-c03943547"
-],
-"platform": "",
-"arch": "",
-"rport": 8080,
-"autofilter_ports": [
-80,
-8080,
-443,
-8000,
-8888,
-8880,
-8008,
-3000,
-8443
-],
-"autofilter_services": [
-"http",
-"https"
-],
-"targets": null,
-"mod_time": "2025-05-21 08:32:40 +0000",
-"path": "/modules/auxiliary/admin/hp/hp_imc_som_create_account.rb",
-"is_install_path": true,
-"ref_name": "admin/hp/hp_imc_som_create_account",
-"check": false,
-"post_auth": true,
-"default_credential": false,
-"notes": {
-"Stability": [
-"crash-safe"
-],
-"SideEffects": [
-"ioc-in-logs"
-],
-"Reliability": []
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": []
-},
-"auxiliary_admin/http/allegro_rompager_auth_bypass": {
-"name": "Allegro Software RomPager 'Misfortune Cookie' (CVE-2014-9222) Authentication Bypass",
-"fullname": "auxiliary/admin/http/allegro_rompager_auth_bypass",
-"aliases": [],
-"rank": 300,
-"disclosure_date": "2014-12-17",
-"type": "auxiliary",
-"author": [
-"Jon Hart <jon_hart@rapid7.com>",
-"Jan Trencansky <jan.trencansky@gmail.com>",
-"Lior Oppenheim"
-],
-"description": "This module exploits HTTP servers that appear to be vulnerable to the\n          'Misfortune Cookie' vulnerability which affects Allegro Software\n          Rompager versions before 4.34 and can allow attackers to authenticate\n          to the HTTP service as an administrator without providing valid\n          credentials.",
-"references": [
-"CVE-2014-9222",
-"URL-https://web.archive.org/web/20191006135858/http://mis.fortunecook.ie/",
-"URL-https://web.archive.org/web/20190207102911/http://mis.fortunecook.ie/misfortune-cookie-suspected-vulnerable.pdf",
-"URL-https://web.archive.org/web/20190623150837/http://mis.fortunecook.ie/too-many-cooks-exploiting-tr069_tal-oppenheim_31c3.pdf"
-],
-"platform": "",
-"arch": "",
-"rport": 80,
-"autofilter_ports": [
-80,
-8080,
-443,
-8000,
-8888,
-8880,
-8008,
-3000,
-8443
-],
-"autofilter_services": [
-"http",
-"https"
-],
-"targets": null,
-"mod_time": "2025-05-16 01:16:37 +0000",
-"path": "/modules/auxiliary/admin/http/allegro_rompager_auth_bypass.rb",
-"is_install_path": true,
-"ref_name": "admin/http/allegro_rompager_auth_bypass",
-"check": false,
-"post_auth": false,
-"default_credential": false,
-"notes": {
-"Stability": [
-"crash-safe"
-],
-"SideEffects": [
-"ioc-in-logs"
-],
-"Reliability": []
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": []
-},
-"auxiliary_admin/http/arris_motorola_surfboard_backdoor_xss": {
-"name": "Arris / Motorola Surfboard SBG6580 Web Interface Takeover",
-"fullname": "auxiliary/admin/http/arris_motorola_surfboard_backdoor_xss",
-"aliases": [],
-"rank": 300,
-"disclosure_date": "2015-04-08",
-"type": "auxiliary",
-"author": [
-"joev <joev@metasploit.com>"
-],
-"description": "The web interface for the Arris / Motorola Surfboard SBG6580 has\n          several vulnerabilities that, when combined, allow an arbitrary website to take\n          control of the modem, even if the user is not currently logged in. The attacker\n          must successfully know, or guess, the target's internal gateway IP address.\n          This is usually a default value of 192.168.0.1.\n\n          First, a hardcoded backdoor account was discovered in the source code\n          of one device with the credentials \"technician/yZgO8Bvj\". Due to lack of CSRF\n          in the device's login form, these credentials - along with the default\n          \"admin/motorola\" - can be sent to the device by an arbitrary website, thus\n          inadvertently logging the user into the router.\n\n          Once successfully logged in, a persistent XSS vulnerability is\n          exploited in the firewall configuration page. This allows injection of\n          Javascript that can perform any available action in the router interface.\n\n          The following firmware versions have been tested as vulnerable:\n\n          SBG6580-6.5.2.0-GA-06-077-NOSH, and\n          SBG6580-8.6.1.0-GA-04-098-NOSH",
-"references": [
-"CVE-2015-0964",
-"CVE-2015-0965",
-"CVE-2015-0966",
-"URL-http://web.archive.org/web/20220810083803/https://www.rapid7.com/blog/post/2015/06/05/r7-2015-01-csrf-backdoor-and-persistent-xss-on-arris-motorola-cable-modems/"
-],
-"platform": "",
-"arch": "",
-"rport": null,
-"autofilter_ports": [],
-"autofilter_services": [],
-"targets": null,
-"mod_time": "2025-05-16 01:16:37 +0000",
-"path": "/modules/auxiliary/admin/http/arris_motorola_surfboard_backdoor_xss.rb",
-"is_install_path": true,
-"ref_name": "admin/http/arris_motorola_surfboard_backdoor_xss",
-"check": false,
-"post_auth": false,
-"default_credential": false,
-"notes": {
-"Stability": [
-"crash-safe"
-],
-"SideEffects": [
-"ioc-in-logs",
-"config-changes"
-],
-"Reliability": []
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": [
-{
-"name": "WebServer",
-"description": "Serve exploit via web server"
-}
-]
-},
-"auxiliary_admin/http/atlassian_confluence_auth_bypass": {
-"name": "Atlassian Confluence Data Center and Server Authentication Bypass via Broken Access Control",
-"fullname": "auxiliary/admin/http/atlassian_confluence_auth_bypass",
-"aliases": [],
-"rank": 300,
-"disclosure_date": "2023-10-04",
-"type": "auxiliary",
-"author": [
-"Unknown",
-"Emir Polat"
-],
-"description": "This module exploits a broken access control vulnerability in Atlassian Confluence servers leading to an authentication bypass.\n          A specially crafted request can be create new admin account without authentication on the target Atlassian server.",
-"references": [
-"CVE-2023-22515",
-"URL-https://confluence.atlassian.com/security/cve-2023-22515-privilege-escalation-vulnerability-in-confluence-data-center-and-server-1295682276.html",
-"URL-https://nvd.nist.gov/vuln/detail/CVE-2023-22515",
-"URL-https://attackerkb.com/topics/Q5f0ItSzw5/cve-2023-22515/rapid7-analysis"
-],
-"platform": "",
-"arch": "",
-"rport": 8090,
-"autofilter_ports": [
-80,
-8080,
-443,
-8000,
-8888,
-8880,
-8008,
-3000,
-8443
-],
-"autofilter_services": [
-"http",
-"https"
-],
-"targets": null,
-"mod_time": "2026-04-22 11:52:36 +0000",
-"path": "/modules/auxiliary/admin/http/atlassian_confluence_auth_bypass.rb",
-"is_install_path": true,
-"ref_name": "admin/http/atlassian_confluence_auth_bypass",
-"check": true,
-"post_auth": true,
-"default_credential": false,
-"notes": {
-"Stability": [
-"crash-safe"
-],
-"Reliability": [
-"repeatable-session"
-],
-"SideEffects": [
-"ioc-in-logs",
-"config-changes"
-]
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": []
-},
-"auxiliary_admin/http/atlassian_data_center_cve_2026_21589": {
-"name": "Atlassian Data Center CVE-2026-21589 Arbitrary File Read and Crowd Privilege Escalation",
-"fullname": "auxiliary/admin/http/atlassian_data_center_cve_2026_21589",
-"aliases": [],
-"rank": 300,
-"disclosure_date": "2026-10-05",
-"type": "auxiliary",
-"author": [
-"Piotr Bazydlo ( <Piotr Bazydlo (@chudyPB)>",
-"Sonny",
-"Yordan Ganchev",
-"Christophe De La Fuente"
-],
-"description": "This module exploits an unauthenticated path traversal in the web resource\n          component used by Jira, Confluence, and Bitbucket Data Center. The check\n          safely reads a protected application file to confirm CVE-2026-21589.\n\n          Jira Software fixes are 9.12.40, 10.3.26, and 11.3.12. Jira Service\n          Management fixes are 5.12.40, 10.3.26, and 11.3.12. Confluence fixes\n          are 9.2.26 and 10.2.19. Bitbucket fixes are 9.4.26, 10.2.8, and 10.5.1.\n\n          The default action reads an operator-selected file within the application\n          root. Jira and Confluence can also use disclosed Crowd settings to create\n          or select a user and add target access and administrator memberships.\n          Crowd must be reachable from Metasploit. The Crowd application must allow\n          user creation, membership changes, and optional group creation.",
-"references": [
-"CVE-2026-21589",
-"URL-https://confluence.atlassian.com/security/cve-2026-21589-arbitrary-file-access-vulnerability-impacts-multiple-products-1870495748.html",
-"URL-https://labs.watchtowr.com/you-wont-hear-about-these-even-in-myths-atlassian-jira-confluence-and-more-pre-auth-arbitrary-file-read-cve-2026-21589/",
-"URL-https://github.com/watchtowrlabs/watchTowr-vs-Atlassian-CVE-2026-21589"
-],
-"platform": "",
-"arch": "",
-"rport": 80,
-"autofilter_ports": [
-80,
-8080,
-443,
-8000,
-8888,
-8880,
-8008,
-3000,
-8443
-],
-"autofilter_services": [
-"http",
-"https"
-],
-"targets": null,
-"mod_time": "2026-11-19 15:14:47 +0000",
-"path": "/modules/auxiliary/admin/http/atlassian_data_center_cve_2026_21589.rb",
-"is_install_path": true,
-"ref_name": "admin/http/atlassian_data_center_cve_2026_21589",
-"check": true,
-"post_auth": false,
-"default_credential": false,
-"notes": {
-"Stability": [
-"crash-safe"
-],
-"SideEffects": [
-"ioc-in-logs",
-"config-changes"
-],
-"Reliability": []
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": [
-{
-"name": "CREATE_USER",
-"description": "Create a new Crowd user and grant target administrator membership"
-},
-{
-"name": "MODIFY_PRIVILEGES",
-"description": "Grant an existing Crowd user target administrator membership"
-},
-{
-"name": "READ_FILE",
-"description": "Read a file from the Atlassian application root"
-}
-]
-},
-"auxiliary_admin/http/axigen_file_access": {
-"name": "Axigen Arbitrary File Read and Delete",
-"fullname": "auxiliary/admin/http/axigen_file_access",
-"aliases": [],
-"rank": 300,
-"disclosure_date": "2012-10-31",
-"type": "auxiliary",
-"author": [
-"Zhao Liang",
-"juan vazquez <juan.vazquez@metasploit.com>"
-],
-"description": "This module exploits a directory traversal vulnerability in the WebAdmin\n          interface of Axigen, which allows an authenticated user to read and delete\n          arbitrary files with SYSTEM privileges. The vulnerability is known to work on\n          Windows platforms. This module has been tested successfully on Axigen 8.10 over\n          Windows 2003 SP2.",
-"references": [
-"US-CERT-VU-586556",
-"CVE-2012-4940",
-"OSVDB-86802"
-],
-"platform": "",
-"arch": "",
-"rport": 9000,
-"autofilter_ports": [
-80,
-8080,
-443,
-8000,
-8888,
-8880,
-8008,
-3000,
-8443
-],
-"autofilter_services": [
-"http",
-"https"
-],
-"targets": null,
-"mod_time": "2025-05-16 01:16:37 +0000",
-"path": "/modules/auxiliary/admin/http/axigen_file_access.rb",
-"is_install_path": true,
-"ref_name": "admin/http/axigen_file_access",
-"check": false,
-"post_auth": true,
-"default_credential": false,
-"notes": {
-"Stability": [
-"os-resource-loss"
-],
-"SideEffects": [
-"ioc-in-logs"
-],
-"Reliability": []
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": [
-{
-"name": "Delete",
-"description": "Delete remote file"
-},
-{
-"name": "Read",
-"description": "Read remote file"
-}
-]
-},
-"auxiliary_admin/http/cfme_manageiq_evm_pass_reset": {
-"name": "Red Hat CloudForms Management Engine 5.1 miq_policy/explorer SQL Injection",
-"fullname": "auxiliary/admin/http/cfme_manageiq_evm_pass_reset",
-"aliases": [],
-"rank": 300,
-"disclosure_date": "2013-11-12",
-"type": "auxiliary",
-"author": [
-"Ramon de C Valle <rcvalle@metasploit.com>"
-],
-"description": "This module exploits a SQL injection vulnerability in the \"explorer\"\n        action of \"miq_policy\" controller of the Red Hat CloudForms Management\n        Engine 5.1 (ManageIQ Enterprise Virtualization Manager 5.0 and earlier) by\n        changing the password of the target account to the specified password.",
-"references": [
-"CVE-2013-2050",
-"CWE-89",
-"URL-https://bugzilla.redhat.com/show_bug.cgi?id=959062"
-],
-"platform": "",
-"arch": "",
-"rport": 443,
-"autofilter_ports": [
-80,
-8080,
-443,
-8000,
-8888,
-8880,
-8008,
-3000,
-8443
-],
-"autofilter_services": [
-"http",
-"https"
-],
-"targets": null,
-"mod_time": "2026-06-17 11:11:50 +0000",
-"path": "/modules/auxiliary/admin/http/cfme_manageiq_evm_pass_reset.rb",
-"is_install_path": true,
-"ref_name": "admin/http/cfme_manageiq_evm_pass_reset",
-"check": false,
-"post_auth": true,
-"default_credential": false,
-"notes": {
-"Stability": [
-"crash-safe"
-],
-"SideEffects": [
-"ioc-in-logs",
-"config-changes"
-],
-"Reliability": []
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": []
-},
-"auxiliary_admin/http/cisco_7937g_ssh_privesc": {
-"name": "Cisco 7937G SSH Privilege Escalation",
-"fullname": "auxiliary/admin/http/cisco_7937g_ssh_privesc",
-"aliases": [],
-"rank": 300,
-"disclosure_date": "2020-06-02",
-"type": "auxiliary",
-"author": [
-"Cody Martin"
-],
-"description": "This module exploits a feature that should not be available \n\tvia the web interface. An unauthenticated user may change \n\tthe credentials for SSH access to any username and password \n\tcombination desired, giving access to administrative \n\tfunctions through an SSH connection.",
-"references": [
-"URL-https://web.archive.org/web/20200921054955/https://www.blacklanternsecurity.com/2020-08-07-Cisco-Unified-IP-Conference-Station-7937G/",
-"CVE-2020-16137"
-],
-"platform": "",
-"arch": "",
-"rport": null,
-"autofilter_ports": [],
-"autofilter_services": [],
-"targets": null,
-"mod_time": "2022-01-23 15:28:32 +0000",
-"path": "/modules/auxiliary/admin/http/cisco_7937g_ssh_privesc.py",
-"is_install_path": true,
-"ref_name": "admin/http/cisco_7937g_ssh_privesc",
-"check": false,
-"post_auth": true,
-"default_credential": false,
-"notes": {},
-"session_types": false,
-"needs_cleanup": false,
-"actions": []
-},
-"auxiliary_admin/http/cisco_ios_xe_cli_exec_cve_2023_20198": {
-"name": "Cisco IOX XE unauthenticated Command Line Interface (CLI) execution",
-"fullname": "auxiliary/admin/http/cisco_ios_xe_cli_exec_cve_2023_20198",
-"aliases": [],
-"rank": 300,
-"disclosure_date": "2023-10-16",
-"type": "auxiliary",
-"author": [
-"sfewer-r7"
-],
-"description": "This module leverages CVE-2023-20198 against vulnerable instances of Cisco IOS XE devices which have the\n          Web UI exposed. An attacker can execute arbitrary CLI commands with privilege level 15.\n\n          You must specify the IOS command mode to execute a CLI command in. Valid modes are `user`, `privileged`, and\n          `global`. To run a command in \"Privileged\" mode, set the `CMD` option to the command you want to run,\n          e.g. `show version` and set the `MODE` to `privileged`.  To run a command in \"Global Configuration\" mode, set\n          the `CMD` option to the command you want to run,  e.g. `username hax0r privilege 15 password hax0r` and set\n          the `MODE` to `global`.\n\n          The vulnerable IOS XE versions are:\n          16.1.1, 16.1.2, 16.1.3, 16.2.1, 16.2.2, 16.3.1, 16.3.2, 16.3.3, 16.3.1a, 16.3.4,\n          16.3.5, 16.3.5b, 16.3.6, 16.3.7, 16.3.8, 16.3.9, 16.3.10, 16.3.11, 16.4.1, 16.4.2,\n          16.4.3, 16.5.1, 16.5.1a, 16.5.1b, 16.5.2, 16.5.3, 16.6.1, 16.6.2, 16.6.3, 16.6.4,\n          16.6.5, 16.6.4s, 16.6.4a, 16.6.5a, 16.6.6, 16.6.5b, 16.6.7, 16.6.7a, 16.6.8, 16.6.9,\n          16.6.10, 16.7.1, 16.7.1a, 16.7.1b, 16.7.2, 16.7.3, 16.7.4, 16.8.1, 16.8.1a, 16.8.1b,\n          16.8.1s, 16.8.1c, 16.8.1d, 16.8.2, 16.8.1e, 16.8.3, 16.9.1, 16.9.2, 16.9.1a, 16.9.1b,\n          16.9.1s, 16.9.1c, 16.9.1d, 16.9.3, 16.9.2a, 16.9.2s, 16.9.3h, 16.9.4, 16.9.3s, 16.9.3a,\n          16.9.4c, 16.9.5, 16.9.5f, 16.9.6, 16.9.7, 16.9.8, 16.9.8a, 16.9.8b, 16.9.8c, 16.10.1,\n          16.10.1a, 16.10.1b, 16.10.1s, 16.10.1c, 16.10.1e, 16.10.1d, 16.10.2, 16.10.1f, 16.10.1g,\n          16.10.3, 16.11.1, 16.11.1a, 16.11.1b, 16.11.2, 16.11.1s, 16.11.1c, 16.12.1, 16.12.1s,\n          16.12.1a, 16.12.1c, 16.12.1w, 16.12.2, 16.12.1y, 16.12.2a, 16.12.3, 16.12.8, 16.12.2s,\n          16.12.1x, 16.12.1t, 16.12.2t, 16.12.4, 16.12.3s, 16.12.1z, 16.12.3a, 16.12.4a, 16.12.5,\n          16.12.6, 16.12.1z1, 16.12.5a, 16.12.5b, 16.12.1z2, 16.12.6a, 16.12.7, 16.12.9, 16.12.10,\n          17.1.1, 17.1.1a, 17.1.1s, 17.1.2, 17.1.1t, 17.1.3, 17.2.1, 17.2.1r, 17.2.1a, 17.2.1v,\n          17.2.2, 17.2.3, 17.3.1, 17.3.2, 17.3.3, 17.3.1a, 17.3.1w, 17.3.2a, 17.3.1x, 17.3.1z,\n          17.3.3a, 17.3.4, 17.3.5, 17.3.4a, 17.3.6, 17.3.4b, 17.3.4c, 17.3.5a, 17.3.5b, 17.3.7,\n          17.3.8, 17.4.1, 17.4.2, 17.4.1a, 17.4.1b, 17.4.1c, 17.4.2a, 17.5.1, 17.5.1a, 17.5.1b,\n          17.5.1c, 17.6.1, 17.6.2, 17.6.1w, 17.6.1a, 17.6.1x, 17.6.3, 17.6.1y, 17.6.1z, 17.6.3a,\n          17.6.4, 17.6.1z1, 17.6.5, 17.6.6, 17.7.1, 17.7.1a, 17.7.1b, 17.7.2, 17.10.1, 17.10.1a,\n          17.10.1b, 17.8.1, 17.8.1a, 17.9.1, 17.9.1w, 17.9.2, 17.9.1a, 17.9.1x, 17.9.1y, 17.9.3,\n          17.9.2a, 17.9.1x1, 17.9.3a, 17.9.4, 17.9.1y1, 17.11.1, 17.11.1a, 17.12.1, 17.12.1a,\n          17.11.99SW",
-"references": [
-"CVE-2023-20198",
-"URL-https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-iosxe-webui-privesc-j22SaA4z",
-"URL-http://web.archive.org/web/20250214093736/https://blog.talosintelligence.com/active-exploitation-of-cisco-ios-xe-software/",
-"URL-https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-iosxe-webui-privesc-j22SaA4z/cvrf/cisco-sa-iosxe-webui-privesc-j22SaA4z_cvrf.xml",
-"URL-https://www.horizon3.ai/cisco-ios-xe-cve-2023-20198-theory-crafting/",
-"URL-https://www.horizon3.ai/cisco-ios-xe-cve-2023-20198-deep-dive-and-poc/"
-],
-"platform": "",
-"arch": "",
-"rport": 443,
-"autofilter_ports": [
-80,
-8080,
-443,
-8000,
-8888,
-8880,
-8008,
-3000,
-8443
-],
-"autofilter_services": [
-"http",
-"https"
-],
-"targets": null,
-"mod_time": "2025-02-28 09:35:28 +0000",
-"path": "/modules/auxiliary/admin/http/cisco_ios_xe_cli_exec_cve_2023_20198.rb",
-"is_install_path": true,
-"ref_name": "admin/http/cisco_ios_xe_cli_exec_cve_2023_20198",
-"check": false,
-"post_auth": false,
-"default_credential": false,
-"notes": {
-"Stability": [
-"crash-safe"
-],
-"Reliability": [],
-"SideEffects": [
-"ioc-in-logs"
-]
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": []
-},
-"auxiliary_admin/http/cisco_ios_xe_os_exec_cve_2023_20273": {
-"name": "Cisco IOX XE unauthenticated OS command execution",
-"fullname": "auxiliary/admin/http/cisco_ios_xe_os_exec_cve_2023_20273",
-"aliases": [],
-"rank": 300,
-"disclosure_date": "2023-10-16",
-"type": "auxiliary",
-"author": [
-"sfewer-r7"
-],
-"description": "This module leverages both CVE-2023-20198 and CVE-2023-20273 against vulnerable instances of Cisco IOS XE\n          devices which have the Web UI exposed. An attacker can execute arbitrary OS commands with root privileges.\n\n          This module leverages CVE-2023-20198 to create a new admin user, then authenticating as this user,\n          CVE-2023-20273 is leveraged for OS command injection. The output of the command is written to a file and read\n          back via the webserver. Finally the output file is deleted and the admin user is removed.\n\n          The vulnerable IOS XE versions are:\n          16.1.1, 16.1.2, 16.1.3, 16.2.1, 16.2.2, 16.3.1, 16.3.2, 16.3.3, 16.3.1a, 16.3.4,\n          16.3.5, 16.3.5b, 16.3.6, 16.3.7, 16.3.8, 16.3.9, 16.3.10, 16.3.11, 16.4.1, 16.4.2,\n          16.4.3, 16.5.1, 16.5.1a, 16.5.1b, 16.5.2, 16.5.3, 16.6.1, 16.6.2, 16.6.3, 16.6.4,\n          16.6.5, 16.6.4s, 16.6.4a, 16.6.5a, 16.6.6, 16.6.5b, 16.6.7, 16.6.7a, 16.6.8, 16.6.9,\n          16.6.10, 16.7.1, 16.7.1a, 16.7.1b, 16.7.2, 16.7.3, 16.7.4, 16.8.1, 16.8.1a, 16.8.1b,\n          16.8.1s, 16.8.1c, 16.8.1d, 16.8.2, 16.8.1e, 16.8.3, 16.9.1, 16.9.2, 16.9.1a, 16.9.1b,\n          16.9.1s, 16.9.1c, 16.9.1d, 16.9.3, 16.9.2a, 16.9.2s, 16.9.3h, 16.9.4, 16.9.3s, 16.9.3a,\n          16.9.4c, 16.9.5, 16.9.5f, 16.9.6, 16.9.7, 16.9.8, 16.9.8a, 16.9.8b, 16.9.8c, 16.10.1,\n          16.10.1a, 16.10.1b, 16.10.1s, 16.10.1c, 16.10.1e, 16.10.1d, 16.10.2, 16.10.1f, 16.10.1g,\n          16.10.3, 16.11.1, 16.11.1a, 16.11.1b, 16.11.2, 16.11.1s, 16.11.1c, 16.12.1, 16.12.1s,\n          16.12.1a, 16.12.1c, 16.12.1w, 16.12.2, 16.12.1y, 16.12.2a, 16.12.3, 16.12.8, 16.12.2s,\n          16.12.1x, 16.12.1t, 16.12.2t, 16.12.4, 16.12.3s, 16.12.1z, 16.12.3a, 16.12.4a, 16.12.5,\n          16.12.6, 16.12.1z1, 16.12.5a, 16.12.5b, 16.12.1z2, 16.12.6a, 16.12.7, 16.12.9, 16.12.10,\n          17.1.1, 17.1.1a, 17.1.1s, 17.1.2, 17.1.1t, 17.1.3, 17.2.1, 17.2.1r, 17.2.1a, 17.2.1v,\n          17.2.2, 17.2.3, 17.3.1, 17.3.2, 17.3.3, 17.3.1a, 17.3.1w, 17.3.2a, 17.3.1x, 17.3.1z,\n          17.3.3a, 17.3.4, 17.3.5, 17.3.4a, 17.3.6, 17.3.4b, 17.3.4c, 17.3.5a, 17.3.5b, 17.3.7,\n          17.3.8, 17.4.1, 17.4.2, 17.4.1a, 17.4.1b, 17.4.1c, 17.4.2a, 17.5.1, 17.5.1a, 17.5.1b,\n          17.5.1c, 17.6.1, 17.6.2, 17.6.1w, 17.6.1a, 17.6.1x, 17.6.3, 17.6.1y, 17.6.1z, 17.6.3a,\n          17.6.4, 17.6.1z1, 17.6.5, 17.6.6, 17.7.1, 17.7.1a, 17.7.1b, 17.7.2, 17.10.1, 17.10.1a,\n          17.10.1b, 17.8.1, 17.8.1a, 17.9.1, 17.9.1w, 17.9.2, 17.9.1a, 17.9.1x, 17.9.1y, 17.9.3,\n          17.9.2a, 17.9.1x1, 17.9.3a, 17.9.4, 17.9.1y1, 17.11.1, 17.11.1a, 17.12.1, 17.12.1a,\n          17.11.99SW\n\n          NOTE: The C8000v series appliance version 17.6.5 was observed to not be vulnerable to CVE-2023-20273, even\n          though the IOS XE version indicates they should be vulnerable to CVE-2023-20273.",
-"references": [
-"CVE-2023-20198",
-"CVE-2023-20273",
-"URL-https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-iosxe-webui-privesc-j22SaA4z",
-"URL-http://web.archive.org/web/20250214093736/https://blog.talosintelligence.com/active-exploitation-of-cisco-ios-xe-software/",
-"URL-https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-iosxe-webui-privesc-j22SaA4z/cvrf/cisco-sa-iosxe-webui-privesc-j22SaA4z_cvrf.xml",
-"URL-https://www.horizon3.ai/cisco-ios-xe-cve-2023-20198-theory-crafting/",
-"URL-https://www.horizon3.ai/cisco-ios-xe-cve-2023-20198-deep-dive-and-poc/",
-"URL-https://blog.leakix.net/2023/10/cisco-root-privesc/"
-],
-"platform": "",
-"arch": "",
-"rport": 443,
-"autofilter_ports": [
-80,
-8080,
-443,
-8000,
-8888,
-8880,
-8008,
-3000,
-8443
-],
-"autofilter_services": [
-"http",
-"https"
-],
-"targets": null,
-"mod_time": "2025-03-27 16:51:16 +0000",
-"path": "/modules/auxiliary/admin/http/cisco_ios_xe_os_exec_cve_2023_20273.rb",
-"is_install_path": true,
-"ref_name": "admin/http/cisco_ios_xe_os_exec_cve_2023_20273",
-"check": false,
-"post_auth": false,
-"default_credential": false,
-"notes": {
-"Stability": [
-"crash-safe"
-],
-"Reliability": [],
-"SideEffects": [
-"ioc-in-logs"
-]
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": []
-},
-"auxiliary_admin/http/cisco_ssm_onprem_account": {
-"name": "Cisco Smart Software Manager (SSM) On-Prem Account Takeover (CVE-2024-20419)",
-"fullname": "auxiliary/admin/http/cisco_ssm_onprem_account",
-"aliases": [],
-"rank": 300,
-"disclosure_date": "2024-07-20",
-"type": "auxiliary",
-"author": [
-"Michael Heinzl",
-"Mohammed Adel"
-],
-"description": "This module exploits an improper access control vulnerability in Cisco Smart Software Manager (SSM) On-Prem <= 8-202206. An unauthenticated remote attacker\n          can change the password of any existing user, including administrative users.",
-"references": [
-"CVE-2024-20419",
-"EDB-52155",
-"URL-https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-cssm-auth-sLw3uhUy#vp",
-"URL-https://www.0xpolar.com/blog/CVE-2024-20419"
-],
-"platform": "",
-"arch": "",
-"rport": 8443,
-"autofilter_ports": [
-80,
-8080,
-443,
-8000,
-8888,
-8880,
-8008,
-3000,
-8443
-],
-"autofilter_services": [
-"http",
-"https"
-],
-"targets": null,
-"mod_time": "2026-06-02 10:32:30 +0000",
-"path": "/modules/auxiliary/admin/http/cisco_ssm_onprem_account.rb",
-"is_install_path": true,
-"ref_name": "admin/http/cisco_ssm_onprem_account",
-"check": true,
-"post_auth": true,
-"default_credential": false,
-"notes": {
-"Stability": [
-"crash-safe"
-],
-"Reliability": [
-"repeatable-session"
-],
-"SideEffects": [
-"ioc-in-logs",
-"config-changes"
-]
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": []
-},
-"auxiliary_admin/http/cnpilot_r_cmd_exec": {
-"name": "Cambium cnPilot r200/r201 Command Execution as 'root'",
-"fullname": "auxiliary/admin/http/cnpilot_r_cmd_exec",
-"aliases": [],
-"rank": 300,
-"disclosure_date": "2017-12-19",
-"type": "auxiliary",
-"author": [
-"Karn Ganeshen <KarnGaneshen@gmail.com>"
-],
-"description": "Cambium cnPilot r200/r201 device software versions 4.2.3-R4 to\n          4.3.3-R4, contain an undocumented, backdoor 'root' shell. This shell is\n          accessible via a specific url, to any authenticated user. The module uses this\n          shell to execute arbitrary system commands as 'root'.",
-"references": [
-"CVE-2017-5259",
-"URL-https://www.rapid7.com/blog/post/2017/12/19/r7-2017-25-cambium-epmp-and-cnpilot-multiple-vulnerabilities/"
-],
-"platform": "",
-"arch": "",
-"rport": 80,
-"autofilter_ports": [
-80,
-8080,
-443,
-8000,
-8888,
-8880,
-8008,
-3000,
-8443
-],
-"autofilter_services": [
-"http",
-"https"
-],
-"targets": null,
-"mod_time": "2026-12-15 18:43:12 +0000",
-"path": "/modules/auxiliary/admin/http/cnpilot_r_cmd_exec.rb",
-"is_install_path": true,
-"ref_name": "admin/http/cnpilot_r_cmd_exec",
-"check": false,
-"post_auth": true,
-"default_credential": false,
-"notes": {
-"Stability": [
-"crash-safe"
-],
-"SideEffects": [
-"ioc-in-logs"
-],
-"Reliability": []
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": []
-},
-"auxiliary_admin/http/cnpilot_r_fpt": {
-"name": "Cambium cnPilot r200/r201 File Path Traversal",
-"fullname": "auxiliary/admin/http/cnpilot_r_fpt",
-"aliases": [],
-"rank": 300,
-"disclosure_date": "2017-12-19",
-"type": "auxiliary",
-"author": [
-"Karn Ganeshen <KarnGaneshen@gmail.com>"
-],
-"description": "This module exploits a File Path Traversal vulnerability in Cambium\n          cnPilot r200/r201 to read arbitrary files off the file system. Affected\n          versions - 4.3.3-R4 and prior.",
-"references": [
-"CVE-2017-5261",
-"URL-https://www.rapid7.com/blog/post/2017/12/19/r7-2017-25-cambium-epmp-and-cnpilot-multiple-vulnerabilities/"
-],
-"platform": "",
-"arch": "",
-"rport": 80,
-"autofilter_ports": [
-80,
-8080,
-443,
-8000,
-8888,
-8880,
-8008,
-3000,
-8443
-],
-"autofilter_services": [
-"http",
-"https"
-],
-"targets": null,
-"mod_time": "2026-12-15 18:43:12 +0000",
-"path": "/modules/auxiliary/admin/http/cnpilot_r_fpt.rb",
-"is_install_path": true,
-"ref_name": "admin/http/cnpilot_r_fpt",
-"check": false,
-"post_auth": true,
-"default_credential": false,
-"notes": {
-"Stability": [
-"crash-safe"
-],
-"SideEffects": [
-"ioc-in-logs"
-],
-"Reliability": []
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": []
-},
-"auxiliary_admin/http/contentkeeper_fileaccess": {
-"name": "ContentKeeper Web Appliance mimencode File Access",
-"fullname": "auxiliary/admin/http/contentkeeper_fileaccess",
-"aliases": [],
-"rank": 300,
-"disclosure_date": "2009-04-03",
-"type": "auxiliary",
-"author": [
-"aushack <patrick@osisecurity.com.au>"
-],
-"description": "This module abuses the 'mimencode' binary present within\n        ContentKeeper Web filtering appliances to retrieve arbitrary\n        files outside of the webroot.",
-"references": [
-"CVE-2009-10005",
-"OSVDB-54551",
-"URL-http://www.aushack.com/200904-contentkeeper.txt"
-],
-"platform": "",
-"arch": "",
-"rport": 80,
-"autofilter_ports": [
-80,
-8080,
-443,
-8000,
-8888,
-8880,
-8008,
-3000,
-8443
-],
-"autofilter_services": [
-"http",
-"https"
-],
-"targets": null,
-"mod_time": "2026-12-15 18:43:12 +0000",
-"path": "/modules/auxiliary/admin/http/contentkeeper_fileaccess.rb",
-"is_install_path": true,
-"ref_name": "admin/http/contentkeeper_fileaccess",
-"check": false,
-"post_auth": false,
-"default_credential": false,
-"notes": {
-"Stability": [
-"crash-safe"
-],
-"SideEffects": [
-"ioc-in-logs"
-],
-"Reliability": []
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": []
-},
-"auxiliary_admin/http/dlink_dir_300_600_exec_noauth": {
-"name": "D-Link DIR-600 / DIR-300 Unauthenticated Remote Command Execution",
-"fullname": "auxiliary/admin/http/dlink_dir_300_600_exec_noauth",
-"aliases": [],
-"rank": 300,
-"disclosure_date": "2013-02-04",
-"type": "auxiliary",
-"author": [
-"Michael Messner <devnull@s3cur1ty.de>"
-],
-"description": "This module exploits an OS Command Injection vulnerability in some D-Link\n          Routers like the DIR-600 rev B and the DIR-300 rev B. The vulnerability exists in\n          command.php, which is accessible without authentication. This module has been\n          tested with the versions DIR-600 2.14b01 and below, DIR-300 rev B 2.13 and below.\n          In order to get a remote shell the telnetd could be started without any\n          authentication.",
-"references": [
-"CVE-2013-10069",
-"OSVDB-89861",
-"EDB-24453",
-"URL-https://eu.dlink.com/uk/en/products/dir-600-wireless-n-150-home-router",
-"URL-http://www.s3cur1ty.de/home-network-horror-days",
-"URL-http://www.s3cur1ty.de/m1adv2013-003"
-],
-"platform": "",
-"arch": "",
-"rport": 80,
-"autofilter_ports": [
-80,
-8080,
-443,
-8000,
-8888,
-8880,
-8008,
-3000,
-8443
-],
-"autofilter_services": [
-"http",
-"https"
-],
-"targets": null,
-"mod_time": "2026-04-02 17:30:43 +0000",
-"path": "/modules/auxiliary/admin/http/dlink_dir_300_600_exec_noauth.rb",
-"is_install_path": true,
-"ref_name": "admin/http/dlink_dir_300_600_exec_noauth",
-"check": false,
-"post_auth": false,
-"default_credential": false,
-"notes": {
-"Stability": [
-"crash-safe"
-],
-"SideEffects": [
-"ioc-in-logs"
-],
-"Reliability": []
-},
-"session_types": false,
-"needs_cleanup": false,
-"actions": []
-}
+ "auxiliary_admin/2wire/xslt_password_reset": {
+  "name": "2Wire Cross-Site Request Forgery Password Reset Vulnerability",
+  "fullname": "auxiliary/admin/2wire/xslt_password_reset",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": "2007-08-15",
+  "type": "auxiliary",
+  "description": "This module will reset the admin password on a 2Wire wireless router.  This is\n          done by using the /xslt page where authentication is not required, thus allowing\n          configuration changes (such as resetting the password) as administrators.",
+  "references": [
+   "CVE-2007-4387",
+   "OSVDB-37667",
+   "BID-36075",
+   "URL-https://seclists.org/bugtraq/2007/Aug/225"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": 80,
+  "autofilter_ports": [
+   80,
+   8080,
+   443,
+   8000,
+   8888,
+   8880,
+   8008,
+   3000,
+   8443
+  ],
+  "autofilter_services": [
+   "http",
+   "https"
+  ],
+  "targets": null,
+  "mod_time": "2025-05-21 08:32:40 +0000",
+  "path": "/modules/auxiliary/admin/2wire/xslt_password_reset.rb",
+  "is_install_path": true,
+  "ref_name": "admin/2wire/xslt_password_reset",
+  "check": false,
+  "post_auth": false,
+  "default_credential": false,
+  "notes": {
+   "Stability": [
+    "crash-safe"
+   ],
+   "SideEffects": [
+    "ioc-in-logs",
+    "config-changes"
+   ],
+   "Reliability": []
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": []
+ },
+ "auxiliary_admin/android/google_play_store_uxss_xframe_rce": {
+  "name": "Android Browser RCE Through Google Play Store XFO",
+  "fullname": "auxiliary/admin/android/google_play_store_uxss_xframe_rce",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": "2014-09-01",
+  "type": "auxiliary",
+  "description": "This module combines two vulnerabilities to achieve remote code\n          execution on affected Android devices. First, the module exploits\n          CVE-2014-6041, a Universal Cross-Site Scripting (UXSS) vulnerability present in\n          versions of Android's open source stock browser (the AOSP Browser) prior to\n          4.4. Second, the Google Play store's web interface fails to enforce a\n          X-Frame-Options: DENY header (XFO) on some error pages, and therefore, can be\n          targeted for script injection. As a result, this leads to remote code execution\n          through Google Play's remote installation feature, as any application available\n          on the Google Play store can be installed and launched on the user's device.\n\n          This module requires that the user is logged into Google with a vulnerable browser.\n\n          To list the activities in an APK, you can use `aapt dump badging /path/to/app.apk`.",
+  "references": [
+   "URL-http://web.archive.org/web/20230321034739/https://www.rapid7.com/blog/post/2014/09/15/major-android-bug-is-a-privacy-disaster-cve-2014-6041/",
+   "URL-https://web.archive.org/web/20150316151817/http://1337day.com/exploit/description/22581",
+   "OSVDB-110664",
+   "CVE-2014-6041"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": null,
+  "autofilter_ports": [],
+  "autofilter_services": [],
+  "targets": null,
+  "mod_time": "2026-12-17 00:10:25 +0000",
+  "path": "/modules/auxiliary/admin/android/google_play_store_uxss_xframe_rce.rb",
+  "is_install_path": true,
+  "ref_name": "admin/android/google_play_store_uxss_xframe_rce",
+  "check": false,
+  "post_auth": false,
+  "default_credential": false,
+  "notes": {
+   "Stability": [
+    "crash-safe"
+   ],
+   "SideEffects": [
+    "ioc-in-logs",
+    "artifacts-on-disk"
+   ],
+   "Reliability": []
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": [
+   {
+    "name": "WebServer",
+    "description": "Serve exploit via web server"
+   }
+  ]
+ },
+ "auxiliary_admin/appletv/appletv_display_image": {
+  "name": "Apple TV Image Remote Control",
+  "fullname": "auxiliary/admin/appletv/appletv_display_image",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": null,
+  "type": "auxiliary",
+  "description": "This module will show an image on an AppleTV device for a period of time.\n          Some AppleTV devices are actually password-protected, in that case please\n          set the PASSWORD datastore option. For password brute forcing, please see\n          the module auxiliary/scanner/http/appletv_login.",
+  "references": [
+   "URL-http://nto.github.io/AirPlay.html"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": 7000,
+  "autofilter_ports": [
+   80,
+   8080,
+   443,
+   8000,
+   8888,
+   8880,
+   8008,
+   3000,
+   8443
+  ],
+  "autofilter_services": [
+   "http",
+   "https"
+  ],
+  "targets": null,
+  "mod_time": "2026-03-26 20:17:21 +0000",
+  "path": "/modules/auxiliary/admin/appletv/appletv_display_image.rb",
+  "is_install_path": true,
+  "ref_name": "admin/appletv/appletv_display_image",
+  "check": false,
+  "post_auth": false,
+  "default_credential": false,
+  "notes": {
+   "Stability": [
+    "crash-safe"
+   ],
+   "SideEffects": [
+    "ioc-in-logs",
+    "screen-effects"
+   ],
+   "Reliability": []
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": []
+ },
+ "auxiliary_admin/appletv/appletv_display_video": {
+  "name": "Apple TV Video Remote Control",
+  "fullname": "auxiliary/admin/appletv/appletv_display_video",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": null,
+  "type": "auxiliary",
+  "description": "This module plays a video on an AppleTV device. Note that\n          AppleTV can be somewhat picky about the server that hosts the video.\n          Tested servers include default IIS, default Apache, and Ruby's WEBrick.\n          For WEBrick, the default MIME list may need to be updated, depending on\n          what media file is to be played. Python SimpleHTTPServer is not\n          recommended. Also, if you're playing a video, the URL must be an IP\n          address. Some AppleTV devices are actually password-protected; in that\n          case please set the PASSWORD datastore option. For password\n          brute forcing, please see the module auxiliary/scanner/http/appletv_login.",
+  "references": [
+   "URL-http://nto.github.io/AirPlay.html"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": 7000,
+  "autofilter_ports": [
+   80,
+   8080,
+   443,
+   8000,
+   8888,
+   8880,
+   8008,
+   3000,
+   8443
+  ],
+  "autofilter_services": [
+   "http",
+   "https"
+  ],
+  "targets": null,
+  "mod_time": "2026-03-26 20:30:40 +0000",
+  "path": "/modules/auxiliary/admin/appletv/appletv_display_video.rb",
+  "is_install_path": true,
+  "ref_name": "admin/appletv/appletv_display_video",
+  "check": false,
+  "post_auth": false,
+  "default_credential": false,
+  "notes": {
+   "Stability": [
+    "crash-safe"
+   ],
+   "SideEffects": [
+    "ioc-in-logs",
+    "screen-effects"
+   ],
+   "Reliability": []
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": []
+ },
+ "auxiliary_admin/atg/atg_client": {
+  "name": "Veeder-Root Automatic Tank Gauge (ATG) Administrative Client",
+  "fullname": "auxiliary/admin/atg/atg_client",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": null,
+  "type": "auxiliary",
+  "description": "This module acts as a simplistic administrative client for interfacing\n        with Veeder-Root Automatic Tank Gauges (ATGs) or other devices speaking\n        the TLS-250 and TLS-350 protocols.  This has been tested against\n        GasPot and Conpot, both honeypots meant to simulate ATGs; it has not\n        been tested against anything else, so use at your own risk.",
+  "references": [
+   "URL-https://www.rapid7.com/blog/post/2015/01/22/the-internet-of-gas-station-tank-gauges/",
+   "URL-https://www.trendmicro.com/vinfo/us/security/news/cybercrime-and-digital-threats/the-gaspot-experiment",
+   "URL-https://github.com/sjhilt/GasPot",
+   "URL-https://github.com/mushorg/conpot",
+   "URL-https://www.veeder.com/us/automatic-tank-gauge-atg-consoles",
+   "URL-https://cdn.chipkin.com/files/liz/576013-635.pdf",
+   "URL-https://docs.veeder.com/gold/download.cfm?doc_id=6227"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": 10001,
+  "autofilter_ports": [],
+  "autofilter_services": [],
+  "targets": null,
+  "mod_time": "2025-05-21 08:32:40 +0000",
+  "path": "/modules/auxiliary/admin/atg/atg_client.rb",
+  "is_install_path": true,
+  "ref_name": "admin/atg/atg_client",
+  "check": false,
+  "post_auth": false,
+  "default_credential": false,
+  "notes": {
+   "Stability": [],
+   "SideEffects": [
+    "ioc-in-logs"
+   ],
+   "Reliability": []
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": [
+   {
+    "name": "ALARM",
+    "description": "I30200 Sensor alarm history (untested)"
+   },
+   {
+    "name": "ALARM_RESET",
+    "description": "IS00300 Remote alarm reset (untested)"
+   },
+   {
+    "name": "CLEAR_RESET",
+    "description": "IS00200 Clear Reset Flag (untested)"
+   },
+   {
+    "name": "DELIVERY",
+    "description": "I20200 Delivery report"
+   },
+   {
+    "name": "INVENTORY",
+    "description": "200/I20100 In-tank inventory report"
+   },
+   {
+    "name": "LEAK",
+    "description": "I20300 Leak report"
+   },
+   {
+    "name": "RELAY",
+    "description": "I40600 Relay status (untested)"
+   },
+   {
+    "name": "RESET",
+    "description": "IS00100 Reset (untested)"
+   },
+   {
+    "name": "SENSOR",
+    "description": "I30100 Sensor status (untested)"
+   },
+   {
+    "name": "SENSOR_DIAG",
+    "description": "IB0100 Sensor diagnostics (untested)"
+   },
+   {
+    "name": "SET_TANK_NAME",
+    "description": "S602 set tank name (use TANK_NUMBER and TANK_NAME options)"
+   },
+   {
+    "name": "SHIFT",
+    "description": "I20400 Shift report"
+   },
+   {
+    "name": "STATUS",
+    "description": "I20500 In-tank status report"
+   },
+   {
+    "name": "SYSTEM_STATUS",
+    "description": "I10100 System status report (untested)"
+   },
+   {
+    "name": "TANK_ALARM",
+    "description": "I20600 Tank alarm history (untested)"
+   },
+   {
+    "name": "TANK_DIAG",
+    "description": "IA0100 Tank diagnostics (untested)"
+   },
+   {
+    "name": "VERSION",
+    "description": "Version information"
+   }
+  ]
+ },
+ "auxiliary_admin/aws/aws_launch_instances": {
+  "name": "Launches Hosts in AWS",
+  "fullname": "auxiliary/admin/aws/aws_launch_instances",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": null,
+  "type": "auxiliary",
+  "description": "This module will attempt to launch an AWS instances (hosts) in EC2.",
+  "references": [
+   "URL-https://drive.google.com/open?id=0B2Ka7F_6TetSNFdfbkI1cnJHUTQ",
+   "URL-https://published-prd.lanyonevents.com/published/rsaus17/sessionsFiles/4721/IDY-W10-DevSecOps-on-the-Offense-Automating-Amazon-Web-Services-Account-Takeover.pdf"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": 443,
+  "autofilter_ports": [],
+  "autofilter_services": [],
+  "targets": null,
+  "mod_time": "2025-05-21 08:32:40 +0000",
+  "path": "/modules/auxiliary/admin/aws/aws_launch_instances.rb",
+  "is_install_path": true,
+  "ref_name": "admin/aws/aws_launch_instances",
+  "check": false,
+  "post_auth": false,
+  "default_credential": false,
+  "notes": {
+   "Stability": [
+    "crash-safe"
+   ],
+   "SideEffects": [
+    "ioc-in-logs"
+   ],
+   "Reliability": []
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": []
+ },
+ "auxiliary_admin/backupexec/dump": {
+  "name": "Veritas Backup Exec Windows Remote File Access",
+  "fullname": "auxiliary/admin/backupexec/dump",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": "2005-08-12",
+  "type": "auxiliary",
+  "description": "This module abuses a logic flaw in the Backup Exec Windows Agent to download\n          arbitrary files from the system. This flaw was found by someone who wishes to\n          remain anonymous and affects all known versions of the Backup Exec Windows Agent. The\n          output file is in 'MTF' format, which can be extracted by the 'NTKBUp' program\n          listed in the references section. To transfer an entire directory, specify a\n          path that includes a trailing backslash.",
+  "references": [
+   "CVE-2005-2611",
+   "OSVDB-18695",
+   "BID-14551",
+   "URL-https://web.archive.org/web/20120227144337/http://www.fpns.net/willy/msbksrc.lzh"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": 10000,
+  "autofilter_ports": [],
+  "autofilter_services": [],
+  "targets": null,
+  "mod_time": "2026-12-17 00:10:25 +0000",
+  "path": "/modules/auxiliary/admin/backupexec/dump.rb",
+  "is_install_path": true,
+  "ref_name": "admin/backupexec/dump",
+  "check": false,
+  "post_auth": false,
+  "default_credential": false,
+  "notes": {
+   "Stability": [
+    "crash-safe"
+   ],
+   "SideEffects": [
+    "ioc-in-logs"
+   ],
+   "Reliability": []
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": [
+   {
+    "name": "Download",
+    "description": "Download arbitrary file"
+   }
+  ]
+ },
+ "auxiliary_admin/backupexec/registry": {
+  "name": "Veritas Backup Exec Server Registry Access",
+  "fullname": "auxiliary/admin/backupexec/registry",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": "2005-06-23",
+  "type": "auxiliary",
+  "description": "This modules exploits a remote registry access flaw in the BackupExec Windows\n          Server RPC service. This vulnerability was discovered by Pedram Amini and is based\n          on the NDR stub information posted to openrce.org.\n          Please see the action list for the different attack modes.",
+  "references": [
+   "OSVDB-17627",
+   "CVE-2005-0771",
+   "URL-https://web.archive.org/web/20110801042138/http://labs.idefense.com/intelligence/vulnerabilities/display.php?id=269"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": 6106,
+  "autofilter_ports": [],
+  "autofilter_services": [],
+  "targets": null,
+  "mod_time": "2026-12-17 00:10:25 +0000",
+  "path": "/modules/auxiliary/admin/backupexec/registry.rb",
+  "is_install_path": true,
+  "ref_name": "admin/backupexec/registry",
+  "check": false,
+  "post_auth": false,
+  "default_credential": false,
+  "notes": {
+   "Stability": [
+    "crash-safe"
+   ],
+   "SideEffects": [
+    "ioc-in-logs"
+   ],
+   "Reliability": []
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": [
+   {
+    "name": "Create Logon Notice",
+    "description": "Add a logon notice"
+   },
+   {
+    "name": "System Information",
+    "description": "Dump system info (user, owner, OS, CPU...)"
+   }
+  ]
+ },
+ "auxiliary_admin/chromecast/chromecast_reset": {
+  "name": "Chromecast Factory Reset DoS",
+  "fullname": "auxiliary/admin/chromecast/chromecast_reset",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": null,
+  "type": "auxiliary",
+  "description": "This module performs a factory reset on a Chromecast, causing a denial of service (DoS).\n          No user authentication is required.",
+  "references": [
+   "URL-http://www.google.com/intl/en/chrome/devices/chromecast/index.html"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": 8008,
+  "autofilter_ports": [
+   80,
+   8080,
+   443,
+   8000,
+   8888,
+   8880,
+   8008,
+   3000,
+   8443
+  ],
+  "autofilter_services": [
+   "http",
+   "https"
+  ],
+  "targets": null,
+  "mod_time": "2025-05-21 08:32:40 +0000",
+  "path": "/modules/auxiliary/admin/chromecast/chromecast_reset.rb",
+  "is_install_path": true,
+  "ref_name": "admin/chromecast/chromecast_reset",
+  "check": false,
+  "post_auth": false,
+  "default_credential": false,
+  "notes": {
+   "Stability": [
+    "crash-os-down"
+   ],
+   "SideEffects": [
+    "ioc-in-logs"
+   ],
+   "Reliability": []
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": [
+   {
+    "name": "Reboot",
+    "description": "Reboot only"
+   },
+   {
+    "name": "Reset",
+    "description": "Factory reset"
+   }
+  ]
+ },
+ "auxiliary_admin/chromecast/chromecast_youtube": {
+  "name": "Chromecast YouTube Remote Control",
+  "fullname": "auxiliary/admin/chromecast/chromecast_youtube",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": null,
+  "type": "auxiliary",
+  "description": "This module acts as a simple remote control for Chromecast YouTube.\n\n          Only the deprecated DIAL protocol is supported by this module.\n          Casting via the newer CASTV2 protocol is unsupported at this time.",
+  "references": [
+   "URL-http://www.google.com/intl/en/chrome/devices/chromecast/index.html"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": 8008,
+  "autofilter_ports": [
+   80,
+   8080,
+   443,
+   8000,
+   8888,
+   8880,
+   8008,
+   3000,
+   8443
+  ],
+  "autofilter_services": [
+   "http",
+   "https"
+  ],
+  "targets": null,
+  "mod_time": "2025-05-21 08:32:40 +0000",
+  "path": "/modules/auxiliary/admin/chromecast/chromecast_youtube.rb",
+  "is_install_path": true,
+  "ref_name": "admin/chromecast/chromecast_youtube",
+  "check": false,
+  "post_auth": false,
+  "default_credential": false,
+  "notes": {
+   "Stability": [
+    "crash-safe"
+   ],
+   "SideEffects": [
+    "ioc-in-logs",
+    "screen-effects"
+   ],
+   "Reliability": []
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": [
+   {
+    "name": "Play",
+    "description": "Play video"
+   },
+   {
+    "name": "Stop",
+    "description": "Stop video"
+   }
+  ]
+ },
+ "auxiliary_admin/citrix/citrix_netscaler_config_decrypt": {
+  "name": "Decrypt Citrix NetScaler Config Secrets",
+  "fullname": "auxiliary/admin/citrix/citrix_netscaler_config_decrypt",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": "2022-05-19",
+  "type": "auxiliary",
+  "description": "This module takes a Citrix NetScaler ns.conf configuration file as\n          input and extracts secrets that have been stored with reversible\n          encryption. The module supports legacy NetScaler encryption (RC4)\n          as well as the newer AES-256-ECB and AES-256-CBC encryption types.\n          It is also possible to decrypt secrets protected by the Key\n          Encryption Key (KEK) method, provided the key fragment files F1.key\n          and F2.key are provided.",
+  "references": [
+   "URL-https://dozer.nz/posts/citrix-decrypt/",
+   "URL-https://www.ferroquesystems.com/resource/citrix-adc-security-kek-files/"
+  ],
+  "platform": "BSD",
+  "arch": "",
+  "rport": null,
+  "autofilter_ports": [],
+  "autofilter_services": [],
+  "targets": null,
+  "mod_time": "2024-01-07 15:02:53 +0000",
+  "path": "/modules/auxiliary/admin/citrix/citrix_netscaler_config_decrypt.rb",
+  "is_install_path": true,
+  "ref_name": "admin/citrix/citrix_netscaler_config_decrypt",
+  "check": false,
+  "post_auth": false,
+  "default_credential": false,
+  "notes": {
+   "Stability": [
+    "crash-safe"
+   ],
+   "Reliability": [
+    "repeatable-session"
+   ],
+   "SideEffects": [
+    "artifacts-on-disk"
+   ]
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": [
+   {
+    "name": "Dump",
+    "description": "Dump secrets from NetScaler configuration"
+   }
+  ]
+ },
+ "auxiliary_admin/db2/db2rcmd": {
+  "name": "IBM DB2 db2rcmd.exe Command Execution Vulnerability",
+  "fullname": "auxiliary/admin/db2/db2rcmd",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": "2004-03-04",
+  "type": "auxiliary",
+  "description": "This module exploits a vulnerability in the Remote Command Server\n          component in IBM's DB2 Universal Database 8.1. An authenticated\n          attacker can send arbitrary commands to the DB2REMOTECMD named pipe\n          which could lead to administrator privileges.",
+  "references": [
+   "CVE-2004-0795",
+   "OSVDB-4180",
+   "BID-9821"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": 445,
+  "autofilter_ports": [
+   139,
+   445
+  ],
+  "autofilter_services": [
+   "netbios-ssn",
+   "microsoft-ds"
+  ],
+  "targets": null,
+  "mod_time": "2025-05-21 08:32:40 +0000",
+  "path": "/modules/auxiliary/admin/db2/db2rcmd.rb",
+  "is_install_path": true,
+  "ref_name": "admin/db2/db2rcmd",
+  "check": false,
+  "post_auth": true,
+  "default_credential": false,
+  "notes": {
+   "Stability": [
+    "crash-safe"
+   ],
+   "SideEffects": [
+    "ioc-in-logs"
+   ],
+   "Reliability": []
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": []
+ },
+ "auxiliary_admin/dcerpc/cve_2020_1472_zerologon": {
+  "name": "Netlogon Weak Cryptographic Authentication",
+  "fullname": "auxiliary/admin/dcerpc/cve_2020_1472_zerologon",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": "2020-08-11",
+  "type": "auxiliary",
+  "description": "A vulnerability exists within the Netlogon authentication process where the security properties granted by AES\n          are lost due to an implementation flaw related to the use of a static initialization vector (IV). An attacker\n          can leverage this flaw to target an Active Directory Domain Controller and make repeated authentication attempts\n          using NULL data fields which will succeed every 1 in 256 tries (~0.4%). This module leverages the vulnerability\n          to reset the machine account password to an empty string, which will then allow the attacker to authenticate as\n          the machine account. After exploitation, it's important to restore this password to it's original value. Failure\n          to do so can result in service instability.",
+  "references": [
+   "CVE-2020-1472",
+   "URL-https://www.secura.com/blog/zero-logon",
+   "URL-https://github.com/SecuraBV/CVE-2020-1472/blob/master/zerologon_tester.py",
+   "URL-https://github.com/dirkjanm/CVE-2020-1472/blob/master/restorepassword.py",
+   "ATT&CK-T1068",
+   "ATT&CK-T1078"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": null,
+  "autofilter_ports": [
+   139,
+   445
+  ],
+  "autofilter_services": [
+   "netbios-ssn",
+   "microsoft-ds"
+  ],
+  "targets": null,
+  "mod_time": "2026-12-17 01:35:40 +0000",
+  "path": "/modules/auxiliary/admin/dcerpc/cve_2020_1472_zerologon.rb",
+  "is_install_path": true,
+  "ref_name": "admin/dcerpc/cve_2020_1472_zerologon",
+  "check": true,
+  "post_auth": false,
+  "default_credential": false,
+  "notes": {
+   "AKA": [
+    "Zerologon"
+   ],
+   "Stability": [
+    "crash-safe"
+   ],
+   "Reliability": [],
+   "SideEffects": [
+    "config-changes",
+    "ioc-in-logs"
+   ]
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": [
+   {
+    "name": "REMOVE",
+    "description": "Remove the machine account password"
+   },
+   {
+    "name": "RESTORE",
+    "description": "Restore the machine account password"
+   }
+  ]
+ },
+ "auxiliary_admin/dcerpc/cve_2022_26923_certifried": {
+  "name": "Active Directory Certificate Services (ADCS) privilege escalation (Certifried)",
+  "fullname": "auxiliary/admin/dcerpc/cve_2022_26923_certifried",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": "2022-05-10",
+  "type": "auxiliary",
+  "description": "This module exploits a privilege escalation vulnerability in Active\n          Directory Certificate Services (ADCS) to generate a valid certificate\n          impersonating the Domain Controller (DC) computer account. This\n          certificate is then used to authenticate to the target as the DC\n          account using PKINIT preauthentication mechanism. The module will get\n          and cache the Ticket-Granting-Ticket (TGT) for this account along\n          with its NTLM hash. Finally, it requests a TGS impersonating a\n          privileged user (Administrator by default). This TGS can then be used\n          by other modules or external tools.",
+  "references": [
+   "URL-https://research.ifcr.dk/certifried-active-directory-domain-privilege-escalation-cve-2022-26923-9e098fe298f4",
+   "URL-https://cravaterouge.github.io/ad/privesc/2022/05/11/bloodyad-and-CVE-2022-26923.html",
+   "CVE-2022-26923"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": 445,
+  "autofilter_ports": [
+   139,
+   445
+  ],
+  "autofilter_services": [
+   "netbios-ssn",
+   "microsoft-ds"
+  ],
+  "targets": null,
+  "mod_time": "2026-12-17 00:10:25 +0000",
+  "path": "/modules/auxiliary/admin/dcerpc/cve_2022_26923_certifried.rb",
+  "is_install_path": true,
+  "ref_name": "admin/dcerpc/cve_2022_26923_certifried",
+  "check": false,
+  "post_auth": true,
+  "default_credential": false,
+  "notes": {
+   "AKA": [
+    "Certifried"
+   ],
+   "Reliability": [],
+   "Stability": [
+    "crash-safe"
+   ],
+   "SideEffects": [
+    "ioc-in-logs"
+   ]
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": [
+   {
+    "name": "AUTHENTICATE",
+    "description": "Same as REQUEST_CERT but also authenticate"
+   },
+   {
+    "name": "PRIVESC",
+    "description": "Full privilege escalation attack"
+   },
+   {
+    "name": "REQUEST_CERT",
+    "description": "Request a certificate with DNS host name matching the DC"
+   }
+  ]
+ },
+ "auxiliary_admin/dcerpc/esc_update_ldap_object": {
+  "name": "Exploits AD CS Template misconfigurations which involve updating an LDAP object: ESC9, ESC10, and ESC16",
+  "fullname": "auxiliary/admin/dcerpc/esc_update_ldap_object",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": null,
+  "type": "auxiliary",
+  "description": "This module exploits Active Directory Certificate Services (AD CS) template misconfigurations, specifically\n          ESC9, ESC10, and ESC16, by updating an LDAP object and requesting a certificate on behalf of a target user.\n          The module leverages the auxiliary/admin/ldap/ldap_object_attribute module to update the LDAP object and the\n          admin/ldap/shadow_credentials module to add shadow credentials for the target user if the target password is\n          not provided. It then uses the admin/kerberos/get_ticket module to retrieve the NTLM hash of the target user\n          and requests a certificate via MS-ICPR. The resulting certificate can be used for various operations, such as\n          authentication.\n\n          The module ensures that any changes made by the ldap_object_attribute or shadow_credentials module are\n          reverted after execution to maintain system integrity.",
+  "references": [
+   "URL-https://github.com/GhostPack/Certify",
+   "URL-https://github.com/ly4k/Certipy",
+   "URL-https://medium.com/@offsecdeer/adcs-exploitation-series-part-2-certificate-mapping-esc15-6e19a6037760",
+   "URL-https://www.thehacker.recipes/ad/movement/adcs/certificate-templates#esc16-a-compatibility-mode",
+   "ATT&CK-T1098",
+   "ATT&CK-T1649"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": 445,
+  "autofilter_ports": [
+   139,
+   445
+  ],
+  "autofilter_services": [
+   "netbios-ssn",
+   "microsoft-ds"
+  ],
+  "targets": null,
+  "mod_time": "2026-04-07 13:27:23 +0000",
+  "path": "/modules/auxiliary/admin/dcerpc/esc_update_ldap_object.rb",
+  "is_install_path": true,
+  "ref_name": "admin/dcerpc/esc_update_ldap_object",
+  "check": false,
+  "post_auth": true,
+  "default_credential": false,
+  "notes": {
+   "Reliability": [],
+   "Stability": [],
+   "SideEffects": [
+    "ioc-in-logs"
+   ],
+   "AKA": [
+    "ESC9",
+    "ESC10",
+    "ESC16"
+   ]
+  },
+  "session_types": [
+   "smb"
+  ],
+  "needs_cleanup": false,
+  "actions": [
+   {
+    "name": "REQUEST_CERT",
+    "description": "Request a certificate"
+   }
+  ]
+ },
+ "auxiliary_admin/dcerpc/icpr_cert": {
+  "name": "ICPR Certificate Management",
+  "fullname": "auxiliary/admin/dcerpc/icpr_cert",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": null,
+  "type": "auxiliary",
+  "description": "Request certificates via MS-ICPR (Active Directory Certificate Services). Depending on the certificate\n          template's configuration the resulting certificate can be used for various operations such as authentication.\n          PFX certificate files that are saved are encrypted with a blank password.\n\n          This module is capable of exploiting ESC1, ESC2, ESC3, ESC13 and ESC15.",
+  "references": [
+   "URL-https://posts.specterops.io/certified-pre-owned-d95910965cd2",
+   "URL-https://github.com/GhostPack/Certify",
+   "URL-https://github.com/ly4k/Certipy",
+   "ATT&CK-T1649"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": 445,
+  "autofilter_ports": [
+   139,
+   445
+  ],
+  "autofilter_services": [
+   "netbios-ssn",
+   "microsoft-ds"
+  ],
+  "targets": null,
+  "mod_time": "2026-04-07 13:27:23 +0000",
+  "path": "/modules/auxiliary/admin/dcerpc/icpr_cert.rb",
+  "is_install_path": true,
+  "ref_name": "admin/dcerpc/icpr_cert",
+  "check": false,
+  "post_auth": false,
+  "default_credential": false,
+  "notes": {
+   "Reliability": [],
+   "Stability": [],
+   "SideEffects": [
+    "ioc-in-logs"
+   ],
+   "AKA": [
+    "Certifry",
+    "Certipy"
+   ]
+  },
+  "session_types": [
+   "smb"
+  ],
+  "needs_cleanup": false,
+  "actions": [
+   {
+    "name": "REQUEST_CERT",
+    "description": "Request a certificate"
+   }
+  ]
+ },
+ "auxiliary_admin/dcerpc/samr_account": {
+  "name": "SAMR Account Management",
+  "fullname": "auxiliary/admin/dcerpc/samr_account",
+  "aliases": [
+   "auxiliary/admin/dcerpc/samr_computer"
+  ],
+  "rank": 300,
+  "disclosure_date": null,
+  "type": "auxiliary",
+  "description": "Add, lookup and delete user / machine accounts via MS-SAMR. By default\n          standard active directory users can add up to 10 new computers to the\n          domain (MachineAccountQuota). Administrative privileges however are required\n          to delete the created accounts, or to create/delete user accounts.",
+  "references": [
+   "URL-https://github.com/SecureAuthCorp/impacket/blob/master/examples/addcomputer.py",
+   "ATT&CK-T1136.002"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": 445,
+  "autofilter_ports": [
+   139,
+   445
+  ],
+  "autofilter_services": [
+   "netbios-ssn",
+   "microsoft-ds"
+  ],
+  "targets": null,
+  "mod_time": "2026-02-09 22:48:42 +0000",
+  "path": "/modules/auxiliary/admin/dcerpc/samr_account.rb",
+  "is_install_path": true,
+  "ref_name": "admin/dcerpc/samr_account",
+  "check": false,
+  "post_auth": false,
+  "default_credential": false,
+  "notes": {
+   "Reliability": [],
+   "Stability": [],
+   "SideEffects": [
+    "ioc-in-logs"
+   ],
+   "AKA": [
+    "samr_computer",
+    "samr_user"
+   ]
+  },
+  "session_types": [
+   "smb"
+  ],
+  "needs_cleanup": false,
+  "actions": [
+   {
+    "name": "ADD_COMPUTER",
+    "description": "Add a computer account"
+   },
+   {
+    "name": "ADD_USER",
+    "description": "Add a user account"
+   },
+   {
+    "name": "DELETE_ACCOUNT",
+    "description": "Delete a computer or user account"
+   },
+   {
+    "name": "LOOKUP_ACCOUNT",
+    "description": "Lookup a computer or user account"
+   }
+  ]
+ },
+ "auxiliary_admin/dns/dyn_dns_update": {
+  "name": "DNS Server Dynamic Update Record Injection",
+  "fullname": "auxiliary/admin/dns/dyn_dns_update",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": null,
+  "type": "auxiliary",
+  "description": "This module allows adding and/or deleting a record to\n        any remote DNS server that allows unrestricted dynamic updates.",
+  "references": [
+   "URL-https://www.tenable.com/plugins/nessus/35372",
+   "URL-https://github.com/KINGSABRI/CVE-in-Ruby/tree/master/NONE-CVE/DNSInject",
+   "URL-https://www.christophertruncer.com/dns-modification-dnsinject-nessus-plugin-35372/",
+   "URL-https://github.com/ChrisTruncer/PenTestScripts/blob/master/HostScripts/DNSInject.py"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": null,
+  "autofilter_ports": [],
+  "autofilter_services": [],
+  "targets": null,
+  "mod_time": "2025-05-21 08:32:40 +0000",
+  "path": "/modules/auxiliary/admin/dns/dyn_dns_update.rb",
+  "is_install_path": true,
+  "ref_name": "admin/dns/dyn_dns_update",
+  "check": false,
+  "post_auth": false,
+  "default_credential": false,
+  "notes": {
+   "Stability": [
+    "crash-safe"
+   ],
+   "SideEffects": [
+    "ioc-in-logs",
+    "config-changes"
+   ],
+   "Reliability": []
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": [
+   {
+    "name": "ADD",
+    "description": "Add a new record. Fail if it already exists."
+   },
+   {
+    "name": "DELETE",
+    "description": "Delete an existing record."
+   },
+   {
+    "name": "UPDATE",
+    "description": "Add or update a record. (default)"
+   }
+  ]
+ },
+ "auxiliary_admin/edirectory/edirectory_dhost_cookie": {
+  "name": "Novell eDirectory DHOST Predictable Session Cookie",
+  "fullname": "auxiliary/admin/edirectory/edirectory_dhost_cookie",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": "2009-11-13",
+  "type": "auxiliary",
+  "description": "This module is able to predict the next session cookie value issued\n          by the DHOST web service of Novell eDirectory 8.8.5. An attacker can run\n          this module, wait until the real administrator logs in, then specify the\n          predicted cookie value to hijack their session.",
+  "references": [
+   "CVE-2009-4655",
+   "OSVDB-60035"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": 8030,
+  "autofilter_ports": [],
+  "autofilter_services": [],
+  "targets": null,
+  "mod_time": "2026-12-17 00:10:25 +0000",
+  "path": "/modules/auxiliary/admin/edirectory/edirectory_dhost_cookie.rb",
+  "is_install_path": true,
+  "ref_name": "admin/edirectory/edirectory_dhost_cookie",
+  "check": false,
+  "post_auth": false,
+  "default_credential": false,
+  "notes": {
+   "Stability": [
+    "crash-safe"
+   ],
+   "SideEffects": [],
+   "Reliability": []
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": []
+ },
+ "auxiliary_admin/edirectory/edirectory_edirutil": {
+  "name": "Novell eDirectory eMBox Unauthenticated File Access",
+  "fullname": "auxiliary/admin/edirectory/edirectory_edirutil",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": "2008-03-25",
+  "type": "auxiliary",
+  "description": "This module will access Novell eDirectory's eMBox service and can run the\n          following actions via the SOAP interface: GET_DN, READ_LOGS, LIST_SERVICES,\n          STOP_SERVICE, START_SERVICE, SET_LOGFILE.",
+  "references": [
+   "CVE-2008-0926",
+   "BID-28441",
+   "OSVDB-43690"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": 8028,
+  "autofilter_ports": [
+   80,
+   8080,
+   443,
+   8000,
+   8888,
+   8880,
+   8008,
+   3000,
+   8443
+  ],
+  "autofilter_services": [
+   "http",
+   "https"
+  ],
+  "targets": null,
+  "mod_time": "2026-12-17 00:10:25 +0000",
+  "path": "/modules/auxiliary/admin/edirectory/edirectory_edirutil.rb",
+  "is_install_path": true,
+  "ref_name": "admin/edirectory/edirectory_edirutil",
+  "check": false,
+  "post_auth": false,
+  "default_credential": false,
+  "notes": {
+   "Stability": [
+    "crash-safe"
+   ],
+   "SideEffects": [
+    "ioc-in-logs"
+   ],
+   "Reliability": []
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": [
+   {
+    "name": "GET_DN",
+    "description": "Get DN"
+   },
+   {
+    "name": "LIST_SERVICES",
+    "description": "List services"
+   },
+   {
+    "name": "READ_LOGS",
+    "description": "Read all the log files"
+   },
+   {
+    "name": "SET_LOGFILE",
+    "description": "Read Log File"
+   },
+   {
+    "name": "START_SERVICE",
+    "description": "Start a service"
+   },
+   {
+    "name": "STOP_SERVICE",
+    "description": "Stop a service"
+   }
+  ]
+ },
+ "auxiliary_admin/emc/alphastor_devicemanager_exec": {
+  "name": "EMC AlphaStor Device Manager Arbitrary Command Execution",
+  "fullname": "auxiliary/admin/emc/alphastor_devicemanager_exec",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": "2008-05-27",
+  "type": "auxiliary",
+  "description": "EMC AlphaStor Device Manager is prone to a remote command-injection vulnerability\n          because the application fails to properly sanitize user-supplied input.",
+  "references": [
+   "URL-http://labs.idefense.com/intelligence/vulnerabilities/display.php?id=703",
+   "OSVDB-45715",
+   "CVE-2008-2157",
+   "BID-29398"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": 3000,
+  "autofilter_ports": [],
+  "autofilter_services": [],
+  "targets": null,
+  "mod_time": "2025-05-21 08:32:40 +0000",
+  "path": "/modules/auxiliary/admin/emc/alphastor_devicemanager_exec.rb",
+  "is_install_path": true,
+  "ref_name": "admin/emc/alphastor_devicemanager_exec",
+  "check": false,
+  "post_auth": false,
+  "default_credential": false,
+  "notes": {
+   "Stability": [
+    "crash-safe"
+   ],
+   "SideEffects": [
+    "ioc-in-logs"
+   ],
+   "Reliability": []
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": []
+ },
+ "auxiliary_admin/emc/alphastor_librarymanager_exec": {
+  "name": "EMC AlphaStor Library Manager Arbitrary Command Execution",
+  "fullname": "auxiliary/admin/emc/alphastor_librarymanager_exec",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": "2008-05-27",
+  "type": "auxiliary",
+  "description": "EMC AlphaStor Library Manager is prone to a remote command-injection vulnerability\n          because the application fails to properly sanitize user-supplied input.",
+  "references": [
+   "URL-http://labs.idefense.com/intelligence/vulnerabilities/display.php?id=703",
+   "CVE-2008-2157",
+   "OSVDB-45715",
+   "BID-29398"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": 3500,
+  "autofilter_ports": [],
+  "autofilter_services": [],
+  "targets": null,
+  "mod_time": "2025-05-21 08:32:40 +0000",
+  "path": "/modules/auxiliary/admin/emc/alphastor_librarymanager_exec.rb",
+  "is_install_path": true,
+  "ref_name": "admin/emc/alphastor_librarymanager_exec",
+  "check": false,
+  "post_auth": false,
+  "default_credential": false,
+  "notes": {
+   "Stability": [
+    "crash-safe"
+   ],
+   "SideEffects": [
+    "ioc-in-logs"
+   ],
+   "Reliability": []
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": []
+ },
+ "auxiliary_admin/firetv/firetv_youtube": {
+  "name": "Amazon Fire TV YouTube Remote Control",
+  "fullname": "auxiliary/admin/firetv/firetv_youtube",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": null,
+  "type": "auxiliary",
+  "description": "This module acts as a simple remote control for the Amazon Fire TV's\n          YouTube app.\n\n          Tested on the Amazon Fire TV Stick.",
+  "references": [
+   "URL-http://http://web.archive.org/web/20210301101536/http://www.amazon.com/dp/B00CX5P8FC/?_encoding=UTF8",
+   "URL-https://www.amazon.com/dp/B00GDQ0RMG/ref=fs_ftvs"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": 8008,
+  "autofilter_ports": [
+   80,
+   8080,
+   443,
+   8000,
+   8888,
+   8880,
+   8008,
+   3000,
+   8443
+  ],
+  "autofilter_services": [
+   "http",
+   "https"
+  ],
+  "targets": null,
+  "mod_time": "2025-05-21 08:32:40 +0000",
+  "path": "/modules/auxiliary/admin/firetv/firetv_youtube.rb",
+  "is_install_path": true,
+  "ref_name": "admin/firetv/firetv_youtube",
+  "check": false,
+  "post_auth": false,
+  "default_credential": false,
+  "notes": {
+   "Stability": [
+    "crash-safe"
+   ],
+   "SideEffects": [
+    "ioc-in-logs",
+    "screen-effects"
+   ],
+   "Reliability": []
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": [
+   {
+    "name": "Play",
+    "description": "Play video"
+   },
+   {
+    "name": "Stop",
+    "description": "Stop video"
+   }
+  ]
+ },
+ "auxiliary_admin/hp/hp_data_protector_cmd": {
+  "name": "HP Data Protector 6.1 EXEC_CMD Command Execution",
+  "fullname": "auxiliary/admin/hp/hp_data_protector_cmd",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": "2011-02-07",
+  "type": "auxiliary",
+  "description": "This module exploits HP Data Protector's omniinet process, specifically\n          against a Windows setup.\n\n          When an EXEC_CMD packet is sent, omniinet.exe will attempt to look\n          for that user-supplied filename with kernel32!FindFirstFileW().  If the file\n          is found, the process will then go ahead execute it with CreateProcess()\n          under a new thread.  If the filename isn't found, FindFirstFileW() will throw\n          an error (0x03), and then bails early without triggering CreateProcess().\n\n          Because of these behaviors, if you try to supply an argument, FindFirstFileW()\n          will look at that as part of the filename, and then bail.\n\n          Please note that when you specify the 'CMD' option, the base path begins\n          under C:\\.",
+  "references": [
+   "CVE-2011-0923",
+   "OSVDB-72526",
+   "ZDI-11-055",
+   "URL-https://hackarandas.com/blog/2011/08/04/hp-data-protector-remote-shell-for-hpux/"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": 5555,
+  "autofilter_ports": [],
+  "autofilter_services": [],
+  "targets": null,
+  "mod_time": "2026-04-02 17:30:43 +0000",
+  "path": "/modules/auxiliary/admin/hp/hp_data_protector_cmd.rb",
+  "is_install_path": true,
+  "ref_name": "admin/hp/hp_data_protector_cmd",
+  "check": false,
+  "post_auth": false,
+  "default_credential": false,
+  "notes": {
+   "Stability": [
+    "crash-safe"
+   ],
+   "SideEffects": [
+    "ioc-in-logs"
+   ],
+   "Reliability": []
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": []
+ },
+ "auxiliary_admin/hp/hp_ilo_create_admin_account": {
+  "name": "HP iLO 4 1.00-2.50 Authentication Bypass Administrator Account Creation",
+  "fullname": "auxiliary/admin/hp/hp_ilo_create_admin_account",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": "2017-08-24",
+  "type": "auxiliary",
+  "description": "This module exploits an authentication bypass in HP iLO 4 1.00 to 2.50, triggered by a buffer\n          overflow in the Connection HTTP header handling by the web server.\n          Exploiting this vulnerability gives full access to the REST API, allowing arbitrary\n          accounts creation.",
+  "references": [
+   "CVE-2017-12542",
+   "BID-100467",
+   "URL-https://support.hpe.com/hpesc/public/docDisplay?docId=emr_na-hpesbhf03769en_us",
+   "URL-https://www.synacktiv.com/en/publications/hp-ilo-talk-at-recon-brx-2018.html"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": 443,
+  "autofilter_ports": [
+   80,
+   8080,
+   443,
+   8000,
+   8888,
+   8880,
+   8008,
+   3000,
+   8443
+  ],
+  "autofilter_services": [
+   "http",
+   "https"
+  ],
+  "targets": null,
+  "mod_time": "2026-04-15 11:57:01 +0000",
+  "path": "/modules/auxiliary/admin/hp/hp_ilo_create_admin_account.rb",
+  "is_install_path": true,
+  "ref_name": "admin/hp/hp_ilo_create_admin_account",
+  "check": true,
+  "post_auth": true,
+  "default_credential": false,
+  "notes": {
+   "Stability": [
+    "crash-safe"
+   ],
+   "SideEffects": [
+    "ioc-in-logs",
+    "config-changes"
+   ],
+   "Reliability": []
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": []
+ },
+ "auxiliary_admin/hp/hp_imc_som_create_account": {
+  "name": "HP Intelligent Management SOM Account Creation",
+  "fullname": "auxiliary/admin/hp/hp_imc_som_create_account",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": "2013-10-08",
+  "type": "auxiliary",
+  "description": "This module exploits a lack of authentication and access control in HP Intelligent\n          Management, specifically in the AccountService RpcServiceServlet from the SOM component,\n          in order to create a SOM account with Account Management permissions. This module has\n          been tested successfully on HP Intelligent Management Center 5.2 E0401 and 5.1 E202 with\n          SOM 5.2 E0401 and SOM 5.1 E0201 over Windows 2003 SP2.",
+  "references": [
+   "CVE-2013-4824",
+   "OSVDB-98249",
+   "BID-62902",
+   "ZDI-13-240",
+   "URL-https://support.hpe.com/hpesc/public/docDisplay?docId=emr_na-c03943547"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": 8080,
+  "autofilter_ports": [
+   80,
+   8080,
+   443,
+   8000,
+   8888,
+   8880,
+   8008,
+   3000,
+   8443
+  ],
+  "autofilter_services": [
+   "http",
+   "https"
+  ],
+  "targets": null,
+  "mod_time": "2025-05-21 08:32:40 +0000",
+  "path": "/modules/auxiliary/admin/hp/hp_imc_som_create_account.rb",
+  "is_install_path": true,
+  "ref_name": "admin/hp/hp_imc_som_create_account",
+  "check": false,
+  "post_auth": true,
+  "default_credential": false,
+  "notes": {
+   "Stability": [
+    "crash-safe"
+   ],
+   "SideEffects": [
+    "ioc-in-logs"
+   ],
+   "Reliability": []
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": []
+ },
+ "auxiliary_admin/http/allegro_rompager_auth_bypass": {
+  "name": "Allegro Software RomPager 'Misfortune Cookie' (CVE-2014-9222) Authentication Bypass",
+  "fullname": "auxiliary/admin/http/allegro_rompager_auth_bypass",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": "2014-12-17",
+  "type": "auxiliary",
+  "description": "This module exploits HTTP servers that appear to be vulnerable to the\n          'Misfortune Cookie' vulnerability which affects Allegro Software\n          Rompager versions before 4.34 and can allow attackers to authenticate\n          to the HTTP service as an administrator without providing valid\n          credentials.",
+  "references": [
+   "CVE-2014-9222",
+   "URL-https://web.archive.org/web/20191006135858/http://mis.fortunecook.ie/",
+   "URL-https://web.archive.org/web/20190207102911/http://mis.fortunecook.ie/misfortune-cookie-suspected-vulnerable.pdf",
+   "URL-https://web.archive.org/web/20190623150837/http://mis.fortunecook.ie/too-many-cooks-exploiting-tr069_tal-oppenheim_31c3.pdf"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": 80,
+  "autofilter_ports": [
+   80,
+   8080,
+   443,
+   8000,
+   8888,
+   8880,
+   8008,
+   3000,
+   8443
+  ],
+  "autofilter_services": [
+   "http",
+   "https"
+  ],
+  "targets": null,
+  "mod_time": "2025-05-16 01:16:37 +0000",
+  "path": "/modules/auxiliary/admin/http/allegro_rompager_auth_bypass.rb",
+  "is_install_path": true,
+  "ref_name": "admin/http/allegro_rompager_auth_bypass",
+  "check": false,
+  "post_auth": false,
+  "default_credential": false,
+  "notes": {
+   "Stability": [
+    "crash-safe"
+   ],
+   "SideEffects": [
+    "ioc-in-logs"
+   ],
+   "Reliability": []
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": []
+ },
+ "auxiliary_admin/http/arris_motorola_surfboard_backdoor_xss": {
+  "name": "Arris / Motorola Surfboard SBG6580 Web Interface Takeover",
+  "fullname": "auxiliary/admin/http/arris_motorola_surfboard_backdoor_xss",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": "2015-04-08",
+  "type": "auxiliary",
+  "description": "The web interface for the Arris / Motorola Surfboard SBG6580 has\n          several vulnerabilities that, when combined, allow an arbitrary website to take\n          control of the modem, even if the user is not currently logged in. The attacker\n          must successfully know, or guess, the target's internal gateway IP address.\n          This is usually a default value of 192.168.0.1.\n\n          First, a hardcoded backdoor account was discovered in the source code\n          of one device with the credentials \"technician/yZgO8Bvj\". Due to lack of CSRF\n          in the device's login form, these credentials - along with the default\n          \"admin/motorola\" - can be sent to the device by an arbitrary website, thus\n          inadvertently logging the user into the router.\n\n          Once successfully logged in, a persistent XSS vulnerability is\n          exploited in the firewall configuration page. This allows injection of\n          Javascript that can perform any available action in the router interface.\n\n          The following firmware versions have been tested as vulnerable:\n\n          SBG6580-6.5.2.0-GA-06-077-NOSH, and\n          SBG6580-8.6.1.0-GA-04-098-NOSH",
+  "references": [
+   "CVE-2015-0964",
+   "CVE-2015-0965",
+   "CVE-2015-0966",
+   "URL-http://web.archive.org/web/20220810083803/https://www.rapid7.com/blog/post/2015/06/05/r7-2015-01-csrf-backdoor-and-persistent-xss-on-arris-motorola-cable-modems/"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": null,
+  "autofilter_ports": [],
+  "autofilter_services": [],
+  "targets": null,
+  "mod_time": "2025-05-16 01:16:37 +0000",
+  "path": "/modules/auxiliary/admin/http/arris_motorola_surfboard_backdoor_xss.rb",
+  "is_install_path": true,
+  "ref_name": "admin/http/arris_motorola_surfboard_backdoor_xss",
+  "check": false,
+  "post_auth": false,
+  "default_credential": false,
+  "notes": {
+   "Stability": [
+    "crash-safe"
+   ],
+   "SideEffects": [
+    "ioc-in-logs",
+    "config-changes"
+   ],
+   "Reliability": []
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": [
+   {
+    "name": "WebServer",
+    "description": "Serve exploit via web server"
+   }
+  ]
+ },
+ "auxiliary_admin/http/atlassian_confluence_auth_bypass": {
+  "name": "Atlassian Confluence Data Center and Server Authentication Bypass via Broken Access Control",
+  "fullname": "auxiliary/admin/http/atlassian_confluence_auth_bypass",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": "2023-10-04",
+  "type": "auxiliary",
+  "description": "This module exploits a broken access control vulnerability in Atlassian Confluence servers leading to an authentication bypass.\n          A specially crafted request can be create new admin account without authentication on the target Atlassian server.",
+  "references": [
+   "CVE-2023-22515",
+   "URL-https://confluence.atlassian.com/security/cve-2023-22515-privilege-escalation-vulnerability-in-confluence-data-center-and-server-1295682276.html",
+   "URL-https://nvd.nist.gov/vuln/detail/CVE-2023-22515",
+   "URL-https://attackerkb.com/topics/Q5f0ItSzw5/cve-2023-22515/rapid7-analysis"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": 8090,
+  "autofilter_ports": [
+   80,
+   8080,
+   443,
+   8000,
+   8888,
+   8880,
+   8008,
+   3000,
+   8443
+  ],
+  "autofilter_services": [
+   "http",
+   "https"
+  ],
+  "targets": null,
+  "mod_time": "2026-04-22 11:52:36 +0000",
+  "path": "/modules/auxiliary/admin/http/atlassian_confluence_auth_bypass.rb",
+  "is_install_path": true,
+  "ref_name": "admin/http/atlassian_confluence_auth_bypass",
+  "check": true,
+  "post_auth": true,
+  "default_credential": false,
+  "notes": {
+   "Stability": [
+    "crash-safe"
+   ],
+   "Reliability": [
+    "repeatable-session"
+   ],
+   "SideEffects": [
+    "ioc-in-logs",
+    "config-changes"
+   ]
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": []
+ },
+ "auxiliary_admin/http/atlassian_data_center_cve_2026_21589": {
+  "name": "Atlassian Data Center CVE-2026-21589 Arbitrary File Read and Crowd Privilege Escalation",
+  "fullname": "auxiliary/admin/http/atlassian_data_center_cve_2026_21589",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": "2026-10-05",
+  "type": "auxiliary",
+  "description": "This module exploits an unauthenticated path traversal in the web resource\n          component used by Jira, Confluence, and Bitbucket Data Center. The check\n          safely reads a protected application file to confirm CVE-2026-21589.\n\n          Jira Software fixes are 9.12.40, 10.3.26, and 11.3.12. Jira Service\n          Management fixes are 5.12.40, 10.3.26, and 11.3.12. Confluence fixes\n          are 9.2.26 and 10.2.19. Bitbucket fixes are 9.4.26, 10.2.8, and 10.5.1.\n\n          The default action reads an operator-selected file within the application\n          root. Jira and Confluence can also use disclosed Crowd settings to create\n          or select a user and add target access and administrator memberships.\n          Crowd must be reachable from Metasploit. The Crowd application must allow\n          user creation, membership changes, and optional group creation.",
+  "references": [
+   "CVE-2026-21589",
+   "URL-https://confluence.atlassian.com/security/cve-2026-21589-arbitrary-file-access-vulnerability-impacts-multiple-products-1870495748.html",
+   "URL-https://labs.watchtowr.com/you-wont-hear-about-these-even-in-myths-atlassian-jira-confluence-and-more-pre-auth-arbitrary-file-read-cve-2026-21589/",
+   "URL-https://github.com/watchtowrlabs/watchTowr-vs-Atlassian-CVE-2026-21589"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": 80,
+  "autofilter_ports": [
+   80,
+   8080,
+   443,
+   8000,
+   8888,
+   8880,
+   8008,
+   3000,
+   8443
+  ],
+  "autofilter_services": [
+   "http",
+   "https"
+  ],
+  "targets": null,
+  "mod_time": "2026-11-19 15:14:47 +0000",
+  "path": "/modules/auxiliary/admin/http/atlassian_data_center_cve_2026_21589.rb",
+  "is_install_path": true,
+  "ref_name": "admin/http/atlassian_data_center_cve_2026_21589",
+  "check": true,
+  "post_auth": false,
+  "default_credential": false,
+  "notes": {
+   "Stability": [
+    "crash-safe"
+   ],
+   "SideEffects": [
+    "ioc-in-logs",
+    "config-changes"
+   ],
+   "Reliability": []
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": [
+   {
+    "name": "CREATE_USER",
+    "description": "Create a new Crowd user and grant target administrator membership"
+   },
+   {
+    "name": "MODIFY_PRIVILEGES",
+    "description": "Grant an existing Crowd user target administrator membership"
+   },
+   {
+    "name": "READ_FILE",
+    "description": "Read a file from the Atlassian application root"
+   }
+  ]
+ },
+ "auxiliary_admin/http/axigen_file_access": {
+  "name": "Axigen Arbitrary File Read and Delete",
+  "fullname": "auxiliary/admin/http/axigen_file_access",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": "2012-10-31",
+  "type": "auxiliary",
+  "description": "This module exploits a directory traversal vulnerability in the WebAdmin\n          interface of Axigen, which allows an authenticated user to read and delete\n          arbitrary files with SYSTEM privileges. The vulnerability is known to work on\n          Windows platforms. This module has been tested successfully on Axigen 8.10 over\n          Windows 2003 SP2.",
+  "references": [
+   "US-CERT-VU-586556",
+   "CVE-2012-4940",
+   "OSVDB-86802"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": 9000,
+  "autofilter_ports": [
+   80,
+   8080,
+   443,
+   8000,
+   8888,
+   8880,
+   8008,
+   3000,
+   8443
+  ],
+  "autofilter_services": [
+   "http",
+   "https"
+  ],
+  "targets": null,
+  "mod_time": "2025-05-16 01:16:37 +0000",
+  "path": "/modules/auxiliary/admin/http/axigen_file_access.rb",
+  "is_install_path": true,
+  "ref_name": "admin/http/axigen_file_access",
+  "check": false,
+  "post_auth": true,
+  "default_credential": false,
+  "notes": {
+   "Stability": [
+    "os-resource-loss"
+   ],
+   "SideEffects": [
+    "ioc-in-logs"
+   ],
+   "Reliability": []
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": [
+   {
+    "name": "Delete",
+    "description": "Delete remote file"
+   },
+   {
+    "name": "Read",
+    "description": "Read remote file"
+   }
+  ]
+ },
+ "auxiliary_admin/http/cfme_manageiq_evm_pass_reset": {
+  "name": "Red Hat CloudForms Management Engine 5.1 miq_policy/explorer SQL Injection",
+  "fullname": "auxiliary/admin/http/cfme_manageiq_evm_pass_reset",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": "2013-11-12",
+  "type": "auxiliary",
+  "description": "This module exploits a SQL injection vulnerability in the \"explorer\"\n        action of \"miq_policy\" controller of the Red Hat CloudForms Management\n        Engine 5.1 (ManageIQ Enterprise Virtualization Manager 5.0 and earlier) by\n        changing the password of the target account to the specified password.",
+  "references": [
+   "CVE-2013-2050",
+   "CWE-89",
+   "URL-https://bugzilla.redhat.com/show_bug.cgi?id=959062"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": 443,
+  "autofilter_ports": [
+   80,
+   8080,
+   443,
+   8000,
+   8888,
+   8880,
+   8008,
+   3000,
+   8443
+  ],
+  "autofilter_services": [
+   "http",
+   "https"
+  ],
+  "targets": null,
+  "mod_time": "2026-06-17 11:11:50 +0000",
+  "path": "/modules/auxiliary/admin/http/cfme_manageiq_evm_pass_reset.rb",
+  "is_install_path": true,
+  "ref_name": "admin/http/cfme_manageiq_evm_pass_reset",
+  "check": false,
+  "post_auth": true,
+  "default_credential": false,
+  "notes": {
+   "Stability": [
+    "crash-safe"
+   ],
+   "SideEffects": [
+    "ioc-in-logs",
+    "config-changes"
+   ],
+   "Reliability": []
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": []
+ },
+ "auxiliary_admin/http/cisco_7937g_ssh_privesc": {
+  "name": "Cisco 7937G SSH Privilege Escalation",
+  "fullname": "auxiliary/admin/http/cisco_7937g_ssh_privesc",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": "2020-06-02",
+  "type": "auxiliary",
+  "description": "This module exploits a feature that should not be available \n\tvia the web interface. An unauthenticated user may change \n\tthe credentials for SSH access to any username and password \n\tcombination desired, giving access to administrative \n\tfunctions through an SSH connection.",
+  "references": [
+   "URL-https://web.archive.org/web/20200921054955/https://www.blacklanternsecurity.com/2020-08-07-Cisco-Unified-IP-Conference-Station-7937G/",
+   "CVE-2020-16137"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": null,
+  "autofilter_ports": [],
+  "autofilter_services": [],
+  "targets": null,
+  "mod_time": "2022-01-23 15:28:32 +0000",
+  "path": "/modules/auxiliary/admin/http/cisco_7937g_ssh_privesc.py",
+  "is_install_path": true,
+  "ref_name": "admin/http/cisco_7937g_ssh_privesc",
+  "check": false,
+  "post_auth": true,
+  "default_credential": false,
+  "notes": {},
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": []
+ },
+ "auxiliary_admin/http/cisco_ios_xe_cli_exec_cve_2023_20198": {
+  "name": "Cisco IOX XE unauthenticated Command Line Interface (CLI) execution",
+  "fullname": "auxiliary/admin/http/cisco_ios_xe_cli_exec_cve_2023_20198",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": "2023-10-16",
+  "type": "auxiliary",
+  "description": "This module leverages CVE-2023-20198 against vulnerable instances of Cisco IOS XE devices which have the\n          Web UI exposed. An attacker can execute arbitrary CLI commands with privilege level 15.\n\n          You must specify the IOS command mode to execute a CLI command in. Valid modes are `user`, `privileged`, and\n          `global`. To run a command in \"Privileged\" mode, set the `CMD` option to the command you want to run,\n          e.g. `show version` and set the `MODE` to `privileged`.  To run a command in \"Global Configuration\" mode, set\n          the `CMD` option to the command you want to run,  e.g. `username hax0r privilege 15 password hax0r` and set\n          the `MODE` to `global`.\n\n          The vulnerable IOS XE versions are:\n          16.1.1, 16.1.2, 16.1.3, 16.2.1, 16.2.2, 16.3.1, 16.3.2, 16.3.3, 16.3.1a, 16.3.4,\n          16.3.5, 16.3.5b, 16.3.6, 16.3.7, 16.3.8, 16.3.9, 16.3.10, 16.3.11, 16.4.1, 16.4.2,\n          16.4.3, 16.5.1, 16.5.1a, 16.5.1b, 16.5.2, 16.5.3, 16.6.1, 16.6.2, 16.6.3, 16.6.4,\n          16.6.5, 16.6.4s, 16.6.4a, 16.6.5a, 16.6.6, 16.6.5b, 16.6.7, 16.6.7a, 16.6.8, 16.6.9,\n          16.6.10, 16.7.1, 16.7.1a, 16.7.1b, 16.7.2, 16.7.3, 16.7.4, 16.8.1, 16.8.1a, 16.8.1b,\n          16.8.1s, 16.8.1c, 16.8.1d, 16.8.2, 16.8.1e, 16.8.3, 16.9.1, 16.9.2, 16.9.1a, 16.9.1b,\n          16.9.1s, 16.9.1c, 16.9.1d, 16.9.3, 16.9.2a, 16.9.2s, 16.9.3h, 16.9.4, 16.9.3s, 16.9.3a,\n          16.9.4c, 16.9.5, 16.9.5f, 16.9.6, 16.9.7, 16.9.8, 16.9.8a, 16.9.8b, 16.9.8c, 16.10.1,\n          16.10.1a, 16.10.1b, 16.10.1s, 16.10.1c, 16.10.1e, 16.10.1d, 16.10.2, 16.10.1f, 16.10.1g,\n          16.10.3, 16.11.1, 16.11.1a, 16.11.1b, 16.11.2, 16.11.1s, 16.11.1c, 16.12.1, 16.12.1s,\n          16.12.1a, 16.12.1c, 16.12.1w, 16.12.2, 16.12.1y, 16.12.2a, 16.12.3, 16.12.8, 16.12.2s,\n          16.12.1x, 16.12.1t, 16.12.2t, 16.12.4, 16.12.3s, 16.12.1z, 16.12.3a, 16.12.4a, 16.12.5,\n          16.12.6, 16.12.1z1, 16.12.5a, 16.12.5b, 16.12.1z2, 16.12.6a, 16.12.7, 16.12.9, 16.12.10,\n          17.1.1, 17.1.1a, 17.1.1s, 17.1.2, 17.1.1t, 17.1.3, 17.2.1, 17.2.1r, 17.2.1a, 17.2.1v,\n          17.2.2, 17.2.3, 17.3.1, 17.3.2, 17.3.3, 17.3.1a, 17.3.1w, 17.3.2a, 17.3.1x, 17.3.1z,\n          17.3.3a, 17.3.4, 17.3.5, 17.3.4a, 17.3.6, 17.3.4b, 17.3.4c, 17.3.5a, 17.3.5b, 17.3.7,\n          17.3.8, 17.4.1, 17.4.2, 17.4.1a, 17.4.1b, 17.4.1c, 17.4.2a, 17.5.1, 17.5.1a, 17.5.1b,\n          17.5.1c, 17.6.1, 17.6.2, 17.6.1w, 17.6.1a, 17.6.1x, 17.6.3, 17.6.1y, 17.6.1z, 17.6.3a,\n          17.6.4, 17.6.1z1, 17.6.5, 17.6.6, 17.7.1, 17.7.1a, 17.7.1b, 17.7.2, 17.10.1, 17.10.1a,\n          17.10.1b, 17.8.1, 17.8.1a, 17.9.1, 17.9.1w, 17.9.2, 17.9.1a, 17.9.1x, 17.9.1y, 17.9.3,\n          17.9.2a, 17.9.1x1, 17.9.3a, 17.9.4, 17.9.1y1, 17.11.1, 17.11.1a, 17.12.1, 17.12.1a,\n          17.11.99SW",
+  "references": [
+   "CVE-2023-20198",
+   "URL-https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-iosxe-webui-privesc-j22SaA4z",
+   "URL-http://web.archive.org/web/20250214093736/https://blog.talosintelligence.com/active-exploitation-of-cisco-ios-xe-software/",
+   "URL-https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-iosxe-webui-privesc-j22SaA4z/cvrf/cisco-sa-iosxe-webui-privesc-j22SaA4z_cvrf.xml",
+   "URL-https://www.horizon3.ai/cisco-ios-xe-cve-2023-20198-theory-crafting/",
+   "URL-https://www.horizon3.ai/cisco-ios-xe-cve-2023-20198-deep-dive-and-poc/"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": 443,
+  "autofilter_ports": [
+   80,
+   8080,
+   443,
+   8000,
+   8888,
+   8880,
+   8008,
+   3000,
+   8443
+  ],
+  "autofilter_services": [
+   "http",
+   "https"
+  ],
+  "targets": null,
+  "mod_time": "2025-02-28 09:35:28 +0000",
+  "path": "/modules/auxiliary/admin/http/cisco_ios_xe_cli_exec_cve_2023_20198.rb",
+  "is_install_path": true,
+  "ref_name": "admin/http/cisco_ios_xe_cli_exec_cve_2023_20198",
+  "check": false,
+  "post_auth": false,
+  "default_credential": false,
+  "notes": {
+   "Stability": [
+    "crash-safe"
+   ],
+   "Reliability": [],
+   "SideEffects": [
+    "ioc-in-logs"
+   ]
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": []
+ },
+ "auxiliary_admin/http/cisco_ios_xe_os_exec_cve_2023_20273": {
+  "name": "Cisco IOX XE unauthenticated OS command execution",
+  "fullname": "auxiliary/admin/http/cisco_ios_xe_os_exec_cve_2023_20273",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": "2023-10-16",
+  "type": "auxiliary",
+  "description": "This module leverages both CVE-2023-20198 and CVE-2023-20273 against vulnerable instances of Cisco IOS XE\n          devices which have the Web UI exposed. An attacker can execute arbitrary OS commands with root privileges.\n\n          This module leverages CVE-2023-20198 to create a new admin user, then authenticating as this user,\n          CVE-2023-20273 is leveraged for OS command injection. The output of the command is written to a file and read\n          back via the webserver. Finally the output file is deleted and the admin user is removed.\n\n          The vulnerable IOS XE versions are:\n          16.1.1, 16.1.2, 16.1.3, 16.2.1, 16.2.2, 16.3.1, 16.3.2, 16.3.3, 16.3.1a, 16.3.4,\n          16.3.5, 16.3.5b, 16.3.6, 16.3.7, 16.3.8, 16.3.9, 16.3.10, 16.3.11, 16.4.1, 16.4.2,\n          16.4.3, 16.5.1, 16.5.1a, 16.5.1b, 16.5.2, 16.5.3, 16.6.1, 16.6.2, 16.6.3, 16.6.4,\n          16.6.5, 16.6.4s, 16.6.4a, 16.6.5a, 16.6.6, 16.6.5b, 16.6.7, 16.6.7a, 16.6.8, 16.6.9,\n          16.6.10, 16.7.1, 16.7.1a, 16.7.1b, 16.7.2, 16.7.3, 16.7.4, 16.8.1, 16.8.1a, 16.8.1b,\n          16.8.1s, 16.8.1c, 16.8.1d, 16.8.2, 16.8.1e, 16.8.3, 16.9.1, 16.9.2, 16.9.1a, 16.9.1b,\n          16.9.1s, 16.9.1c, 16.9.1d, 16.9.3, 16.9.2a, 16.9.2s, 16.9.3h, 16.9.4, 16.9.3s, 16.9.3a,\n          16.9.4c, 16.9.5, 16.9.5f, 16.9.6, 16.9.7, 16.9.8, 16.9.8a, 16.9.8b, 16.9.8c, 16.10.1,\n          16.10.1a, 16.10.1b, 16.10.1s, 16.10.1c, 16.10.1e, 16.10.1d, 16.10.2, 16.10.1f, 16.10.1g,\n          16.10.3, 16.11.1, 16.11.1a, 16.11.1b, 16.11.2, 16.11.1s, 16.11.1c, 16.12.1, 16.12.1s,\n          16.12.1a, 16.12.1c, 16.12.1w, 16.12.2, 16.12.1y, 16.12.2a, 16.12.3, 16.12.8, 16.12.2s,\n          16.12.1x, 16.12.1t, 16.12.2t, 16.12.4, 16.12.3s, 16.12.1z, 16.12.3a, 16.12.4a, 16.12.5,\n          16.12.6, 16.12.1z1, 16.12.5a, 16.12.5b, 16.12.1z2, 16.12.6a, 16.12.7, 16.12.9, 16.12.10,\n          17.1.1, 17.1.1a, 17.1.1s, 17.1.2, 17.1.1t, 17.1.3, 17.2.1, 17.2.1r, 17.2.1a, 17.2.1v,\n          17.2.2, 17.2.3, 17.3.1, 17.3.2, 17.3.3, 17.3.1a, 17.3.1w, 17.3.2a, 17.3.1x, 17.3.1z,\n          17.3.3a, 17.3.4, 17.3.5, 17.3.4a, 17.3.6, 17.3.4b, 17.3.4c, 17.3.5a, 17.3.5b, 17.3.7,\n          17.3.8, 17.4.1, 17.4.2, 17.4.1a, 17.4.1b, 17.4.1c, 17.4.2a, 17.5.1, 17.5.1a, 17.5.1b,\n          17.5.1c, 17.6.1, 17.6.2, 17.6.1w, 17.6.1a, 17.6.1x, 17.6.3, 17.6.1y, 17.6.1z, 17.6.3a,\n          17.6.4, 17.6.1z1, 17.6.5, 17.6.6, 17.7.1, 17.7.1a, 17.7.1b, 17.7.2, 17.10.1, 17.10.1a,\n          17.10.1b, 17.8.1, 17.8.1a, 17.9.1, 17.9.1w, 17.9.2, 17.9.1a, 17.9.1x, 17.9.1y, 17.9.3,\n          17.9.2a, 17.9.1x1, 17.9.3a, 17.9.4, 17.9.1y1, 17.11.1, 17.11.1a, 17.12.1, 17.12.1a,\n          17.11.99SW\n\n          NOTE: The C8000v series appliance version 17.6.5 was observed to not be vulnerable to CVE-2023-20273, even\n          though the IOS XE version indicates they should be vulnerable to CVE-2023-20273.",
+  "references": [
+   "CVE-2023-20198",
+   "CVE-2023-20273",
+   "URL-https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-iosxe-webui-privesc-j22SaA4z",
+   "URL-http://web.archive.org/web/20250214093736/https://blog.talosintelligence.com/active-exploitation-of-cisco-ios-xe-software/",
+   "URL-https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-iosxe-webui-privesc-j22SaA4z/cvrf/cisco-sa-iosxe-webui-privesc-j22SaA4z_cvrf.xml",
+   "URL-https://www.horizon3.ai/cisco-ios-xe-cve-2023-20198-theory-crafting/",
+   "URL-https://www.horizon3.ai/cisco-ios-xe-cve-2023-20198-deep-dive-and-poc/",
+   "URL-https://blog.leakix.net/2023/10/cisco-root-privesc/"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": 443,
+  "autofilter_ports": [
+   80,
+   8080,
+   443,
+   8000,
+   8888,
+   8880,
+   8008,
+   3000,
+   8443
+  ],
+  "autofilter_services": [
+   "http",
+   "https"
+  ],
+  "targets": null,
+  "mod_time": "2025-03-27 16:51:16 +0000",
+  "path": "/modules/auxiliary/admin/http/cisco_ios_xe_os_exec_cve_2023_20273.rb",
+  "is_install_path": true,
+  "ref_name": "admin/http/cisco_ios_xe_os_exec_cve_2023_20273",
+  "check": false,
+  "post_auth": false,
+  "default_credential": false,
+  "notes": {
+   "Stability": [
+    "crash-safe"
+   ],
+   "Reliability": [],
+   "SideEffects": [
+    "ioc-in-logs"
+   ]
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": []
+ },
+ "auxiliary_admin/http/cisco_ssm_onprem_account": {
+  "name": "Cisco Smart Software Manager (SSM) On-Prem Account Takeover (CVE-2024-20419)",
+  "fullname": "auxiliary/admin/http/cisco_ssm_onprem_account",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": "2024-07-20",
+  "type": "auxiliary",
+  "description": "This module exploits an improper access control vulnerability in Cisco Smart Software Manager (SSM) On-Prem <= 8-202206. An unauthenticated remote attacker\n          can change the password of any existing user, including administrative users.",
+  "references": [
+   "CVE-2024-20419",
+   "EDB-52155",
+   "URL-https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-cssm-auth-sLw3uhUy#vp",
+   "URL-https://www.0xpolar.com/blog/CVE-2024-20419"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": 8443,
+  "autofilter_ports": [
+   80,
+   8080,
+   443,
+   8000,
+   8888,
+   8880,
+   8008,
+   3000,
+   8443
+  ],
+  "autofilter_services": [
+   "http",
+   "https"
+  ],
+  "targets": null,
+  "mod_time": "2026-06-02 10:32:30 +0000",
+  "path": "/modules/auxiliary/admin/http/cisco_ssm_onprem_account.rb",
+  "is_install_path": true,
+  "ref_name": "admin/http/cisco_ssm_onprem_account",
+  "check": true,
+  "post_auth": true,
+  "default_credential": false,
+  "notes": {
+   "Stability": [
+    "crash-safe"
+   ],
+   "Reliability": [
+    "repeatable-session"
+   ],
+   "SideEffects": [
+    "ioc-in-logs",
+    "config-changes"
+   ]
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": []
+ },
+ "auxiliary_admin/http/cnpilot_r_cmd_exec": {
+  "name": "Cambium cnPilot r200/r201 Command Execution as 'root'",
+  "fullname": "auxiliary/admin/http/cnpilot_r_cmd_exec",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": "2017-12-19",
+  "type": "auxiliary",
+  "description": "Cambium cnPilot r200/r201 device software versions 4.2.3-R4 to\n          4.3.3-R4, contain an undocumented, backdoor 'root' shell. This shell is\n          accessible via a specific url, to any authenticated user. The module uses this\n          shell to execute arbitrary system commands as 'root'.",
+  "references": [
+   "CVE-2017-5259",
+   "URL-https://www.rapid7.com/blog/post/2017/12/19/r7-2017-25-cambium-epmp-and-cnpilot-multiple-vulnerabilities/"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": 80,
+  "autofilter_ports": [
+   80,
+   8080,
+   443,
+   8000,
+   8888,
+   8880,
+   8008,
+   3000,
+   8443
+  ],
+  "autofilter_services": [
+   "http",
+   "https"
+  ],
+  "targets": null,
+  "mod_time": "2026-12-15 18:43:12 +0000",
+  "path": "/modules/auxiliary/admin/http/cnpilot_r_cmd_exec.rb",
+  "is_install_path": true,
+  "ref_name": "admin/http/cnpilot_r_cmd_exec",
+  "check": false,
+  "post_auth": true,
+  "default_credential": false,
+  "notes": {
+   "Stability": [
+    "crash-safe"
+   ],
+   "SideEffects": [
+    "ioc-in-logs"
+   ],
+   "Reliability": []
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": []
+ },
+ "auxiliary_admin/http/cnpilot_r_fpt": {
+  "name": "Cambium cnPilot r200/r201 File Path Traversal",
+  "fullname": "auxiliary/admin/http/cnpilot_r_fpt",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": "2017-12-19",
+  "type": "auxiliary",
+  "description": "This module exploits a File Path Traversal vulnerability in Cambium\n          cnPilot r200/r201 to read arbitrary files off the file system. Affected\n          versions - 4.3.3-R4 and prior.",
+  "references": [
+   "CVE-2017-5261",
+   "URL-https://www.rapid7.com/blog/post/2017/12/19/r7-2017-25-cambium-epmp-and-cnpilot-multiple-vulnerabilities/"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": 80,
+  "autofilter_ports": [
+   80,
+   8080,
+   443,
+   8000,
+   8888,
+   8880,
+   8008,
+   3000,
+   8443
+  ],
+  "autofilter_services": [
+   "http",
+   "https"
+  ],
+  "targets": null,
+  "mod_time": "2026-12-15 18:43:12 +0000",
+  "path": "/modules/auxiliary/admin/http/cnpilot_r_fpt.rb",
+  "is_install_path": true,
+  "ref_name": "admin/http/cnpilot_r_fpt",
+  "check": false,
+  "post_auth": true,
+  "default_credential": false,
+  "notes": {
+   "Stability": [
+    "crash-safe"
+   ],
+   "SideEffects": [
+    "ioc-in-logs"
+   ],
+   "Reliability": []
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": []
+ },
+ "auxiliary_admin/http/contentkeeper_fileaccess": {
+  "name": "ContentKeeper Web Appliance mimencode File Access",
+  "fullname": "auxiliary/admin/http/contentkeeper_fileaccess",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": "2009-04-03",
+  "type": "auxiliary",
+  "description": "This module abuses the 'mimencode' binary present within\n        ContentKeeper Web filtering appliances to retrieve arbitrary\n        files outside of the webroot.",
+  "references": [
+   "CVE-2009-10005",
+   "OSVDB-54551",
+   "URL-http://www.aushack.com/200904-contentkeeper.txt"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": 80,
+  "autofilter_ports": [
+   80,
+   8080,
+   443,
+   8000,
+   8888,
+   8880,
+   8008,
+   3000,
+   8443
+  ],
+  "autofilter_services": [
+   "http",
+   "https"
+  ],
+  "targets": null,
+  "mod_time": "2026-12-15 18:43:12 +0000",
+  "path": "/modules/auxiliary/admin/http/contentkeeper_fileaccess.rb",
+  "is_install_path": true,
+  "ref_name": "admin/http/contentkeeper_fileaccess",
+  "check": false,
+  "post_auth": false,
+  "default_credential": false,
+  "notes": {
+   "Stability": [
+    "crash-safe"
+   ],
+   "SideEffects": [
+    "ioc-in-logs"
+   ],
+   "Reliability": []
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": []
+ },
+ "auxiliary_admin/http/dlink_dir_300_600_exec_noauth": {
+  "name": "D-Link DIR-600 / DIR-300 Unauthenticated Remote Command Execution",
+  "fullname": "auxiliary/admin/http/dlink_dir_300_600_exec_noauth",
+  "aliases": [],
+  "rank": 300,
+  "disclosure_date": "2013-02-04",
+  "type": "auxiliary",
+  "description": "This module exploits an OS Command Injection vulnerability in some D-Link\n          Routers like the DIR-600 rev B and the DIR-300 rev B. The vulnerability exists in\n          command.php, which is accessible without authentication. This module has been\n          tested with the versions DIR-600 2.14b01 and below, DIR-300 rev B 2.13 and below.\n          In order to get a remote shell the telnetd could be started without any\n          authentication.",
+  "references": [
+   "CVE-2013-10069",
+   "OSVDB-89861",
+   "EDB-24453",
+   "URL-https://eu.dlink.com/uk/en/products/dir-600-wireless-n-150-home-router",
+   "URL-http://www.s3cur1ty.de/home-network-horror-days",
+   "URL-http://www.s3cur1ty.de/m1adv2013-003"
+  ],
+  "platform": "",
+  "arch": "",
+  "rport": 80,
+  "autofilter_ports": [
+   80,
+   8080,
+   443,
+   8000,
+   8888,
+   8880,
+   8008,
+   3000,
+   8443
+  ],
+  "autofilter_services": [
+   "http",
+   "https"
+  ],
+  "targets": null,
+  "mod_time": "2026-04-02 17:30:43 +0000",
+  "path": "/modules/auxiliary/admin/http/dlink_dir_300_600_exec_noauth.rb",
+  "is_install_path": true,
+  "ref_name": "admin/http/dlink_dir_300_600_exec_noauth",
+  "check": false,
+  "post_auth": false,
+  "default_credential": false,
+  "notes": {
+   "Stability": [
+    "crash-safe"
+   ],
+   "SideEffects": [
+    "ioc-in-logs"
+   ],
+   "Reliability": []
+  },
+  "session_types": false,
+  "needs_cleanup": false,
+  "actions": []
+ }
 }
