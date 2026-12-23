@@ -31,7 +31,7 @@ All tests use saved sample data, so they pass even when feeds are down.
 
 ```bash
 python3 -m unittest discover -s tests -t .   # window, parsers, scenarios, statistics, health
-node --test tests/js/                        # the JavaScript window rule against the same cases
+node --test tests/js/window.test.mjs                        # the JavaScript window rule against the same cases
 ```
 
 Browser tests (Chromium, Firefox and WebKit at 320 to 1920 px):

@@ -47,7 +47,7 @@ jobs:
       - name: Quick unit tests (saved sample data, no live feeds)
         run: |
           python -m unittest discover -s tests -t .
-          node --test tests/js/
+          node --test tests/js/window.test.mjs
 
       - name: Collect, merge, validate and build
         id: build

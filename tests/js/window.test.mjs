@@ -1,4 +1,4 @@
-// node --test tests/js/  : same cases as tests/test_window.py
+// node --test tests/js/window.test.mjs  : same cases as tests/test_window.py
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";

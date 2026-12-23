@@ -5,7 +5,7 @@
 ## How I tested it
 
 - [ ] `python -m unittest discover -s tests -t .` passes
-- [ ] `node --test tests/js/` passes
+- [ ] `node --test tests/js/window.test.mjs` passes
 - [ ] `npm run test:e2e` passes (or explain which browsers you could not run)
 - [ ] If I changed the window rule, I changed both `patchgap/window.py` and `site/assets/window.js` and added cases to `tests/window_cases.json`
 
