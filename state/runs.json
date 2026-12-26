@@ -1,0 +1,160 @@
+[
+{
+"at": "2026-12-23T02:23:11Z",
+"published": true,
+"failed": [],
+"rebuilt": true
+},
+{
+"at": "2026-12-23T02:26:42Z",
+"published": true,
+"failed": [],
+"rebuilt": false
+},
+{
+"at": "2026-12-23T02:29:25Z",
+"published": true,
+"failed": [],
+"rebuilt": false
+},
+{
+"at": "2026-12-23T02:31:05Z",
+"published": true,
+"failed": [],
+"rebuilt": false
+},
+{
+"at": "2026-12-23T02:37:14Z",
+"published": true,
+"failed": [],
+"rebuilt": false
+},
+{
+"at": "2026-12-23T03:17:26Z",
+"published": true,
+"failed": [],
+"rebuilt": false
+},
+{
+"at": "2026-12-23T03:20:15Z",
+"published": true,
+"failed": [],
+"rebuilt": false
+},
+{
+"at": "2026-12-23T03:32:50Z",
+"published": true,
+"failed": [],
+"rebuilt": false
+},
+{
+"at": "2026-12-23T03:53:43Z",
+"published": true,
+"failed": [],
+"rebuilt": false
+},
+{
+"at": "2026-12-23T09:08:09Z",
+"published": true,
+"failed": [],
+"rebuilt": false
+},
+{
+"at": "2026-12-23T16:37:12Z",
+"published": true,
+"failed": [],
+"rebuilt": false
+},
+{
+"at": "2026-12-23T21:36:21Z",
+"published": true,
+"failed": [],
+"rebuilt": false
+},
+{
+"at": "2026-12-24T01:55:40Z",
+"published": true,
+"failed": [],
+"rebuilt": false
+},
+{
+"at": "2026-12-24T02:39:20Z",
+"published": true,
+"failed": [],
+"rebuilt": false
+},
+{
+"at": "2026-12-24T02:40:46Z",
+"published": true,
+"failed": [],
+"rebuilt": false
+},
+{
+"at": "2026-12-24T08:50:16Z",
+"published": true,
+"failed": [],
+"rebuilt": false
+},
+{
+"at": "2026-12-24T16:29:24Z",
+"published": true,
+"failed": [],
+"rebuilt": false
+},
+{
+"at": "2026-12-24T21:33:55Z",
+"published": true,
+"failed": [],
+"rebuilt": false
+},
+{
+"at": "2026-12-25T01:51:02Z",
+"published": true,
+"failed": [
+"metasploit"
+],
+"rebuilt": false
+},
+{
+"at": "2026-12-25T08:59:31Z",
+"published": true,
+"failed": [],
+"rebuilt": false
+},
+{
+"at": "2026-12-25T16:35:02Z",
+"published": true,
+"failed": [],
+"rebuilt": false
+},
+{
+"at": "2026-12-25T21:38:04Z",
+"published": true,
+"failed": [],
+"rebuilt": false
+},
+{
+"at": "2026-12-26T01:47:15Z",
+"published": true,
+"failed": [],
+"rebuilt": false
+},
+{
+"at": "2026-12-26T08:38:31Z",
+"published": true,
+"failed": [],
+"rebuilt": false
+},
+{
+"at": "2026-12-26T15:16:57Z",
+"published": true,
+"failed": [],
+"rebuilt": false
+},
+{
+"at": "2026-12-26T19:43:11Z",
+"published": true,
+"failed": [],
+"rebuilt": false
+}
+]
