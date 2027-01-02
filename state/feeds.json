@@ -1,0 +1,75 @@
+{
+ "cisa": {
+  "lastSuccess": "2027-01-02T14:49:29Z",
+  "lastAttempt": "2027-01-02T14:49:29Z",
+  "failingSince": null,
+  "lastError": null,
+  "lastCount": 1883
+ },
+ "circl": {
+  "etag": null,
+  "lastModified": null,
+  "lastSuccess": "2027-01-02T14:49:29Z",
+  "lastAttempt": "2027-01-02T14:49:29Z",
+  "failingSince": null,
+  "lastError": null,
+  "lastCount": 7246
+ },
+ "enisa": {
+  "lastSuccess": "2027-01-02T14:49:29Z",
+  "lastAttempt": "2027-01-02T14:49:29Z",
+  "failingSince": null,
+  "lastError": null,
+  "lastCount": 1922
+ },
+ "nvd": {
+  "lastSuccess": "2027-01-02T14:49:29Z",
+  "lastAttempt": "2027-01-02T14:49:29Z",
+  "failingSince": null,
+  "lastError": null,
+  "lastCount": 1885
+ },
+ "cvelist": {
+  "etag": "W/\"adaa5a923eedcacfecd3c9f581cfeb79b4b551f507e9e93941addde9b5c56f99\"",
+  "lastSuccess": "2027-01-02T14:49:29Z",
+  "lastAttempt": "2027-01-02T14:49:29Z",
+  "failingSince": null,
+  "lastError": null,
+  "lastCount": 155
+ },
+ "nuclei": {
+  "lastSuccess": "2027-01-02T14:49:29Z",
+  "lastAttempt": "2027-01-02T14:49:29Z",
+  "failingSince": null,
+  "lastError": null,
+  "lastCount": 5064
+ },
+ "metasploit": {
+  "lastSuccess": "2027-01-02T14:49:29Z",
+  "lastAttempt": "2027-01-02T14:49:29Z",
+  "failingSince": null,
+  "lastError": null,
+  "lastCount": 3246
+ },
+ "poc": {
+  "lastSuccess": "2027-01-02T14:49:29Z",
+  "lastAttempt": "2027-01-02T14:49:29Z",
+  "failingSince": null,
+  "lastError": null,
+  "lastCount": 12682
+ },
+ "cyberdetect": {
+  "lastSuccess": "2027-01-02T14:49:29Z",
+  "lastAttempt": "2027-01-02T14:49:29Z",
+  "failingSince": null,
+  "lastError": null,
+  "lastCount": 213
+ },
+ "epss": {
+  "lastSuccess": "2027-01-02T14:49:29Z",
+  "lastAttempt": "2027-01-02T14:49:29Z",
+  "failingSince": null,
+  "lastError": null,
+  "lastCount": 318
+ }
+}
